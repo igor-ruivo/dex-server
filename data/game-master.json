@@ -8851,7 +8851,7 @@
 		"legacyMoves": [],
 		"isShadow": false,
 		"isMega": true,
-		"isSuperMega": false,
+		"isSuperMega": true,
 		"family": {
 			"id": "FAMILY_SLOWPOKE",
 			"parent": "slowpoke_galarian"
@@ -62475,6 +62475,38 @@
 		"isMythical": false,
 		"isBeast": false,
 		"nonShadowSpecies": "palossand"
+	},
+	"pyukumuku": {
+		"dex": 771,
+		"speciesId": "pyukumuku",
+		"speciesName": "Pyukumuku",
+		"types": [
+			"Water"
+		],
+		"imageUrl": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/771.png",
+		"goImageUrl": "771.icon.png",
+		"shinyGoImageUrl": "771.s.icon.png",
+		"baseStats": {
+			"atk": 97,
+			"def": 224,
+			"hp": 146
+		},
+		"fastMoves": [
+			"COUNTER"
+		],
+		"chargedMoves": [
+			"MIRROR_COAT"
+		],
+		"extraChargedMoves": [],
+		"eliteMoves": [],
+		"legacyMoves": [],
+		"isShadow": false,
+		"isMega": false,
+		"isSuperMega": false,
+		"form": "",
+		"isLegendary": false,
+		"isMythical": false,
+		"isBeast": false
 	},
 	"minior_core": {
 		"dex": 774,

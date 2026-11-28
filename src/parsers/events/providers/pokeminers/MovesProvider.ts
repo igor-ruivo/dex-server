@@ -531,6 +531,35 @@ class MovesProvider {
 			};
 		}
 
+		const chillingWaterPlusMoveName: Partial<Record<AvailableLocales, string>> =
+			{};
+		Object.values(AvailableLocales).forEach((locale) => {
+			chillingWaterPlusMoveName[locale] =
+				`${this.translatorService.getRawString(locale, 'move_name_0488')}+`;
+		});
+
+		if (!movesDictionary.CHILLING_WATER_PLUS) {
+			// todo: double check
+			movesDictionary.CHILLING_WATER_PLUS = {
+				moveId: 'CHILLING_WATER_PLUS',
+				vId: '0488',
+				type: 'water',
+				isFast: false,
+				isSuperMega: true,
+				pvpPower: 45,
+				pvePower: 160,
+				pvpEnergy: -45,
+				pveEnergy: -100,
+				pvpCooldown: 0,
+				pveCooldown: 3.5,
+				moveName: chillingWaterPlusMoveName,
+				buffs: {
+					buffActivationChance: 1,
+					targetAttackStatStageChange: -1,
+				},
+			};
+		}
+
 		// One Hidden Power per type, as PvPoke and every Pokémon's move pool list them
 		const expandedMoves = expandHiddenPower(movesDictionary, (locale, type) =>
 			this.translatorService.getRawString(locale, `pokemon_type_${type}`)

@@ -153,7 +153,14 @@ const readEncounterTiles = (
 	doc: Document,
 	heading: RegExp
 ): Array<EncounterTile> => {
-	const rewards = doc.getElementById('rewards');
+	const rewards = [...doc.querySelectorAll('*')].find(
+		(el) => el.textContent.trim() === RANK_UP_STRING
+	)?.parentElement?.parentElement;
+
+	if (!rewards) {
+		throw new Error(`The post has no rewards section`);
+	}
+
 	const title = Array.from(rewards?.querySelectorAll('h2') ?? []).find((h) =>
 		heading.test(textOf(h))
 	);
@@ -175,7 +182,8 @@ const readEncounterTiles = (
 	});
 };
 
-const RANK_UP_HEADING = /^Guaranteed Rank-Up Encounters$/i;
+const RANK_UP_STRING = 'Guaranteed Rank-Up Encounters';
+const RANK_UP_HEADING = new RegExp(`^${RANK_UP_STRING}$`, 'i');
 const STANDARD_HEADING = /^Standard Encounters$/i;
 
 /** The addresses of the post's pictures of its encounters: they are the only place that says which Pokémon can be shiny. */
@@ -194,21 +202,17 @@ interface RawAttackChange {
 }
 
 /** A section of "name, then its changes" cards: the changes each move gets. */
-const readAttackChanges = (section: Element): Array<RawAttackChange> => {
-	const cards: Array<{ name: string; content: Array<Element> }> = [];
-	for (const child of Array.from(section.children).slice(1)) {
-		const name = textOf(child.querySelector('h2, h3'));
-		if (name) {
-			cards.push({ name, content: [] });
-		} else {
-			cards[cards.length - 1]?.content.push(child);
-		}
-	}
-	return cards.map(({ name, content }) => ({
-		name,
-		blocks: parseRichBlocks(content),
-	}));
-};
+const readAttackChanges = (section: Element): Array<RawAttackChange> =>
+	Array.from(section.querySelectorAll('h2'))
+		.slice(1)
+		.map((heading) => {
+			const content = heading.parentElement?.nextElementSibling;
+
+			return {
+				name: textOf(heading),
+				blocks: parseRichBlocks(content ? [content] : []),
+			};
+		});
 
 const blockText = (block: RichBlock) =>
 	block.runs.map((run) => run.text).join('');
@@ -222,13 +226,11 @@ export const seasonNameOf = (html: string | undefined): string | undefined => {
 	if (!html) {
 		return undefined;
 	}
-	const heading = textOf(
-		documentOf(html)
-			.getElementById('rewards')
-			?.parentElement?.querySelector('h2')
-	);
-	const name = /^[^:：]*?(?::|：| - )s*([^」”"]+)/.exec(heading)?.[1]?.trim();
-	return name ?? undefined;
+
+	const heading = textOf(documentOf(html).querySelector('article h2'));
+	const name = /^[^:：]*?(?::|：| - )\s*([^」”"]+)/.exec(heading)?.[1]?.trim();
+
+	return name;
 };
 
 interface GblSeasonInput {
@@ -260,7 +262,9 @@ export const parseGblSeason = ({
 }: GblSeasonInput): IGblSeason => {
 	const doc = documentOf(html);
 	// the sections of the post (the rewards, the cups, the attack changes…) are siblings
-	const sections = doc.getElementById('rewards')?.parentElement;
+	const sections = [...doc.querySelectorAll('*')].find(
+		(el) => el.textContent.trim() === RANK_UP_STRING
+	)?.parentElement?.parentElement?.parentElement;
 	if (!sections) {
 		throw new Error(`The post "${slug}" has no rewards section`);
 	}
@@ -325,10 +329,16 @@ export const parseGblSeason = ({
 		if (locale === AvailableLocales.en || !localHtml) {
 			continue;
 		}
-		const section =
-			documentOf(localHtml).getElementById('rewards')?.parentElement?.children[
-				changesIndex
-			];
+
+		const rewards = documentOf(localHtml)
+			.querySelector('article')
+			?.querySelectorAll(':scope > div')[6];
+
+		if (!rewards) {
+			throw new Error(`The post has no rewards section`);
+		}
+
+		const section = rewards?.parentElement?.children[changesIndex];
 		const localized = section ? readAttackChanges(section) : [];
 		if (localized.length === cards.length) {
 			localCards.set(locale, localized);

@@ -320,6 +320,12 @@ class GameMasterParser {
 		if (golisopodsh) {
 			golisopodsh.aliasId = 'golisopod';
 		}
+
+		// set mega slowbro to supermega
+		const megaSlowbro = pokemonDictionary.slowbro_mega;
+		if (megaSlowbro) {
+			megaSlowbro.isSuperMega = true;
+		}
 	}
 }
 

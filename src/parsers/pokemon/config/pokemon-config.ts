@@ -166,6 +166,7 @@ export const POKEMON_CONFIG = {
 		'shedinja',
 		'spewpa',
 		'clefable_mega',
+		'pyukumuku',
 	]),
 
 	// Pokemon that should be excluded

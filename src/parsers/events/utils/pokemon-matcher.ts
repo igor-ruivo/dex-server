@@ -371,14 +371,17 @@ class PokemonMatcher {
 		}
 
 		const specialCases: Record<string, string> = {
-			giratina: 'giratina_altered',
-			zacian: 'zacian_hero',
-			zamazenta: 'zamazenta_hero',
-			morpeko: 'morpeko_full_belly',
-			pumpkaboo: 'pumpkaboo_average',
-			gourgeist: 'gourgeist_average',
-			indeedee: 'indeedee_male',
-			urshifu: 'urshifu_single_strike',
+			'giratina': 'giratina_altered',
+			'zacian': 'zacian_hero',
+			'zamazenta': 'zamazenta_hero',
+			'morpeko': 'morpeko_full_belly',
+			'pumpkaboo': 'pumpkaboo_average',
+			'gourgeist': 'gourgeist_average',
+			'indeedee': 'indeedee_male',
+			'urshifu': 'urshifu_single_strike',
+			'tornadus': 'tornadus_therian',
+			'thundurus': 'thundurus_therian',
+			'and landorus (therians)': 'landorus_therian',
 		};
 		for (const [key, value] of Object.entries(specialCases)) {
 			if (currP.includes(key)) {

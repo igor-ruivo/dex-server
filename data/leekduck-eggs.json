@@ -594,50 +594,6 @@
 		}
 	},
 	{
-		"speciesId": "pichu",
-		"shiny": true,
-		"kind": "2",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
-		"speciesId": "togepi",
-		"shiny": true,
-		"kind": "2",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
 		"speciesId": "elekid",
 		"shiny": true,
 		"kind": "2",
@@ -704,7 +660,51 @@
 		}
 	},
 	{
-		"speciesId": "tadbulb",
+		"speciesId": "yamper",
+		"shiny": false,
+		"kind": "2",
+		"comment": {
+			"en": "",
+			"pt_br": "",
+			"de": "",
+			"es": "",
+			"es-MX": "",
+			"fr": "",
+			"hi": "",
+			"id": "",
+			"it": "",
+			"ja": "",
+			"ko": "",
+			"ru": "",
+			"th": "",
+			"tr": "",
+			"zh-Hant": ""
+		}
+	},
+	{
+		"speciesId": "swablu",
+		"shiny": true,
+		"kind": "2",
+		"comment": {
+			"en": "",
+			"pt_br": "",
+			"de": "",
+			"es": "",
+			"es-MX": "",
+			"fr": "",
+			"hi": "",
+			"id": "",
+			"it": "",
+			"ja": "",
+			"ko": "",
+			"ru": "",
+			"th": "",
+			"tr": "",
+			"zh-Hant": ""
+		}
+	},
+	{
+		"speciesId": "vulpix",
 		"shiny": true,
 		"kind": "2",
 		"comment": {
@@ -748,7 +748,7 @@
 		}
 	},
 	{
-		"speciesId": "snom",
+		"speciesId": "indeedee_male",
 		"shiny": true,
 		"kind": "5",
 		"comment": {
@@ -770,7 +770,7 @@
 		}
 	},
 	{
-		"speciesId": "fidough",
+		"speciesId": "snom",
 		"shiny": true,
 		"kind": "5",
 		"comment": {
@@ -814,29 +814,7 @@
 		}
 	},
 	{
-		"speciesId": "sizzlipede",
-		"shiny": true,
-		"kind": "5",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
-		"speciesId": "maschiff",
+		"speciesId": "flittle",
 		"shiny": false,
 		"kind": "5",
 		"comment": {
@@ -858,29 +836,7 @@
 		}
 	},
 	{
-		"speciesId": "mime_jr",
-		"shiny": true,
-		"kind": "5",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
-		"speciesId": "indeedee_male",
+		"speciesId": "lickitung",
 		"shiny": true,
 		"kind": "5",
 		"comment": {
@@ -1056,50 +1012,6 @@
 		}
 	},
 	{
-		"speciesId": "darumaka_galarian",
-		"shiny": true,
-		"kind": "7",
-		"comment": {
-			"en": "From Friend Gifts",
-			"pt_br": "From Friend Gifts",
-			"de": "From Friend Gifts",
-			"es": "From Friend Gifts",
-			"es-MX": "From Friend Gifts",
-			"fr": "From Friend Gifts",
-			"hi": "From Friend Gifts",
-			"id": "From Friend Gifts",
-			"it": "From Friend Gifts",
-			"ja": "From Friend Gifts",
-			"ko": "From Friend Gifts",
-			"ru": "From Friend Gifts",
-			"th": "From Friend Gifts",
-			"tr": "From Friend Gifts",
-			"zh-Hant": "From Friend Gifts"
-		}
-	},
-	{
-		"speciesId": "corsola_galarian",
-		"shiny": true,
-		"kind": "7",
-		"comment": {
-			"en": "From Friend Gifts",
-			"pt_br": "From Friend Gifts",
-			"de": "From Friend Gifts",
-			"es": "From Friend Gifts",
-			"es-MX": "From Friend Gifts",
-			"fr": "From Friend Gifts",
-			"hi": "From Friend Gifts",
-			"id": "From Friend Gifts",
-			"it": "From Friend Gifts",
-			"ja": "From Friend Gifts",
-			"ko": "From Friend Gifts",
-			"ru": "From Friend Gifts",
-			"th": "From Friend Gifts",
-			"tr": "From Friend Gifts",
-			"zh-Hant": "From Friend Gifts"
-		}
-	},
-	{
 		"speciesId": "zigzagoon_galarian",
 		"shiny": true,
 		"kind": "7",
@@ -1122,7 +1034,51 @@
 		}
 	},
 	{
+		"speciesId": "darumaka_galarian",
+		"shiny": true,
+		"kind": "7",
+		"comment": {
+			"en": "From Friend Gifts",
+			"pt_br": "From Friend Gifts",
+			"de": "From Friend Gifts",
+			"es": "From Friend Gifts",
+			"es-MX": "From Friend Gifts",
+			"fr": "From Friend Gifts",
+			"hi": "From Friend Gifts",
+			"id": "From Friend Gifts",
+			"it": "From Friend Gifts",
+			"ja": "From Friend Gifts",
+			"ko": "From Friend Gifts",
+			"ru": "From Friend Gifts",
+			"th": "From Friend Gifts",
+			"tr": "From Friend Gifts",
+			"zh-Hant": "From Friend Gifts"
+		}
+	},
+	{
 		"speciesId": "stunfisk_galarian",
+		"shiny": true,
+		"kind": "7",
+		"comment": {
+			"en": "From Friend Gifts",
+			"pt_br": "From Friend Gifts",
+			"de": "From Friend Gifts",
+			"es": "From Friend Gifts",
+			"es-MX": "From Friend Gifts",
+			"fr": "From Friend Gifts",
+			"hi": "From Friend Gifts",
+			"id": "From Friend Gifts",
+			"it": "From Friend Gifts",
+			"ja": "From Friend Gifts",
+			"ko": "From Friend Gifts",
+			"ru": "From Friend Gifts",
+			"th": "From Friend Gifts",
+			"tr": "From Friend Gifts",
+			"zh-Hant": "From Friend Gifts"
+		}
+	},
+	{
+		"speciesId": "corsola_galarian",
 		"shiny": true,
 		"kind": "7",
 		"comment": {
@@ -1188,28 +1144,6 @@
 		}
 	},
 	{
-		"speciesId": "sneasel_hisuian",
-		"shiny": true,
-		"kind": "7",
-		"comment": {
-			"en": "Route Rewards",
-			"pt_br": "Recompensas de Rota",
-			"de": "Routenbelohnungen",
-			"es": "Recompensas de rutas",
-			"es-MX": "Recompensas de rutas",
-			"fr": "Récompenses d'itinéraire",
-			"hi": "रूट रिवॉर्ड्स",
-			"id": "Hadiah Rute",
-			"it": "Ricompense del percorso",
-			"ja": "ルートの報酬",
-			"ko": "루트 보상",
-			"ru": "Награды за маршрут",
-			"th": "รางวัลเส้นทาง",
-			"tr": "Rota Ödülleri",
-			"zh-Hant": "路線獎勵"
-		}
-	},
-	{
 		"speciesId": "corsola_galarian",
 		"shiny": true,
 		"kind": "7",
@@ -1232,7 +1166,29 @@
 		}
 	},
 	{
-		"speciesId": "basculin",
+		"speciesId": "slowpoke_galarian",
+		"shiny": true,
+		"kind": "7",
+		"comment": {
+			"en": "Route Rewards",
+			"pt_br": "Recompensas de Rota",
+			"de": "Routenbelohnungen",
+			"es": "Recompensas de rutas",
+			"es-MX": "Recompensas de rutas",
+			"fr": "Récompenses d'itinéraire",
+			"hi": "रूट रिवॉर्ड्स",
+			"id": "Hadiah Rute",
+			"it": "Ricompense del percorso",
+			"ja": "ルートの報酬",
+			"ko": "루트 보상",
+			"ru": "Награды за маршрут",
+			"th": "รางวัลเส้นทาง",
+			"tr": "Rota Ödülleri",
+			"zh-Hant": "路線獎勵"
+		}
+	},
+	{
+		"speciesId": "sneasel_hisuian",
 		"shiny": true,
 		"kind": "7",
 		"comment": {
@@ -1276,7 +1232,7 @@
 		}
 	},
 	{
-		"speciesId": "slowpoke_galarian",
+		"speciesId": "basculin",
 		"shiny": true,
 		"kind": "7",
 		"comment": {
@@ -1364,51 +1320,29 @@
 		}
 	},
 	{
-		"speciesId": "frigibax",
-		"shiny": true,
-		"kind": "10",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
-		"speciesId": "impidimp",
-		"shiny": true,
-		"kind": "10",
-		"comment": {
-			"en": "",
-			"pt_br": "",
-			"de": "",
-			"es": "",
-			"es-MX": "",
-			"fr": "",
-			"hi": "",
-			"id": "",
-			"it": "",
-			"ja": "",
-			"ko": "",
-			"ru": "",
-			"th": "",
-			"tr": "",
-			"zh-Hant": ""
-		}
-	},
-	{
 		"speciesId": "dratini",
+		"shiny": true,
+		"kind": "10",
+		"comment": {
+			"en": "",
+			"pt_br": "",
+			"de": "",
+			"es": "",
+			"es-MX": "",
+			"fr": "",
+			"hi": "",
+			"id": "",
+			"it": "",
+			"ja": "",
+			"ko": "",
+			"ru": "",
+			"th": "",
+			"tr": "",
+			"zh-Hant": ""
+		}
+	},
+	{
+		"speciesId": "goomy",
 		"shiny": true,
 		"kind": "10",
 		"comment": {

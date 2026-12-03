@@ -8,7 +8,7 @@
 		"fastMoveDmg": 23,
 		"chargedMoveDmg": 128,
 		"dpsRank": 1,
-		"tdoRank": 8
+		"tdoRank": 10
 	},
 	"rampardos_shadow": {
 		"fastMove": "SMACK_DOWN",
@@ -19,7 +19,7 @@
 		"fastMoveDmg": 23,
 		"chargedMoveDmg": 133,
 		"dpsRank": 2,
-		"tdoRank": 68
+		"tdoRank": 69
 	},
 	"rhyperior_shadow": {
 		"fastMove": "SMACK_DOWN",
@@ -30,7 +30,7 @@
 		"fastMoveDmg": 19,
 		"chargedMoveDmg": 161,
 		"dpsRank": 3,
-		"tdoRank": 4
+		"tdoRank": 5
 	},
 	"gigalith_shadow": {
 		"fastMove": "LOCK_ON",
@@ -41,7 +41,7 @@
 		"fastMoveDmg": 2,
 		"chargedMoveDmg": 193,
 		"dpsRank": 4,
-		"tdoRank": 13
+		"tdoRank": 15
 	},
 	"tyrantrum_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -85,7 +85,7 @@
 		"fastMoveDmg": 19,
 		"chargedMoveDmg": 110,
 		"dpsRank": 8,
-		"tdoRank": 6
+		"tdoRank": 8
 	},
 	"tyranitar_shadow": {
 		"fastMove": "SMACK_DOWN",
@@ -96,7 +96,7 @@
 		"fastMoveDmg": 20,
 		"chargedMoveDmg": 160,
 		"dpsRank": 9,
-		"tdoRank": 9
+		"tdoRank": 11
 	},
 	"glimmora": {
 		"fastMove": "ROCK_THROW",
@@ -118,7 +118,7 @@
 		"fastMoveDmg": 2,
 		"chargedMoveDmg": 161,
 		"dpsRank": 11,
-		"tdoRank": 11
+		"tdoRank": 13
 	},
 	"landorus_incarnate_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -140,7 +140,7 @@
 		"fastMoveDmg": 18,
 		"chargedMoveDmg": 101,
 		"dpsRank": 13,
-		"tdoRank": 75
+		"tdoRank": 77
 	},
 	"rhyperior": {
 		"fastMove": "SMACK_DOWN",
@@ -151,7 +151,7 @@
 		"fastMoveDmg": 16,
 		"chargedMoveDmg": 134,
 		"dpsRank": 14,
-		"tdoRank": 3
+		"tdoRank": 4
 	},
 	"rayquaza_mega": {
 		"fastMove": "DRAGON_TAIL",
@@ -162,7 +162,18 @@
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 109,
 		"dpsRank": 15,
-		"tdoRank": 5
+		"tdoRank": 6
+	},
+	"regirock_shadow": {
+		"fastMove": "LOCK_ON",
+		"chargedMove": "METEOR_BEAM",
+		"dps": 24.397807636953246,
+		"tdo": 1057.8762396182433,
+		"speciesId": "regirock_shadow",
+		"fastMoveDmg": 2,
+		"chargedMoveDmg": 155,
+		"dpsRank": 16,
+		"tdoRank": 3
 	},
 	"archeops_shadow": {
 		"fastMove": "WING_ATTACK",
@@ -172,7 +183,7 @@
 		"speciesId": "archeops_shadow",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 123,
-		"dpsRank": 16,
+		"dpsRank": 17,
 		"tdoRank": 115
 	},
 	"aurorus_shadow": {
@@ -183,7 +194,7 @@
 		"speciesId": "aurorus_shadow",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 161,
-		"dpsRank": 17,
+		"dpsRank": 18,
 		"tdoRank": 25
 	},
 	"aggron_shadow": {
@@ -194,8 +205,19 @@
 		"speciesId": "aggron_shadow",
 		"fastMoveDmg": 16,
 		"chargedMoveDmg": 170,
-		"dpsRank": 18,
+		"dpsRank": 19,
 		"tdoRank": 23
+	},
+	"golem_alolan_shadow": {
+		"fastMove": "ROCK_THROW",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 23.714169818909255,
+		"tdo": 675.9686873784503,
+		"speciesId": "golem_alolan_shadow",
+		"fastMoveDmg": 17,
+		"chargedMoveDmg": 97,
+		"dpsRank": 20,
+		"tdoRank": 42
 	},
 	"tyrantrum": {
 		"fastMove": "ROCK_THROW",
@@ -205,7 +227,7 @@
 		"speciesId": "tyrantrum",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 161,
-		"dpsRank": 19,
+		"dpsRank": 21,
 		"tdoRank": 24
 	},
 	"terrakion": {
@@ -216,7 +238,7 @@
 		"speciesId": "terrakion",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 98,
-		"dpsRank": 20,
+		"dpsRank": 22,
 		"tdoRank": 16
 	},
 	"omastar_shadow": {
@@ -227,7 +249,7 @@
 		"speciesId": "omastar_shadow",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 95,
-		"dpsRank": 21,
+		"dpsRank": 23,
 		"tdoRank": 53
 	},
 	"crustle_shadow": {
@@ -238,7 +260,7 @@
 		"speciesId": "crustle_shadow",
 		"fastMoveDmg": 16,
 		"chargedMoveDmg": 128,
-		"dpsRank": 22,
+		"dpsRank": 24,
 		"tdoRank": 58
 	},
 	"heracross_mega": {
@@ -249,19 +271,19 @@
 		"speciesId": "heracross_mega",
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 70,
-		"dpsRank": 23,
-		"tdoRank": 12
+		"dpsRank": 25,
+		"tdoRank": 14
 	},
-	"golem_alolan_shadow": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "STONE_EDGE",
-		"dps": 22.841231839745088,
-		"tdo": 651.0857273404446,
-		"speciesId": "golem_alolan_shadow",
-		"fastMoveDmg": 17,
-		"chargedMoveDmg": 136,
-		"dpsRank": 24,
-		"tdoRank": 44
+	"armaldo_shadow": {
+		"fastMove": "FURY_CUTTER",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 22.910164695321495,
+		"tdo": 552.5155003806371,
+		"speciesId": "armaldo_shadow",
+		"fastMoveDmg": 4,
+		"chargedMoveDmg": 102,
+		"dpsRank": 26,
+		"tdoRank": 85
 	},
 	"golem_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -271,8 +293,8 @@
 		"speciesId": "golem_shadow",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 136,
-		"dpsRank": 25,
-		"tdoRank": 45
+		"dpsRank": 27,
+		"tdoRank": 46
 	},
 	"tyranitar": {
 		"fastMove": "SMACK_DOWN",
@@ -282,8 +304,19 @@
 		"speciesId": "tyranitar",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 133,
-		"dpsRank": 26,
-		"tdoRank": 7
+		"dpsRank": 28,
+		"tdoRank": 9
+	},
+	"carracosta_shadow": {
+		"fastMove": "ROCK_THROW",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 21.94089658104656,
+		"tdo": 589.9136407000341,
+		"speciesId": "carracosta_shadow",
+		"fastMoveDmg": 16,
+		"chargedMoveDmg": 89,
+		"dpsRank": 29,
+		"tdoRank": 65
 	},
 	"kleavor": {
 		"fastMove": "FURY_CUTTER",
@@ -293,7 +326,7 @@
 		"speciesId": "kleavor",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 96,
-		"dpsRank": 27,
+		"dpsRank": 30,
 		"tdoRank": 59
 	},
 	"darmanitan_standard_shadow": {
@@ -304,7 +337,7 @@
 		"speciesId": "darmanitan_standard_shadow",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 100,
-		"dpsRank": 28,
+		"dpsRank": 31,
 		"tdoRank": 121
 	},
 	"reshiram_shadow": {
@@ -315,7 +348,7 @@
 		"speciesId": "reshiram_shadow",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 145,
-		"dpsRank": 29,
+		"dpsRank": 32,
 		"tdoRank": 34
 	},
 	"excadrill_shadow": {
@@ -326,8 +359,8 @@
 		"speciesId": "excadrill_shadow",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 97,
-		"dpsRank": 30,
-		"tdoRank": 89
+		"dpsRank": 33,
+		"tdoRank": 91
 	},
 	"blaziken_mega": {
 		"fastMove": "COUNTER",
@@ -337,19 +370,8 @@
 		"speciesId": "blaziken_mega",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 143,
-		"dpsRank": 31,
+		"dpsRank": 34,
 		"tdoRank": 50
-	},
-	"armaldo_shadow": {
-		"fastMove": "FURY_CUTTER",
-		"chargedMove": "ROCK_BLAST",
-		"dps": 21.373815274909727,
-		"tdo": 515.4639610282528,
-		"speciesId": "armaldo_shadow",
-		"fastMoveDmg": 4,
-		"chargedMoveDmg": 68,
-		"dpsRank": 32,
-		"tdoRank": 96
 	},
 	"conkeldurr_shadow": {
 		"fastMove": "FORCE_PALM",
@@ -359,7 +381,7 @@
 		"speciesId": "conkeldurr_shadow",
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 129,
-		"dpsRank": 33,
+		"dpsRank": 35,
 		"tdoRank": 62
 	},
 	"aggron_mega": {
@@ -370,7 +392,7 @@
 		"speciesId": "aggron_mega",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 146,
-		"dpsRank": 34,
+		"dpsRank": 36,
 		"tdoRank": 2
 	},
 	"stonjourner": {
@@ -381,7 +403,7 @@
 		"speciesId": "stonjourner",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 85,
-		"dpsRank": 35,
+		"dpsRank": 37,
 		"tdoRank": 28
 	},
 	"archeops": {
@@ -392,7 +414,7 @@
 		"speciesId": "archeops",
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 103,
-		"dpsRank": 36,
+		"dpsRank": 38,
 		"tdoRank": 103
 	},
 	"sudowoodo_shadow": {
@@ -403,7 +425,7 @@
 		"speciesId": "sudowoodo_shadow",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 146,
-		"dpsRank": 37,
+		"dpsRank": 39,
 		"tdoRank": 110
 	},
 	"lycanroc_dusk": {
@@ -414,7 +436,7 @@
 		"speciesId": "lycanroc_dusk",
 		"fastMoveDmg": 16,
 		"chargedMoveDmg": 125,
-		"dpsRank": 38,
+		"dpsRank": 40,
 		"tdoRank": 106
 	},
 	"kyurem_black": {
@@ -425,7 +447,7 @@
 		"speciesId": "kyurem_black",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 136,
-		"dpsRank": 39,
+		"dpsRank": 41,
 		"tdoRank": 17
 	},
 	"lycanroc_midday": {
@@ -436,7 +458,7 @@
 		"speciesId": "lycanroc_midday",
 		"fastMoveDmg": 16,
 		"chargedMoveDmg": 123,
-		"dpsRank": 40,
+		"dpsRank": 42,
 		"tdoRank": 105
 	},
 	"aerodactyl": {
@@ -447,8 +469,8 @@
 		"speciesId": "aerodactyl",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 85,
-		"dpsRank": 41,
-		"tdoRank": 72
+		"dpsRank": 43,
+		"tdoRank": 74
 	},
 	"hippowdon_shadow": {
 		"fastMove": "SAND_ATTACK",
@@ -458,7 +480,7 @@
 		"speciesId": "hippowdon_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 57,
-		"dpsRank": 42,
+		"dpsRank": 44,
 		"tdoRank": 33
 	},
 	"aggron": {
@@ -469,7 +491,7 @@
 		"speciesId": "aggron",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 142,
-		"dpsRank": 43,
+		"dpsRank": 45,
 		"tdoRank": 19
 	},
 	"aurorus": {
@@ -480,7 +502,7 @@
 		"speciesId": "aurorus",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 134,
-		"dpsRank": 44,
+		"dpsRank": 46,
 		"tdoRank": 21
 	},
 	"landorus_incarnate": {
@@ -491,7 +513,7 @@
 		"speciesId": "landorus_incarnate",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 82,
-		"dpsRank": 45,
+		"dpsRank": 47,
 		"tdoRank": 38
 	},
 	"nihilego": {
@@ -502,19 +524,8 @@
 		"speciesId": "nihilego",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 95,
-		"dpsRank": 46,
-		"tdoRank": 10
-	},
-	"regirock_shadow": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "STONE_EDGE",
-		"dps": 20.220937753565995,
-		"tdo": 876.7693356142987,
-		"speciesId": "regirock_shadow",
-		"fastMoveDmg": 15,
-		"chargedMoveDmg": 117,
-		"dpsRank": 47,
-		"tdoRank": 14
+		"dpsRank": 48,
+		"tdoRank": 12
 	},
 	"heatran_shadow": {
 		"fastMove": "FIRE_SPIN",
@@ -524,8 +535,8 @@
 		"speciesId": "heatran_shadow",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 133,
-		"dpsRank": 48,
-		"tdoRank": 41
+		"dpsRank": 49,
+		"tdoRank": 43
 	},
 	"pangoro_shadow": {
 		"fastMove": "SNARL",
@@ -535,7 +546,7 @@
 		"speciesId": "pangoro_shadow",
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 86,
-		"dpsRank": 49,
+		"dpsRank": 50,
 		"tdoRank": 112
 	},
 	"lycanroc_midnight": {
@@ -546,8 +557,8 @@
 		"speciesId": "lycanroc_midnight",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 117,
-		"dpsRank": 50,
-		"tdoRank": 82
+		"dpsRank": 51,
+		"tdoRank": 84
 	},
 	"machamp_shadow": {
 		"fastMove": "KARATE_CHOP",
@@ -557,19 +568,8 @@
 		"speciesId": "machamp_shadow",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 89,
-		"dpsRank": 51,
-		"tdoRank": 102
-	},
-	"carracosta_shadow": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "ANCIENT_POWER",
-		"dps": 19.89647138407624,
-		"tdo": 534.9462282869302,
-		"speciesId": "carracosta_shadow",
-		"fastMoveDmg": 16,
-		"chargedMoveDmg": 83,
 		"dpsRank": 52,
-		"tdoRank": 86
+		"tdoRank": 102
 	},
 	"stakataka": {
 		"fastMove": "ROCK_THROW",
@@ -582,6 +582,17 @@
 		"dpsRank": 53,
 		"tdoRank": 18
 	},
+	"golem_alolan": {
+		"fastMove": "ROLLOUT",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 19.856778052381284,
+		"tdo": 679.2172360256735,
+		"speciesId": "golem_alolan",
+		"fastMoveDmg": 17,
+		"chargedMoveDmg": 81,
+		"dpsRank": 54,
+		"tdoRank": 41
+	},
 	"moltres_shadow": {
 		"fastMove": "FIRE_SPIN",
 		"chargedMove": "ANCIENT_POWER",
@@ -590,8 +601,8 @@
 		"speciesId": "moltres_shadow",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 89,
-		"dpsRank": 54,
-		"tdoRank": 80
+		"dpsRank": 55,
+		"tdoRank": 82
 	},
 	"kyurem_white": {
 		"fastMove": "DRAGON_BREATH",
@@ -601,7 +612,7 @@
 		"speciesId": "kyurem_white",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 91,
-		"dpsRank": 55,
+		"dpsRank": 56,
 		"tdoRank": 26
 	},
 	"ampharos_mega": {
@@ -612,7 +623,7 @@
 		"speciesId": "ampharos_mega",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 98,
-		"dpsRank": 56,
+		"dpsRank": 57,
 		"tdoRank": 29
 	},
 	"omastar": {
@@ -623,7 +634,7 @@
 		"speciesId": "omastar",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 80,
-		"dpsRank": 57,
+		"dpsRank": 58,
 		"tdoRank": 52
 	},
 	"kabutops_shadow": {
@@ -634,7 +645,7 @@
 		"speciesId": "kabutops_shadow",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 94,
-		"dpsRank": 58,
+		"dpsRank": 59,
 		"tdoRank": 126
 	},
 	"emboar_shadow": {
@@ -645,7 +656,7 @@
 		"speciesId": "emboar_shadow",
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 90,
-		"dpsRank": 59,
+		"dpsRank": 60,
 		"tdoRank": 117
 	},
 	"crustle": {
@@ -656,7 +667,7 @@
 		"speciesId": "crustle",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 107,
-		"dpsRank": 60,
+		"dpsRank": 61,
 		"tdoRank": 56
 	},
 	"boldore_shadow": {
@@ -667,7 +678,7 @@
 		"speciesId": "boldore_shadow",
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 81,
-		"dpsRank": 61,
+		"dpsRank": 62,
 		"tdoRank": 146
 	},
 	"zapdos_shadow": {
@@ -678,8 +689,19 @@
 		"speciesId": "zapdos_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 90,
-		"dpsRank": 62,
-		"tdoRank": 79
+		"dpsRank": 63,
+		"tdoRank": 81
+	},
+	"regirock": {
+		"fastMove": "LOCK_ON",
+		"chargedMove": "METEOR_BEAM",
+		"dps": 19.398992519338076,
+		"tdo": 1009.3563020897006,
+		"speciesId": "regirock",
+		"fastMoveDmg": 1,
+		"chargedMoveDmg": 129,
+		"dpsRank": 64,
+		"tdoRank": 7
 	},
 	"starmie_mega": {
 		"fastMove": "HIDDEN_POWER_ROCK",
@@ -689,7 +711,7 @@
 		"speciesId": "starmie_mega",
 		"fastMoveDmg": 18,
 		"chargedMoveDmg": 93,
-		"dpsRank": 63,
+		"dpsRank": 65,
 		"tdoRank": 51
 	},
 	"mamoswine_shadow": {
@@ -700,8 +722,8 @@
 		"speciesId": "mamoswine_shadow",
 		"fastMoveDmg": 18,
 		"chargedMoveDmg": 88,
-		"dpsRank": 64,
-		"tdoRank": 94
+		"dpsRank": 66,
+		"tdoRank": 96
 	},
 	"rhydon_shadow": {
 		"fastMove": "MUD_SLAP",
@@ -711,8 +733,8 @@
 		"speciesId": "rhydon_shadow",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 142,
-		"dpsRank": 65,
-		"tdoRank": 76
+		"dpsRank": 67,
+		"tdoRank": 78
 	},
 	"golem": {
 		"fastMove": "ROCK_THROW",
@@ -722,18 +744,7 @@
 		"speciesId": "golem",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 113,
-		"dpsRank": 66,
-		"tdoRank": 46
-	},
-	"golem_alolan": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "STONE_EDGE",
-		"dps": 19.019670305329722,
-		"tdo": 650.5832850036015,
-		"speciesId": "golem_alolan",
-		"fastMoveDmg": 14,
-		"chargedMoveDmg": 113,
-		"dpsRank": 67,
+		"dpsRank": 68,
 		"tdoRank": 47
 	},
 	"minior_core": {
@@ -744,8 +755,19 @@
 		"speciesId": "minior_core",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 89,
-		"dpsRank": 68,
+		"dpsRank": 69,
 		"tdoRank": 150
+	},
+	"armaldo": {
+		"fastMove": "FURY_CUTTER",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 18.878890613889393,
+		"tdo": 546.3538259170898,
+		"speciesId": "armaldo",
+		"fastMoveDmg": 3,
+		"chargedMoveDmg": 85,
+		"dpsRank": 70,
+		"tdoRank": 87
 	},
 	"arcanine_hisuian": {
 		"fastMove": "SNARL",
@@ -755,7 +777,7 @@
 		"speciesId": "arcanine_hisuian",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 88,
-		"dpsRank": 69,
+		"dpsRank": 71,
 		"tdoRank": 55
 	},
 	"marshadow": {
@@ -766,8 +788,8 @@
 		"speciesId": "marshadow",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 84,
-		"dpsRank": 70,
-		"tdoRank": 43
+		"dpsRank": 72,
+		"tdoRank": 45
 	},
 	"rayquaza": {
 		"fastMove": "DRAGON_TAIL",
@@ -777,7 +799,7 @@
 		"speciesId": "rayquaza",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 83,
-		"dpsRank": 71,
+		"dpsRank": 73,
 		"tdoRank": 54
 	},
 	"reshiram": {
@@ -788,8 +810,19 @@
 		"speciesId": "reshiram",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 121,
-		"dpsRank": 72,
+		"dpsRank": 74,
 		"tdoRank": 31
+	},
+	"graveler_alolan_shadow": {
+		"fastMove": "ROCK_THROW",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 18.539238180636737,
+		"tdo": 348.5694220698688,
+		"speciesId": "graveler_alolan_shadow",
+		"fastMoveDmg": 14,
+		"chargedMoveDmg": 77,
+		"dpsRank": 75,
+		"tdoRank": 159
 	},
 	"graveler_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -799,8 +832,8 @@
 		"speciesId": "graveler_shadow",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 77,
-		"dpsRank": 73,
-		"tdoRank": 158
+		"dpsRank": 76,
+		"tdoRank": 160
 	},
 	"darmanitan_standard": {
 		"fastMove": "FIRE_FANG",
@@ -810,7 +843,7 @@
 		"speciesId": "darmanitan_standard",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 83,
-		"dpsRank": 74,
+		"dpsRank": 77,
 		"tdoRank": 116
 	},
 	"excadrill": {
@@ -821,8 +854,8 @@
 		"speciesId": "excadrill",
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 81,
-		"dpsRank": 75,
-		"tdoRank": 88
+		"dpsRank": 78,
+		"tdoRank": 90
 	},
 	"sudowoodo": {
 		"fastMove": "ROCK_THROW",
@@ -832,7 +865,7 @@
 		"speciesId": "sudowoodo",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 122,
-		"dpsRank": 76,
+		"dpsRank": 79,
 		"tdoRank": 100
 	},
 	"blaziken_shadow": {
@@ -843,8 +876,19 @@
 		"speciesId": "blaziken_shadow",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 128,
-		"dpsRank": 77,
+		"dpsRank": 80,
 		"tdoRank": 145
+	},
+	"carracosta": {
+		"fastMove": "ROCK_THROW",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 18.104140121376734,
+		"tdo": 584.1081068947276,
+		"speciesId": "carracosta",
+		"fastMoveDmg": 13,
+		"chargedMoveDmg": 74,
+		"dpsRank": 81,
+		"tdoRank": 70
 	},
 	"tangrowth_shadow": {
 		"fastMove": "VINE_WHIP",
@@ -854,8 +898,8 @@
 		"speciesId": "tangrowth_shadow",
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 80,
-		"dpsRank": 78,
-		"tdoRank": 78
+		"dpsRank": 82,
+		"tdoRank": 80
 	},
 	"diancie": {
 		"fastMove": "ROCK_THROW",
@@ -865,19 +909,8 @@
 		"speciesId": "diancie",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 74,
-		"dpsRank": 79,
+		"dpsRank": 83,
 		"tdoRank": 49
-	},
-	"graveler_alolan_shadow": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "ROCK_BLAST",
-		"dps": 17.9269306703492,
-		"tdo": 337.05699243762615,
-		"speciesId": "graveler_alolan_shadow",
-		"fastMoveDmg": 14,
-		"chargedMoveDmg": 52,
-		"dpsRank": 80,
-		"tdoRank": 165
 	},
 	"mienshao": {
 		"fastMove": "FORCE_PALM",
@@ -887,8 +920,8 @@
 		"speciesId": "mienshao",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 114,
-		"dpsRank": 81,
-		"tdoRank": 156
+		"dpsRank": 84,
+		"tdoRank": 157
 	},
 	"starmie_shadow": {
 		"fastMove": "HIDDEN_POWER_ROCK",
@@ -898,7 +931,7 @@
 		"speciesId": "starmie_shadow",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 86,
-		"dpsRank": 82,
+		"dpsRank": 85,
 		"tdoRank": 141
 	},
 	"landorus_therian": {
@@ -909,7 +942,7 @@
 		"speciesId": "landorus_therian",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 127,
-		"dpsRank": 83,
+		"dpsRank": 86,
 		"tdoRank": 64
 	},
 	"klawf": {
@@ -920,19 +953,8 @@
 		"speciesId": "klawf",
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 71,
-		"dpsRank": 84,
-		"tdoRank": 93
-	},
-	"armaldo": {
-		"fastMove": "FURY_CUTTER",
-		"chargedMove": "ROCK_BLAST",
-		"dps": 17.666966853320112,
-		"tdo": 511.2808337138451,
-		"speciesId": "armaldo",
-		"fastMoveDmg": 3,
-		"chargedMoveDmg": 57,
-		"dpsRank": 85,
-		"tdoRank": 99
+		"dpsRank": 87,
+		"tdoRank": 95
 	},
 	"conkeldurr": {
 		"fastMove": "FORCE_PALM",
@@ -942,7 +964,7 @@
 		"speciesId": "conkeldurr",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 108,
-		"dpsRank": 86,
+		"dpsRank": 88,
 		"tdoRank": 63
 	},
 	"avalugg_hisuian": {
@@ -953,7 +975,7 @@
 		"speciesId": "avalugg_hisuian",
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 82,
-		"dpsRank": 87,
+		"dpsRank": 89,
 		"tdoRank": 22
 	},
 	"ampharos_shadow": {
@@ -964,7 +986,7 @@
 		"speciesId": "ampharos_shadow",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 86,
-		"dpsRank": 88,
+		"dpsRank": 90,
 		"tdoRank": 120
 	},
 	"heatran": {
@@ -975,7 +997,7 @@
 		"speciesId": "heatran",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 111,
-		"dpsRank": 89,
+		"dpsRank": 91,
 		"tdoRank": 40
 	},
 	"hippowdon": {
@@ -986,7 +1008,7 @@
 		"speciesId": "hippowdon",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 48,
-		"dpsRank": 90,
+		"dpsRank": 92,
 		"tdoRank": 36
 	},
 	"machamp": {
@@ -997,8 +1019,8 @@
 		"speciesId": "machamp",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 74,
-		"dpsRank": 91,
-		"tdoRank": 97
+		"dpsRank": 93,
+		"tdoRank": 98
 	},
 	"kabutops": {
 		"fastMove": "FURY_CUTTER",
@@ -1008,7 +1030,7 @@
 		"speciesId": "kabutops",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 118,
-		"dpsRank": 92,
+		"dpsRank": 94,
 		"tdoRank": 122
 	},
 	"lunatone": {
@@ -1019,7 +1041,7 @@
 		"speciesId": "lunatone",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 69,
-		"dpsRank": 93,
+		"dpsRank": 95,
 		"tdoRank": 108
 	},
 	"solrock": {
@@ -1030,7 +1052,7 @@
 		"speciesId": "solrock",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 69,
-		"dpsRank": 94,
+		"dpsRank": 96,
 		"tdoRank": 109
 	},
 	"gholdengo": {
@@ -1041,8 +1063,8 @@
 		"speciesId": "gholdengo",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 85,
-		"dpsRank": 95,
-		"tdoRank": 65
+		"dpsRank": 97,
+		"tdoRank": 66
 	},
 	"hitmonlee_shadow": {
 		"fastMove": "DOUBLE_KICK",
@@ -1052,7 +1074,7 @@
 		"speciesId": "hitmonlee_shadow",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 120,
-		"dpsRank": 96,
+		"dpsRank": 98,
 		"tdoRank": 170
 	},
 	"toucannon_shadow": {
@@ -1063,7 +1085,7 @@
 		"speciesId": "toucannon_shadow",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 57,
-		"dpsRank": 97,
+		"dpsRank": 99,
 		"tdoRank": 152
 	},
 	"flygon_shadow": {
@@ -1074,7 +1096,7 @@
 		"speciesId": "flygon_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 110,
-		"dpsRank": 98,
+		"dpsRank": 100,
 		"tdoRank": 132
 	},
 	"pangoro": {
@@ -1085,7 +1107,7 @@
 		"speciesId": "pangoro",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 72,
-		"dpsRank": 99,
+		"dpsRank": 101,
 		"tdoRank": 113
 	},
 	"zapdos": {
@@ -1096,8 +1118,8 @@
 		"speciesId": "zapdos",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 75,
-		"dpsRank": 100,
-		"tdoRank": 73
+		"dpsRank": 102,
+		"tdoRank": 75
 	},
 	"moltres": {
 		"fastMove": "FIRE_SPIN",
@@ -1107,8 +1129,8 @@
 		"speciesId": "moltres",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 74,
-		"dpsRank": 101,
-		"tdoRank": 77
+		"dpsRank": 103,
+		"tdoRank": 79
 	},
 	"zapdos_galarian": {
 		"fastMove": "COUNTER",
@@ -1118,8 +1140,8 @@
 		"speciesId": "zapdos_galarian",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 74,
-		"dpsRank": 102,
-		"tdoRank": 67
+		"dpsRank": 104,
+		"tdoRank": 68
 	},
 	"articuno_galarian": {
 		"fastMove": "PSYCHO_CUT",
@@ -1129,30 +1151,8 @@
 		"speciesId": "articuno_galarian",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 74,
-		"dpsRank": 103,
-		"tdoRank": 60
-	},
-	"regirock": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "STONE_EDGE",
-		"dps": 16.43175308980856,
-		"tdo": 854.9667473218915,
-		"speciesId": "regirock",
-		"fastMoveDmg": 12,
-		"chargedMoveDmg": 97,
-		"dpsRank": 104,
-		"tdoRank": 15
-	},
-	"carracosta": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "ANCIENT_POWER",
-		"dps": 16.418227652232886,
-		"tdo": 529.7141873746801,
-		"speciesId": "carracosta",
-		"fastMoveDmg": 13,
-		"chargedMoveDmg": 69,
 		"dpsRank": 105,
-		"tdoRank": 87
+		"tdoRank": 60
 	},
 	"probopass_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -1163,7 +1163,7 @@
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 65,
 		"dpsRank": 106,
-		"tdoRank": 92
+		"tdoRank": 94
 	},
 	"melmetal": {
 		"fastMove": "THUNDER_SHOCK",
@@ -1218,7 +1218,7 @@
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 119,
 		"dpsRank": 111,
-		"tdoRank": 74
+		"tdoRank": 76
 	},
 	"mamoswine": {
 		"fastMove": "MUD_SLAP",
@@ -1229,7 +1229,7 @@
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 73,
 		"dpsRank": 112,
-		"tdoRank": 95
+		"tdoRank": 97
 	},
 	"heracross": {
 		"fastMove": "FURY_CUTTER",
@@ -1262,7 +1262,7 @@
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 105,
 		"dpsRank": 115,
-		"tdoRank": 90
+		"tdoRank": 92
 	},
 	"graveler": {
 		"fastMove": "ROCK_THROW",
@@ -1275,6 +1275,17 @@
 		"dpsRank": 116,
 		"tdoRank": 154
 	},
+	"graveler_alolan": {
+		"fastMove": "ROCK_THROW",
+		"chargedMove": "ROCK_SLIDE",
+		"dps": 15.87725956376181,
+		"tdo": 358.22361356879236,
+		"speciesId": "graveler_alolan",
+		"fastMoveDmg": 12,
+		"chargedMoveDmg": 64,
+		"dpsRank": 117,
+		"tdoRank": 155
+	},
 	"torterra_shadow": {
 		"fastMove": "RAZOR_LEAF",
 		"chargedMove": "STONE_EDGE",
@@ -1283,7 +1294,7 @@
 		"speciesId": "torterra_shadow",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 109,
-		"dpsRank": 117,
+		"dpsRank": 118,
 		"tdoRank": 114
 	},
 	"beheeyem": {
@@ -1294,7 +1305,7 @@
 		"speciesId": "beheeyem",
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 71,
-		"dpsRank": 118,
+		"dpsRank": 119,
 		"tdoRank": 128
 	},
 	"garganacl": {
@@ -1305,8 +1316,8 @@
 		"speciesId": "garganacl",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 45,
-		"dpsRank": 119,
-		"tdoRank": 42
+		"dpsRank": 120,
+		"tdoRank": 44
 	},
 	"braviary": {
 		"fastMove": "STEEL_WING",
@@ -1316,7 +1327,7 @@
 		"speciesId": "braviary",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 74,
-		"dpsRank": 120,
+		"dpsRank": 121,
 		"tdoRank": 111
 	},
 	"archen_shadow": {
@@ -1327,8 +1338,8 @@
 		"speciesId": "archen_shadow",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 91,
-		"dpsRank": 121,
-		"tdoRank": 237
+		"dpsRank": 122,
+		"tdoRank": 238
 	},
 	"blaziken": {
 		"fastMove": "COUNTER",
@@ -1338,7 +1349,7 @@
 		"speciesId": "blaziken",
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 106,
-		"dpsRank": 122,
+		"dpsRank": 123,
 		"tdoRank": 142
 	},
 	"mew": {
@@ -1349,7 +1360,7 @@
 		"speciesId": "mew",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 67,
-		"dpsRank": 123,
+		"dpsRank": 124,
 		"tdoRank": 48
 	},
 	"lairon_shadow": {
@@ -1360,19 +1371,8 @@
 		"speciesId": "lairon_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 74,
-		"dpsRank": 124,
-		"tdoRank": 153
-	},
-	"graveler_alolan": {
-		"fastMove": "ROCK_THROW",
-		"chargedMove": "STONE_EDGE",
-		"dps": 15.326389430038335,
-		"tdo": 345.794850965456,
-		"speciesId": "graveler_alolan",
-		"fastMoveDmg": 12,
-		"chargedMoveDmg": 90,
 		"dpsRank": 125,
-		"tdoRank": 160
+		"tdoRank": 153
 	},
 	"dudunsparce": {
 		"fastMove": "ROLLOUT",
@@ -1383,7 +1383,7 @@
 		"fastMoveDmg": 13,
 		"chargedMoveDmg": 61,
 		"dpsRank": 126,
-		"tdoRank": 81
+		"tdoRank": 83
 	},
 	"durant": {
 		"fastMove": "METAL_CLAW",
@@ -1416,7 +1416,7 @@
 		"fastMoveDmg": 15,
 		"chargedMoveDmg": 67,
 		"dpsRank": 129,
-		"tdoRank": 69
+		"tdoRank": 71
 	},
 	"yanmega": {
 		"fastMove": "BUG_BITE",
@@ -1482,7 +1482,7 @@
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 69,
 		"dpsRank": 135,
-		"tdoRank": 85
+		"tdoRank": 89
 	},
 	"cradily_shadow": {
 		"fastMove": "INFESTATION",
@@ -1504,7 +1504,7 @@
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 100,
 		"dpsRank": 137,
-		"tdoRank": 163
+		"tdoRank": 164
 	},
 	"tangrowth": {
 		"fastMove": "VINE_WHIP",
@@ -1515,7 +1515,7 @@
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 66,
 		"dpsRank": 138,
-		"tdoRank": 83
+		"tdoRank": 86
 	},
 	"gogoat": {
 		"fastMove": "VINE_WHIP",
@@ -1526,7 +1526,7 @@
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 63,
 		"dpsRank": 139,
-		"tdoRank": 98
+		"tdoRank": 99
 	},
 	"ampharos": {
 		"fastMove": "VOLT_SWITCH",
@@ -1592,7 +1592,7 @@
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 63,
 		"dpsRank": 145,
-		"tdoRank": 226
+		"tdoRank": 227
 	},
 	"geodude_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -1603,7 +1603,7 @@
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 63,
 		"dpsRank": 146,
-		"tdoRank": 227
+		"tdoRank": 228
 	},
 	"lairon": {
 		"fastMove": "METAL_CLAW",
@@ -1625,7 +1625,7 @@
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 61,
 		"dpsRank": 148,
-		"tdoRank": 66
+		"tdoRank": 67
 	},
 	"cobalion": {
 		"fastMove": "DOUBLE_KICK",
@@ -1636,7 +1636,7 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 87,
 		"dpsRank": 149,
-		"tdoRank": 70
+		"tdoRank": 72
 	},
 	"virizion": {
 		"fastMove": "DOUBLE_KICK",
@@ -1647,7 +1647,7 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 87,
 		"dpsRank": 150,
-		"tdoRank": 71
+		"tdoRank": 73
 	},
 	"tyrunt_shadow": {
 		"fastMove": "DRAGON_TAIL",
@@ -1702,7 +1702,7 @@
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 54,
 		"dpsRank": 155,
-		"tdoRank": 91
+		"tdoRank": 93
 	},
 	"omanyte_shadow": {
 		"fastMove": "WATER_GUN",
@@ -1790,7 +1790,7 @@
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 39,
 		"dpsRank": 163,
-		"tdoRank": 236
+		"tdoRank": 237
 	},
 	"sigilyph": {
 		"fastMove": "ZEN_HEADBUTT",
@@ -1801,7 +1801,7 @@
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 61,
 		"dpsRank": 164,
-		"tdoRank": 155
+		"tdoRank": 156
 	},
 	"vigoroth_shadow": {
 		"fastMove": "SCRATCH",
@@ -1889,7 +1889,7 @@
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 55,
 		"dpsRank": 172,
-		"tdoRank": 157
+		"tdoRank": 158
 	},
 	"gothitelle": {
 		"fastMove": "CONFUSION",
@@ -1911,7 +1911,7 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 58,
 		"dpsRank": 174,
-		"tdoRank": 84
+		"tdoRank": 88
 	},
 	"nidoqueen": {
 		"fastMove": "POISON_JAB",
@@ -1966,7 +1966,7 @@
 		"fastMoveDmg": 10,
 		"chargedMoveDmg": 38,
 		"dpsRank": 179,
-		"tdoRank": 233
+		"tdoRank": 234
 	},
 	"relicanth": {
 		"fastMove": "WATER_GUN",
@@ -1988,7 +1988,7 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 64,
 		"dpsRank": 181,
-		"tdoRank": 230
+		"tdoRank": 231
 	},
 	"quagsire_shadow": {
 		"fastMove": "MUD_SHOT",
@@ -2001,6 +2001,17 @@
 		"dpsRank": 182,
 		"tdoRank": 182
 	},
+	"flaaffy_shadow": {
+		"fastMove": "THUNDER_SHOCK",
+		"chargedMove": "POWER_GEM",
+		"dps": 12.007428848007903,
+		"tdo": 181.878750629282,
+		"speciesId": "flaaffy_shadow",
+		"fastMoveDmg": 3,
+		"chargedMoveDmg": 61,
+		"dpsRank": 183,
+		"tdoRank": 226
+	},
 	"persian_shadow": {
 		"fastMove": "SCRATCH",
 		"chargedMove": "POWER_GEM",
@@ -2009,7 +2020,7 @@
 		"speciesId": "persian_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 63,
-		"dpsRank": 183,
+		"dpsRank": 184,
 		"tdoRank": 204
 	},
 	"marowak_shadow": {
@@ -2020,7 +2031,7 @@
 		"speciesId": "marowak_shadow",
 		"fastMoveDmg": 11,
 		"chargedMoveDmg": 57,
-		"dpsRank": 184,
+		"dpsRank": 185,
 		"tdoRank": 188
 	},
 	"vigoroth": {
@@ -2031,7 +2042,7 @@
 		"speciesId": "vigoroth",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 52,
-		"dpsRank": 185,
+		"dpsRank": 186,
 		"tdoRank": 175
 	},
 	"tyrunt": {
@@ -2042,7 +2053,7 @@
 		"speciesId": "tyrunt",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 58,
-		"dpsRank": 186,
+		"dpsRank": 187,
 		"tdoRank": 201
 	},
 	"bonsly": {
@@ -2053,7 +2064,7 @@
 		"speciesId": "bonsly",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 50,
-		"dpsRank": 187,
+		"dpsRank": 188,
 		"tdoRank": 205
 	},
 	"hitmontop": {
@@ -2064,7 +2075,7 @@
 		"speciesId": "hitmontop",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 79,
-		"dpsRank": 188,
+		"dpsRank": 189,
 		"tdoRank": 174
 	},
 	"pignite_shadow": {
@@ -2075,7 +2086,7 @@
 		"speciesId": "pignite_shadow",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 59,
-		"dpsRank": 189,
+		"dpsRank": 190,
 		"tdoRank": 210
 	},
 	"tirtouga_shadow": {
@@ -2086,7 +2097,7 @@
 		"speciesId": "tirtouga_shadow",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 60,
-		"dpsRank": 190,
+		"dpsRank": 191,
 		"tdoRank": 215
 	},
 	"castform": {
@@ -2097,7 +2108,7 @@
 		"speciesId": "castform",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 34,
-		"dpsRank": 191,
+		"dpsRank": 192,
 		"tdoRank": 190
 	},
 	"gumshoos": {
@@ -2108,7 +2119,7 @@
 		"speciesId": "gumshoos",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 54,
-		"dpsRank": 192,
+		"dpsRank": 193,
 		"tdoRank": 192
 	},
 	"bastiodon_shadow": {
@@ -2119,7 +2130,7 @@
 		"speciesId": "bastiodon_shadow",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 66,
-		"dpsRank": 193,
+		"dpsRank": 194,
 		"tdoRank": 144
 	},
 	"piloswine": {
@@ -2130,7 +2141,7 @@
 		"speciesId": "piloswine",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 82,
-		"dpsRank": 194,
+		"dpsRank": 195,
 		"tdoRank": 168
 	},
 	"camerupt": {
@@ -2141,7 +2152,7 @@
 		"speciesId": "camerupt",
 		"fastMoveDmg": 20,
 		"chargedMoveDmg": 54,
-		"dpsRank": 195,
+		"dpsRank": 196,
 		"tdoRank": 191
 	},
 	"gurdurr": {
@@ -2152,7 +2163,7 @@
 		"speciesId": "gurdurr",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 82,
-		"dpsRank": 196,
+		"dpsRank": 197,
 		"tdoRank": 184
 	},
 	"sableye_shadow": {
@@ -2163,8 +2174,8 @@
 		"speciesId": "sableye_shadow",
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 60,
-		"dpsRank": 197,
-		"tdoRank": 238
+		"dpsRank": 198,
+		"tdoRank": 239
 	},
 	"sandslash": {
 		"fastMove": "SAND_ATTACK",
@@ -2174,7 +2185,7 @@
 		"speciesId": "sandslash",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 51,
-		"dpsRank": 198,
+		"dpsRank": 199,
 		"tdoRank": 169
 	},
 	"omanyte": {
@@ -2185,7 +2196,7 @@
 		"speciesId": "omanyte",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 41,
-		"dpsRank": 199,
+		"dpsRank": 200,
 		"tdoRank": 222
 	},
 	"anorith": {
@@ -2196,7 +2207,7 @@
 		"speciesId": "anorith",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 64,
-		"dpsRank": 200,
+		"dpsRank": 201,
 		"tdoRank": 249
 	},
 	"trumbeak_shadow": {
@@ -2207,7 +2218,7 @@
 		"speciesId": "trumbeak_shadow",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 42,
-		"dpsRank": 201,
+		"dpsRank": 202,
 		"tdoRank": 257
 	},
 	"sandshrew_shadow": {
@@ -2218,7 +2229,7 @@
 		"speciesId": "sandshrew_shadow",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 51,
-		"dpsRank": 202,
+		"dpsRank": 203,
 		"tdoRank": 246
 	},
 	"pupitar": {
@@ -2229,7 +2240,7 @@
 		"speciesId": "pupitar",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 57,
-		"dpsRank": 203,
+		"dpsRank": 204,
 		"tdoRank": 195
 	},
 	"roggenrola": {
@@ -2240,8 +2251,8 @@
 		"speciesId": "roggenrola",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 33,
-		"dpsRank": 204,
-		"tdoRank": 231
+		"dpsRank": 205,
+		"tdoRank": 232
 	},
 	"dwebble": {
 		"fastMove": "SMACK_DOWN",
@@ -2251,7 +2262,7 @@
 		"speciesId": "dwebble",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 32,
-		"dpsRank": 205,
+		"dpsRank": 206,
 		"tdoRank": 218
 	},
 	"vespiquen": {
@@ -2262,7 +2273,7 @@
 		"speciesId": "vespiquen",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 52,
-		"dpsRank": 206,
+		"dpsRank": 207,
 		"tdoRank": 167
 	},
 	"carkol": {
@@ -2273,7 +2284,7 @@
 		"speciesId": "carkol",
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 46,
-		"dpsRank": 207,
+		"dpsRank": 208,
 		"tdoRank": 176
 	},
 	"stunfisk_galarian": {
@@ -2284,7 +2295,7 @@
 		"speciesId": "stunfisk_galarian",
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 48,
-		"dpsRank": 208,
+		"dpsRank": 209,
 		"tdoRank": 135
 	},
 	"kabuto_shadow": {
@@ -2295,19 +2306,8 @@
 		"speciesId": "kabuto_shadow",
 		"fastMoveDmg": 2,
 		"chargedMoveDmg": 66,
-		"dpsRank": 209,
-		"tdoRank": 264
-	},
-	"flaaffy_shadow": {
-		"fastMove": "TACKLE",
-		"chargedMove": "POWER_GEM",
-		"dps": 10.794028315630793,
-		"tdo": 163.49914783211295,
-		"speciesId": "flaaffy_shadow",
-		"fastMoveDmg": 3,
-		"chargedMoveDmg": 61,
 		"dpsRank": 210,
-		"tdoRank": 240
+		"tdoRank": 264
 	},
 	"dugtrio_shadow": {
 		"fastMove": "MUD_SLAP",
@@ -2340,7 +2340,7 @@
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 56,
 		"dpsRank": 213,
-		"tdoRank": 234
+		"tdoRank": 235
 	},
 	"combusken": {
 		"fastMove": "EMBER",
@@ -2373,7 +2373,7 @@
 		"fastMoveDmg": 4,
 		"chargedMoveDmg": 46,
 		"dpsRank": 216,
-		"tdoRank": 162
+		"tdoRank": 163
 	},
 	"onix_shadow": {
 		"fastMove": "ROCK_THROW",
@@ -2450,7 +2450,7 @@
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 42,
 		"dpsRank": 223,
-		"tdoRank": 228
+		"tdoRank": 229
 	},
 	"orthworm": {
 		"fastMove": "IRON_TAIL",
@@ -2461,7 +2461,7 @@
 		"fastMoveDmg": 8,
 		"chargedMoveDmg": 46,
 		"dpsRank": 224,
-		"tdoRank": 159
+		"tdoRank": 161
 	},
 	"forretress": {
 		"fastMove": "BUG_BITE",
@@ -2472,7 +2472,7 @@
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 46,
 		"dpsRank": 225,
-		"tdoRank": 164
+		"tdoRank": 165
 	},
 	"marowak": {
 		"fastMove": "MUD_SLAP",
@@ -2573,6 +2573,17 @@
 		"dpsRank": 234,
 		"tdoRank": 208
 	},
+	"flaaffy": {
+		"fastMove": "THUNDER_SHOCK",
+		"chargedMove": "POWER_GEM",
+		"dps": 9.791503661600343,
+		"tdo": 177.97647238532934,
+		"speciesId": "flaaffy",
+		"fastMoveDmg": 2,
+		"chargedMoveDmg": 51,
+		"dpsRank": 235,
+		"tdoRank": 230
+	},
 	"drilbur_shadow": {
 		"fastMove": "MUD_SLAP",
 		"chargedMove": "ROCK_TOMB",
@@ -2581,7 +2592,7 @@
 		"speciesId": "drilbur_shadow",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 53,
-		"dpsRank": 235,
+		"dpsRank": 236,
 		"tdoRank": 271
 	},
 	"yanma": {
@@ -2592,7 +2603,7 @@
 		"speciesId": "yanma",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 47,
-		"dpsRank": 236,
+		"dpsRank": 237,
 		"tdoRank": 247
 	},
 	"sableye": {
@@ -2603,8 +2614,8 @@
 		"speciesId": "sableye",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 50,
-		"dpsRank": 237,
-		"tdoRank": 232
+		"dpsRank": 238,
+		"tdoRank": 233
 	},
 	"rockruff": {
 		"fastMove": "ROCK_THROW",
@@ -2614,19 +2625,8 @@
 		"speciesId": "rockruff",
 		"fastMoveDmg": 9,
 		"chargedMoveDmg": 41,
-		"dpsRank": 238,
-		"tdoRank": 274
-	},
-	"flaaffy": {
-		"fastMove": "CHARGE_BEAM",
-		"chargedMove": "POWER_GEM",
-		"dps": 9.709877077949958,
-		"tdo": 176.4927767331554,
-		"speciesId": "flaaffy",
-		"fastMoveDmg": 4,
-		"chargedMoveDmg": 51,
 		"dpsRank": 239,
-		"tdoRank": 229
+		"tdoRank": 274
 	},
 	"carbink": {
 		"fastMove": "ROCK_THROW",
@@ -2637,7 +2637,7 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 40,
 		"dpsRank": 240,
-		"tdoRank": 161
+		"tdoRank": 162
 	},
 	"lileep_shadow": {
 		"fastMove": "INFESTATION",
@@ -2791,7 +2791,7 @@
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 42,
 		"dpsRank": 254,
-		"tdoRank": 239
+		"tdoRank": 240
 	},
 	"clodsire": {
 		"fastMove": "POISON_STING",
@@ -2934,7 +2934,7 @@
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 35,
 		"dpsRank": 267,
-		"tdoRank": 235
+		"tdoRank": 236
 	},
 	"lileep": {
 		"fastMove": "INFESTATION",

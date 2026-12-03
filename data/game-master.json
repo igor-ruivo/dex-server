@@ -821,7 +821,8 @@
 		},
 		"fastMoves": [
 			"BITE",
-			"WATER_GUN"
+			"WATER_GUN",
+			"WATERFALL"
 		],
 		"chargedMoves": [
 			"AQUA_JET",
@@ -865,7 +866,8 @@
 		},
 		"fastMoves": [
 			"BITE",
-			"WATER_GUN"
+			"WATER_GUN",
+			"WATERFALL"
 		],
 		"chargedMoves": [
 			"AQUA_JET",
@@ -3799,7 +3801,8 @@
 			"MOONBLAST",
 			"PSYCHIC",
 			"SWIFT",
-			"DRAINING_KISS"
+			"DRAINING_KISS",
+			"MYSTICAL_FIRE"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [
@@ -3851,6 +3854,7 @@
 			"PSYCHIC",
 			"SWIFT",
 			"DRAINING_KISS",
+			"MYSTICAL_FIRE",
 			"MOONBLAST_PLUS"
 		],
 		"extraChargedMoves": [
@@ -8017,6 +8021,8 @@
 			"ROCK_BLAST",
 			"STONE_EDGE",
 			"THUNDERBOLT",
+			"EARTH_POWER",
+			"ROCK_SLIDE",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -8062,6 +8068,8 @@
 			"ROCK_BLAST",
 			"STONE_EDGE",
 			"THUNDERBOLT",
+			"EARTH_POWER",
+			"ROCK_SLIDE",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -8201,6 +8209,8 @@
 			"ROCK_BLAST",
 			"STONE_EDGE",
 			"WILD_CHARGE",
+			"BRICK_BREAK",
+			"ROCK_SLIDE",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -8246,6 +8256,8 @@
 			"ROCK_BLAST",
 			"STONE_EDGE",
 			"WILD_CHARGE",
+			"BRICK_BREAK",
+			"ROCK_SLIDE",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -12961,6 +12973,7 @@
 			"THUNDER",
 			"SURF",
 			"AQUA_JET",
+			"TRIPLE_AXEL",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -13033,6 +13046,7 @@
 			"THUNDER",
 			"SURF",
 			"AQUA_JET",
+			"TRIPLE_AXEL",
 			"LIQUIDATION_PLUS",
 			"RETURN"
 		],
@@ -13104,6 +13118,7 @@
 			"THUNDER",
 			"SURF",
 			"AQUA_JET",
+			"TRIPLE_AXEL",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -13375,12 +13390,15 @@
 		},
 		"fastMoves": [
 			"LOW_KICK",
-			"THUNDER_SHOCK"
+			"THUNDER_SHOCK",
+			"KARATE_CHOP"
 		],
 		"chargedMoves": [
 			"THUNDER",
 			"THUNDER_PUNCH",
 			"THUNDERBOLT",
+			"WILD_CHARGE",
+			"CROSS_CHOP",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -13419,12 +13437,15 @@
 		},
 		"fastMoves": [
 			"LOW_KICK",
-			"THUNDER_SHOCK"
+			"THUNDER_SHOCK",
+			"KARATE_CHOP"
 		],
 		"chargedMoves": [
 			"THUNDER",
 			"THUNDER_PUNCH",
 			"THUNDERBOLT",
+			"WILD_CHARGE",
+			"CROSS_CHOP",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -14630,6 +14651,7 @@
 			"HYDRO_PUMP",
 			"ROCK_BLAST",
 			"ROCK_SLIDE",
+			"SCALD",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -14677,6 +14699,7 @@
 			"HYDRO_PUMP",
 			"ROCK_BLAST",
 			"ROCK_SLIDE",
+			"SCALD",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -18214,7 +18237,8 @@
 		},
 		"fastMoves": [
 			"CHARGE_BEAM",
-			"TACKLE"
+			"TACKLE",
+			"THUNDER_SHOCK"
 		],
 		"chargedMoves": [
 			"DISCHARGE",
@@ -18259,7 +18283,8 @@
 		},
 		"fastMoves": [
 			"CHARGE_BEAM",
-			"TACKLE"
+			"TACKLE",
+			"THUNDER_SHOCK"
 		],
 		"chargedMoves": [
 			"DISCHARGE",
@@ -18621,7 +18646,8 @@
 		},
 		"fastMoves": [
 			"COUNTER",
-			"ROCK_THROW"
+			"ROCK_THROW",
+			"LOW_KICK"
 		],
 		"chargedMoves": [
 			"EARTHQUAKE",
@@ -18665,7 +18691,8 @@
 		},
 		"fastMoves": [
 			"COUNTER",
-			"ROCK_THROW"
+			"ROCK_THROW",
+			"LOW_KICK"
 		],
 		"chargedMoves": [
 			"EARTHQUAKE",
@@ -27874,6 +27901,7 @@
 			"HEAVY_SLAM",
 			"SUPER_POWER",
 			"UPPER_HAND",
+			"CHILLING_WATER",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -27918,6 +27946,7 @@
 			"HEAVY_SLAM",
 			"SUPER_POWER",
 			"UPPER_HAND",
+			"CHILLING_WATER",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -31880,6 +31909,7 @@
 			"ROCK_BLAST",
 			"WATER_PULSE",
 			"LIQUIDATION",
+			"ROCK_SLIDE",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -31923,6 +31953,7 @@
 			"ROCK_BLAST",
 			"WATER_PULSE",
 			"LIQUIDATION",
+			"ROCK_SLIDE",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -34263,6 +34294,7 @@
 			"STONE_EDGE",
 			"ZAP_CANNON",
 			"EARTHQUAKE",
+			"METEOR_BEAM",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -34304,6 +34336,7 @@
 			"STONE_EDGE",
 			"ZAP_CANNON",
 			"EARTHQUAKE",
+			"METEOR_BEAM",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -34345,6 +34378,7 @@
 			"EARTHQUAKE",
 			"FOCUS_BLAST",
 			"THUNDER",
+			"ICE_BEAM",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -34386,6 +34420,7 @@
 			"EARTHQUAKE",
 			"FOCUS_BLAST",
 			"THUNDER",
+			"ICE_BEAM",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -36284,6 +36319,7 @@
 			"CLOSE_COMBAT",
 			"HEAT_WAVE",
 			"FLY",
+			"BLAZE_KICK",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -36334,6 +36370,7 @@
 			"CLOSE_COMBAT",
 			"HEAT_WAVE",
 			"FLY",
+			"BLAZE_KICK",
 			"BRAVE_BIRD_PLUS",
 			"RETURN"
 		],
@@ -36384,6 +36421,7 @@
 			"CLOSE_COMBAT",
 			"HEAT_WAVE",
 			"FLY",
+			"BLAZE_KICK",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -40680,6 +40718,7 @@
 			"OUTRAGE",
 			"WEATHER_BALL_ICE",
 			"ICY_WIND",
+			"CHILLING_WATER",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -40728,6 +40767,7 @@
 			"OUTRAGE",
 			"WEATHER_BALL_ICE",
 			"ICY_WIND",
+			"CHILLING_WATER",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -40773,6 +40813,7 @@
 			"OUTRAGE",
 			"WEATHER_BALL_ICE",
 			"ICY_WIND",
+			"CHILLING_WATER",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -48380,13 +48421,15 @@
 		},
 		"fastMoves": [
 			"WATER_GUN",
-			"ROCK_THROW"
+			"ROCK_THROW",
+			"LOW_KICK"
 		],
 		"chargedMoves": [
 			"SURF",
 			"ANCIENT_POWER",
 			"BODY_SLAM",
 			"LIQUIDATION",
+			"ROCK_SLIDE",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -48423,13 +48466,15 @@
 		},
 		"fastMoves": [
 			"WATER_GUN",
-			"ROCK_THROW"
+			"ROCK_THROW",
+			"LOW_KICK"
 		],
 		"chargedMoves": [
 			"SURF",
 			"ANCIENT_POWER",
 			"BODY_SLAM",
 			"LIQUIDATION",
+			"ROCK_SLIDE",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -51092,12 +51137,15 @@
 		},
 		"fastMoves": [
 			"ACID",
-			"SPARK"
+			"SPARK",
+			"VOLT_SWITCH"
 		],
 		"chargedMoves": [
 			"CRUNCH",
 			"THUNDERBOLT",
-			"DISCHARGE"
+			"DISCHARGE",
+			"LUNGE",
+			"AQUA_TAIL"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -51142,7 +51190,9 @@
 			"THUNDERBOLT",
 			"ACID_SPRAY",
 			"DRAGON_CLAW",
-			"LIQUIDATION"
+			"LIQUIDATION",
+			"LUNGE",
+			"PSYCHIC_FANGS"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [
@@ -51899,7 +51949,8 @@
 			"ICE_PUNCH",
 			"SURF",
 			"PLAY_ROUGH",
-			"LIQUIDATION"
+			"LIQUIDATION",
+			"BRICK_BREAK"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -55903,7 +55954,8 @@
 		"chargedMoves": [
 			"FLAME_CHARGE",
 			"FLAMETHROWER",
-			"CRUNCH"
+			"CRUNCH",
+			"SWIFT"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -55949,7 +56001,8 @@
 			"FLAME_CHARGE",
 			"SOLAR_BEAM",
 			"DARK_PULSE",
-			"OVERHEAT"
+			"OVERHEAT",
+			"SWIFT"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -57479,6 +57532,7 @@
 			"ANCIENT_POWER",
 			"DRAGON_CLAW",
 			"ROCK_TOMB",
+			"PSYCHIC_FANGS",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -57524,6 +57578,7 @@
 			"ANCIENT_POWER",
 			"DRAGON_CLAW",
 			"ROCK_TOMB",
+			"PSYCHIC_FANGS",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -58804,7 +58859,8 @@
 			"EARTHQUAKE",
 			"BODY_SLAM",
 			"MIRROR_COAT",
-			"ICY_WIND"
+			"ICY_WIND",
+			"CHILLING_WATER"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -62414,6 +62470,7 @@
 			"SHADOW_BALL",
 			"EARTH_POWER",
 			"SCORCHING_SANDS",
+			"CHILLING_WATER",
 			"RETURN"
 		],
 		"extraChargedMoves": [],
@@ -62458,6 +62515,7 @@
 			"SHADOW_BALL",
 			"EARTH_POWER",
 			"SCORCHING_SANDS",
+			"CHILLING_WATER",
 			"FRUSTRATION"
 		],
 		"extraChargedMoves": [],
@@ -62492,7 +62550,8 @@
 			"hp": 146
 		},
 		"fastMoves": [
-			"COUNTER"
+			"COUNTER",
+			"SOAK"
 		],
 		"chargedMoves": [
 			"MIRROR_COAT"
@@ -62753,7 +62812,8 @@
 			"OUTRAGE",
 			"DRAGON_PULSE",
 			"FLY",
-			"SWIFT"
+			"SWIFT",
+			"HEAT_WAVE"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -65111,11 +65171,14 @@
 		},
 		"fastMoves": [
 			"SPARK",
-			"BITE"
+			"BITE",
+			"VOLT_SWITCH"
 		],
 		"chargedMoves": [
 			"CRUNCH",
-			"THUNDER"
+			"THUNDER",
+			"DIG",
+			"PSYCHIC_FANGS"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -68998,7 +69061,8 @@
 		"chargedMoves": [
 			"ROCK_BLAST",
 			"ROCK_TOMB",
-			"ANCIENT_POWER"
+			"ANCIENT_POWER",
+			"DYNAMIC_PUNCH"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],
@@ -70301,7 +70365,8 @@
 		"chargedMoves": [
 			"AERIAL_ACE",
 			"BRAVE_BIRD",
-			"UPPER_HAND"
+			"UPPER_HAND",
+			"TRIPLE_AXEL"
 		],
 		"extraChargedMoves": [],
 		"eliteMoves": [],

@@ -560,6 +560,28 @@ class MovesProvider {
 			};
 		}
 
+		const soakMoveName: Partial<Record<AvailableLocales, string>> = {};
+		Object.values(AvailableLocales).forEach((locale) => {
+			soakMoveName[locale] = normalizedMoveName('SOAK');
+		});
+
+		if (!movesDictionary.SOAK) {
+			movesDictionary.SOAK = {
+				moveId: 'SOAK',
+				vId: '-1',
+				type: 'water',
+				isFast: true,
+				isSuperMega: false,
+				pvpPower: 6,
+				pvePower: 6,
+				pvpEnergy: 8,
+				pveEnergy: 18,
+				pvpCooldown: 1.0,
+				pveCooldown: 1.0,
+				moveName: soakMoveName,
+			};
+		}
+
 		// One Hidden Power per type, as PvPoke and every Pokémon's move pool list them
 		const expandedMoves = expandHiddenPower(movesDictionary, (locale, type) =>
 			this.translatorService.getRawString(locale, `pokemon_type_${type}`)

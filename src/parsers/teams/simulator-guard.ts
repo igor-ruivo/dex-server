@@ -20,7 +20,7 @@ export const VERIFIED_SIMULATOR_SOURCES: Record<string, string> = {
 	'js/battle/Battle.js':
 		'93d7315b6f85294db87f23f6486ff14e1e65a39f3cd11f3875075b4c29db9a89',
 	'js/battle/actions/ActionLogic.js':
-		'9a5a7bb28a01c115e18e5b904646f5fb18bf1b17c2bf8757d2d90144ef7d0e30',
+		'da33522694637be1fb9c72eb27aac938d7c616d307a8c3017759a27c1844e0f1',
 	'js/pokemon/Pokemon.js':
 		'a3646035edfe30e8136e8121ed3981aec2bcf094dca582354234b79eca34321e',
 	'js/battle/DamageCalculator.js':

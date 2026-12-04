@@ -10983,6 +10983,40 @@
 			"zh-Hant": "Kowtow Cleave"
 		}
 	},
+	"CHILLING_WATER_PLUS": {
+		"moveId": "CHILLING_WATER_PLUS",
+		"vId": "0488",
+		"type": "water",
+		"isFast": false,
+		"isSuperMega": true,
+		"pvpPower": 45,
+		"pvePower": 160,
+		"pvpEnergy": -40,
+		"pveEnergy": -100,
+		"pvpCooldown": 0,
+		"pveCooldown": 3.5,
+		"moveName": {
+			"en": "undefined+",
+			"pt_br": "undefined+",
+			"de": "undefined+",
+			"es": "undefined+",
+			"es-MX": "undefined+",
+			"fr": "undefined+",
+			"hi": "undefined+",
+			"id": "undefined+",
+			"it": "undefined+",
+			"ja": "undefined+",
+			"ko": "undefined+",
+			"ru": "undefined+",
+			"th": "undefined+",
+			"tr": "undefined+",
+			"zh-Hant": "undefined+"
+		},
+		"buffs": {
+			"buffActivationChance": 1,
+			"targetAttackStatStageChange": -1
+		}
+	},
 	"SOAK": {
 		"moveId": "SOAK",
 		"vId": "-1",

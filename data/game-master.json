@@ -8854,9 +8854,12 @@
 			"SURF",
 			"SCALD",
 			"DRAIN_PUNCH",
+			"CHILLING_WATER_PLUS",
 			"RETURN"
 		],
-		"extraChargedMoves": [],
+		"extraChargedMoves": [
+			"CHILLING_WATER_PLUS"
+		],
 		"eliteMoves": [
 			"SURF"
 		],

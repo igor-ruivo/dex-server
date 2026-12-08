@@ -41,6 +41,7 @@ const dynamicLeagueIds = [
 	['spectral', 1500],
 	['tsuki', 1500],
 	['willpower', 1500],
+	['mountain', 1500],
 ] as const;
 
 /** CP caps beyond Great / Ultra / Master whose best IV spreads always ship, with or without a current cup at that cap: a Little Cup's 500 is a

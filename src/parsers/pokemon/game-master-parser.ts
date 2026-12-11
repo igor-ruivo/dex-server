@@ -118,7 +118,7 @@ class GameMasterParser {
 			return;
 		}
 
-		const pokemon = Object.values(pokemonDictionary);
+		const pokemon = Object.values(pokemonDictionary).filter((p) => !p.aliasId);
 		const resolved = await this.imageHostResolver.resolveAll(
 			pokemon.map((p) => p.imageUrl)
 		);
@@ -325,6 +325,12 @@ class GameMasterParser {
 		const megaSlowbro = pokemonDictionary.slowbro_mega;
 		if (megaSlowbro) {
 			megaSlowbro.isSuperMega = true;
+		}
+
+		// set swalotm alias
+		const swalotm = pokemonDictionary.swalotm;
+		if (swalotm) {
+			swalotm.aliasId = 'swalot';
 		}
 	}
 }

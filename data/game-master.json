@@ -29373,6 +29373,49 @@
 		"isMythical": false,
 		"isBeast": false
 	},
+	"swalotm": {
+		"dex": 317,
+		"speciesId": "swalotm",
+		"speciesName": "Swalot",
+		"types": [
+			"Poison"
+		],
+		"imageUrl": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/317_f2.png",
+		"goImageUrl": "317.icon.png",
+		"shinyGoImageUrl": "317.s.icon.png",
+		"baseStats": {
+			"atk": 140,
+			"def": 159,
+			"hp": 225
+		},
+		"fastMoves": [
+			"INFESTATION",
+			"ROCK_SMASH",
+			"MUD_SHOT"
+		],
+		"chargedMoves": [
+			"GUNK_SHOT",
+			"ICE_BEAM",
+			"SLUDGE_BOMB",
+			"ACID_SPRAY",
+			"SLUDGE"
+		],
+		"extraChargedMoves": [],
+		"eliteMoves": [],
+		"legacyMoves": [],
+		"isShadow": false,
+		"isMega": false,
+		"isSuperMega": false,
+		"family": {
+			"id": "FAMILY_GULPIN",
+			"parent": "gulpin"
+		},
+		"aliasId": "swalot",
+		"form": "",
+		"isLegendary": false,
+		"isMythical": false,
+		"isBeast": false
+	},
 	"carvanha": {
 		"dex": 318,
 		"speciesId": "carvanha",

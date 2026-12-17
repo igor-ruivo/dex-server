@@ -435,12 +435,12 @@
 			"FIRE_PUNCH"
 		],
 		"lead": 86,
-		"switch": 53.5,
+		"switch": 53.7,
 		"charger": 91.3,
 		"closer": 97.9,
 		"consistency": 79.7,
-		"attacker": 86.4,
-		"score": 92,
+		"attacker": 86.6,
+		"score": 92.1,
 		"rank": 8,
 		"rankChange": 0,
 		"matchups": [
@@ -557,10 +557,10 @@
 			"THUNDERBOLT",
 			"FUTURE_SIGHT_PLUS"
 		],
-		"lead": 91.2,
+		"lead": 91.1,
 		"switch": 89.7,
 		"charger": 94.1,
-		"closer": 89.4,
+		"closer": 89.3,
 		"consistency": 95.2,
 		"attacker": 70.9,
 		"score": 90.7,
@@ -740,7 +740,7 @@
 			"METEOR_MASH",
 			"EARTHQUAKE"
 		],
-		"lead": 88.5,
+		"lead": 88.4,
 		"switch": 91.9,
 		"charger": 90.3,
 		"closer": 81.9,
@@ -986,12 +986,12 @@
 			"EARTH_POWER"
 		],
 		"lead": 76.1,
-		"switch": 57.8,
-		"charger": 78.4,
+		"switch": 57.9,
+		"charger": 78.5,
 		"closer": 75.1,
 		"consistency": 80.4,
 		"attacker": 52.7,
-		"score": 87.7,
+		"score": 87.8,
 		"rank": 17,
 		"rankChange": 0,
 		"matchups": [
@@ -1047,7 +1047,7 @@
 			"MOONBLAST"
 		],
 		"lead": 68.8,
-		"switch": 39.9,
+		"switch": 39.8,
 		"charger": 71.4,
 		"closer": 65.6,
 		"consistency": 100,
@@ -1222,68 +1222,6 @@
 			}
 		]
 	},
-	"chesnaught_mega": {
-		"speciesId": "chesnaught_mega",
-		"moveset": [
-			"LOW_KICK",
-			"THUNDER_PUNCH",
-			"SUPER_POWER",
-			"SEED_BOMB_PLUS"
-		],
-		"lead": 80.9,
-		"switch": 60.6,
-		"charger": 82.6,
-		"closer": 76.6,
-		"consistency": 81.2,
-		"attacker": 90.8,
-		"score": 85.4,
-		"rank": 21,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 750
-			},
-			{
-				"opponent": "tyranitar_mega",
-				"rating": 750
-			},
-			{
-				"opponent": "kyogre",
-				"rating": 589
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 546
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 513
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 192
-			},
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 272
-			},
-			{
-				"opponent": "xerneas",
-				"rating": 319
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 338
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 410
-			}
-		]
-	},
 	"lugia_shadow": {
 		"speciesId": "lugia_shadow",
 		"moveset": [
@@ -1298,8 +1236,8 @@
 		"consistency": 80.4,
 		"attacker": 50.7,
 		"score": 85.4,
-		"rank": 22,
-		"rankChange": 0,
+		"rank": 21,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "reshiram",
@@ -1342,6 +1280,68 @@
 			{
 				"opponent": "groudon_primal",
 				"rating": 487
+			}
+		]
+	},
+	"chesnaught_mega": {
+		"speciesId": "chesnaught_mega",
+		"moveset": [
+			"LOW_KICK",
+			"THUNDER_PUNCH",
+			"SUPER_POWER",
+			"SEED_BOMB_PLUS"
+		],
+		"lead": 80.9,
+		"switch": 60.5,
+		"charger": 82.6,
+		"closer": 76.4,
+		"consistency": 81.2,
+		"attacker": 90.8,
+		"score": 85.3,
+		"rank": 22,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 750
+			},
+			{
+				"opponent": "tyranitar_mega",
+				"rating": 750
+			},
+			{
+				"opponent": "kyogre",
+				"rating": 589
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 546
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 513
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 192
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 272
+			},
+			{
+				"opponent": "xerneas",
+				"rating": 319
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 338
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 410
 			}
 		]
 	},
@@ -1535,9 +1535,9 @@
 			"BRAVE_BIRD",
 			"SACRED_FIRE"
 		],
-		"lead": 51.5,
+		"lead": 51.7,
 		"switch": 24.9,
-		"charger": 58.7,
+		"charger": 58.8,
 		"closer": 70,
 		"consistency": 78.6,
 		"attacker": 51.7,
@@ -1790,7 +1790,7 @@
 		"attacker": 70.6,
 		"score": 80.4,
 		"rank": 30,
-		"rankChange": 80,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -1836,67 +1836,6 @@
 			}
 		]
 	},
-	"primarina": {
-		"speciesId": "primarina",
-		"moveset": [
-			"WATERFALL",
-			"MOONBLAST",
-			"HYDRO_CANNON"
-		],
-		"lead": 65,
-		"switch": 47.8,
-		"charger": 71.4,
-		"closer": 62.7,
-		"consistency": 90.9,
-		"attacker": 38.4,
-		"score": 80.3,
-		"rank": 31,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 822
-			},
-			{
-				"opponent": "groudon",
-				"rating": 805
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 729
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 639
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 627
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 113
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 289
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 439
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 461
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 485
-			}
-		]
-	},
 	"charizard_mega_y": {
 		"speciesId": "charizard_mega_y",
 		"moveset": [
@@ -1909,10 +1848,10 @@
 		"charger": 83.6,
 		"closer": 70.4,
 		"consistency": 81.7,
-		"attacker": 70.9,
-		"score": 80.2,
-		"rank": 32,
-		"rankChange": -2,
+		"attacker": 71.1,
+		"score": 80.3,
+		"rank": 31,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -1958,6 +1897,67 @@
 			}
 		]
 	},
+	"primarina": {
+		"speciesId": "primarina",
+		"moveset": [
+			"WATERFALL",
+			"MOONBLAST",
+			"HYDRO_CANNON"
+		],
+		"lead": 65,
+		"switch": 47.8,
+		"charger": 71.4,
+		"closer": 62.7,
+		"consistency": 90.9,
+		"attacker": 38.4,
+		"score": 80.3,
+		"rank": 32,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 822
+			},
+			{
+				"opponent": "groudon",
+				"rating": 805
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 729
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 639
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 627
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 113
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 289
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 439
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 461
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 485
+			}
+		]
+	},
 	"solgaleo": {
 		"speciesId": "solgaleo",
 		"moveset": [
@@ -1970,10 +1970,10 @@
 		"charger": 68.2,
 		"closer": 52.9,
 		"consistency": 81.7,
-		"attacker": 57.1,
+		"attacker": 57.3,
 		"score": 80.2,
 		"rank": 33,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -2034,7 +2034,7 @@
 		"attacker": 41.3,
 		"score": 79.7,
 		"rank": 34,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -2095,7 +2095,7 @@
 		"attacker": 65,
 		"score": 79.2,
 		"rank": 35,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "gyarados_mega",
@@ -2156,7 +2156,7 @@
 		"attacker": 56.8,
 		"score": 78.6,
 		"rank": 36,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -2202,6 +2202,67 @@
 			}
 		]
 	},
+	"gardevoir_mega": {
+		"speciesId": "gardevoir_mega",
+		"moveset": [
+			"CHARM",
+			"TRIPLE_AXEL",
+			"SYNCHRONOISE"
+		],
+		"lead": 76.9,
+		"switch": 62.5,
+		"charger": 82.9,
+		"closer": 60.1,
+		"consistency": 99.7,
+		"attacker": 67.4,
+		"score": 78,
+		"rank": 37,
+		"rankChange": 10,
+		"matchups": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 737
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 675
+			},
+			{
+				"opponent": "kyogre",
+				"rating": 675
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 574
+			},
+			{
+				"opponent": "xerneas",
+				"rating": 542
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 279
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 299
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 315
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 358
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 455
+			}
+		]
+	},
 	"keldeo_resolute": {
 		"speciesId": "keldeo_resolute",
 		"moveset": [
@@ -2216,7 +2277,7 @@
 		"consistency": 94.7,
 		"attacker": 66.7,
 		"score": 77.3,
-		"rank": 37,
+		"rank": 38,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2272,12 +2333,12 @@
 		],
 		"lead": 69.8,
 		"switch": 77.2,
-		"charger": 91.2,
+		"charger": 91.1,
 		"closer": 66.2,
 		"consistency": 84.6,
 		"attacker": 43.3,
-		"score": 76.6,
-		"rank": 38,
+		"score": 76.5,
+		"rank": 39,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2338,7 +2399,7 @@
 		"consistency": 82.1,
 		"attacker": 38.9,
 		"score": 76.4,
-		"rank": 39,
+		"rank": 40,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2399,7 +2460,7 @@
 		"consistency": 82.4,
 		"attacker": 34.7,
 		"score": 76.1,
-		"rank": 40,
+		"rank": 41,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2458,9 +2519,9 @@
 		"charger": 90.8,
 		"closer": 60.9,
 		"consistency": 84.6,
-		"attacker": 43.3,
+		"attacker": 43.1,
 		"score": 75.8,
-		"rank": 41,
+		"rank": 42,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2521,7 +2582,7 @@
 		"consistency": 94.2,
 		"attacker": 69.4,
 		"score": 75.8,
-		"rank": 42,
+		"rank": 43,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2582,7 +2643,7 @@
 		"consistency": 86.9,
 		"attacker": 49,
 		"score": 75.7,
-		"rank": 43,
+		"rank": 44,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2643,7 +2704,7 @@
 		"consistency": 94,
 		"attacker": 36.4,
 		"score": 75.5,
-		"rank": 44,
+		"rank": 45,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2704,7 +2765,7 @@
 		"consistency": 92.4,
 		"attacker": 33.2,
 		"score": 75.4,
-		"rank": 45,
+		"rank": 46,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2765,7 +2826,7 @@
 		"consistency": 93.4,
 		"attacker": 76.6,
 		"score": 75.3,
-		"rank": 46,
+		"rank": 47,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -2812,67 +2873,6 @@
 			}
 		]
 	},
-	"gardevoir_mega": {
-		"speciesId": "gardevoir_mega",
-		"moveset": [
-			"CHARM",
-			"TRIPLE_AXEL",
-			"SHADOW_BALL"
-		],
-		"lead": 72.8,
-		"switch": 47.8,
-		"charger": 79.7,
-		"closer": 58.5,
-		"consistency": 92.1,
-		"attacker": 68.4,
-		"score": 75.2,
-		"rank": 47,
-		"rankChange": -1,
-		"matchups": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 737
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 675
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 594
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 574
-			},
-			{
-				"opponent": "xerneas",
-				"rating": 542
-			}
-		],
-		"counters": [
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 276
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 294
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 315
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 364
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 455
-			}
-		]
-	},
 	"keldeo_ordinary": {
 		"speciesId": "keldeo_ordinary",
 		"moveset": [
@@ -2888,7 +2888,7 @@
 		"attacker": 61.3,
 		"score": 75.2,
 		"rank": 48,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -2949,7 +2949,7 @@
 		"attacker": 59.1,
 		"score": 74.9,
 		"rank": 49,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "tyranitar_mega",
@@ -3010,7 +3010,7 @@
 		"attacker": 44.5,
 		"score": 74.7,
 		"rank": 50,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -3071,7 +3071,7 @@
 		"attacker": 49,
 		"score": 74.6,
 		"rank": 51,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zekrom",
@@ -3132,7 +3132,7 @@
 		"attacker": 44.3,
 		"score": 74.3,
 		"rank": 52,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -3193,7 +3193,7 @@
 		"attacker": 33.7,
 		"score": 74.1,
 		"rank": 53,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "mewtwo_mega_y",
@@ -3254,7 +3254,7 @@
 		"attacker": 57.6,
 		"score": 74,
 		"rank": 54,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "tyranitar_mega",
@@ -3307,15 +3307,15 @@
 			"METEOR_MASH",
 			"EARTHQUAKE"
 		],
-		"lead": 71.7,
+		"lead": 71.5,
 		"switch": 71.7,
 		"charger": 81.6,
 		"closer": 63.5,
 		"consistency": 98.2,
-		"attacker": 44,
+		"attacker": 44.3,
 		"score": 73.7,
 		"rank": 55,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -3376,7 +3376,7 @@
 		"attacker": 55.6,
 		"score": 73.3,
 		"rank": 56,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -3437,7 +3437,7 @@
 		"attacker": 63.5,
 		"score": 73.1,
 		"rank": 57,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "palkia_origin",
@@ -3492,13 +3492,13 @@
 		],
 		"lead": 67.3,
 		"switch": 63.6,
-		"charger": 83.4,
+		"charger": 83.5,
 		"closer": 59.8,
 		"consistency": 90.7,
-		"attacker": 49.5,
+		"attacker": 49.7,
 		"score": 72.9,
 		"rank": 58,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zekrom",
@@ -3559,7 +3559,7 @@
 		"attacker": 29,
 		"score": 72.2,
 		"rank": 59,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -3614,10 +3614,10 @@
 		],
 		"lead": 71.4,
 		"switch": 72.5,
-		"charger": 81.8,
+		"charger": 81.6,
 		"closer": 66.8,
 		"consistency": 82.4,
-		"attacker": 36.6,
+		"attacker": 36.9,
 		"score": 72.2,
 		"rank": 60,
 		"rankChange": 0,
@@ -3681,7 +3681,7 @@
 		"attacker": 48.2,
 		"score": 72.1,
 		"rank": 61,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -3742,7 +3742,7 @@
 		"attacker": 35.4,
 		"score": 71.8,
 		"rank": 62,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -3803,7 +3803,7 @@
 		"attacker": 35.9,
 		"score": 71.5,
 		"rank": 63,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -3864,7 +3864,7 @@
 		"attacker": 50.7,
 		"score": 71.1,
 		"rank": 64,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -3925,7 +3925,7 @@
 		"attacker": 45.3,
 		"score": 70.9,
 		"rank": 65,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -3986,7 +3986,7 @@
 		"attacker": 31,
 		"score": 70.8,
 		"rank": 66,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "melmetal",
@@ -4032,6 +4032,67 @@
 			}
 		]
 	},
+	"eternatus": {
+		"speciesId": "eternatus",
+		"moveset": [
+			"DRAGON_TAIL",
+			"DYNAMAX_CANNON",
+			"FLAMETHROWER"
+		],
+		"lead": 65.8,
+		"switch": 67.2,
+		"charger": 76.7,
+		"closer": 67.1,
+		"consistency": 93.6,
+		"attacker": 44.3,
+		"score": 70.7,
+		"rank": 67,
+		"rankChange": 1,
+		"matchups": [
+			{
+				"opponent": "kyurem_white",
+				"rating": 694
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 575
+			},
+			{
+				"opponent": "lunala",
+				"rating": 537
+			},
+			{
+				"opponent": "kyogre",
+				"rating": 523
+			},
+			{
+				"opponent": "melmetal",
+				"rating": 516
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 268
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 333
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 333
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 372
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 389
+			}
+		]
+	},
 	"lucario_mega": {
 		"speciesId": "lucario_mega",
 		"moveset": [
@@ -4042,11 +4103,11 @@
 		"lead": 65.2,
 		"switch": 40.7,
 		"charger": 82,
-		"closer": 61.5,
+		"closer": 61.3,
 		"consistency": 88.6,
 		"attacker": 39.9,
-		"score": 70.8,
-		"rank": 67,
+		"score": 70.7,
+		"rank": 68,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -4093,67 +4154,6 @@
 			}
 		]
 	},
-	"eternatus": {
-		"speciesId": "eternatus",
-		"moveset": [
-			"DRAGON_TAIL",
-			"DYNAMAX_CANNON",
-			"FLAMETHROWER"
-		],
-		"lead": 65.8,
-		"switch": 67.4,
-		"charger": 76.7,
-		"closer": 67.1,
-		"consistency": 93.6,
-		"attacker": 44.3,
-		"score": 70.7,
-		"rank": 68,
-		"rankChange": -1,
-		"matchups": [
-			{
-				"opponent": "kyurem_white",
-				"rating": 694
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 575
-			},
-			{
-				"opponent": "lunala",
-				"rating": 537
-			},
-			{
-				"opponent": "kyogre",
-				"rating": 523
-			},
-			{
-				"opponent": "melmetal",
-				"rating": 516
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 268
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 333
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 333
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 372
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 389
-			}
-		]
-	},
 	"yveltal": {
 		"speciesId": "yveltal",
 		"moveset": [
@@ -4169,7 +4169,7 @@
 		"attacker": 48,
 		"score": 70.6,
 		"rank": 69,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -4230,7 +4230,7 @@
 		"attacker": 36.2,
 		"score": 70.5,
 		"rank": 70,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "mewtwo_mega_y",
@@ -4285,13 +4285,13 @@
 		],
 		"lead": 69.5,
 		"switch": 67.9,
-		"charger": 77,
-		"closer": 60.4,
+		"charger": 76.8,
+		"closer": 60.5,
 		"consistency": 98.4,
-		"attacker": 42.1,
+		"attacker": 42.3,
 		"score": 70.4,
 		"rank": 71,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "groudon_primal",
@@ -4344,15 +4344,15 @@
 			"BRUTAL_SWING",
 			"STONE_EDGE"
 		],
-		"lead": 67.1,
+		"lead": 67.3,
 		"switch": 58.2,
 		"charger": 79.1,
 		"closer": 62.7,
 		"consistency": 88.7,
 		"attacker": 39.4,
-		"score": 70.2,
+		"score": 70.3,
 		"rank": 72,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -4414,7 +4414,7 @@
 		"attacker": 36.9,
 		"score": 69.9,
 		"rank": 73,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -4467,7 +4467,7 @@
 			"AVALANCHE",
 			"ORIGIN_PULSE"
 		],
-		"lead": 62,
+		"lead": 61.9,
 		"switch": 35.7,
 		"charger": 79.2,
 		"closer": 62.1,
@@ -4475,7 +4475,7 @@
 		"attacker": 45.8,
 		"score": 69.6,
 		"rank": 74,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -4536,7 +4536,7 @@
 		"attacker": 32,
 		"score": 69.5,
 		"rank": 75,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "mewtwo_mega_y",
@@ -4590,15 +4590,15 @@
 			"HEAT_WAVE",
 			"BRAVE_BIRD_PLUS"
 		],
-		"lead": 63.1,
+		"lead": 63.3,
 		"switch": 60,
 		"charger": 78.5,
 		"closer": 66.7,
 		"consistency": 92.6,
 		"attacker": 34.4,
-		"score": 69.4,
+		"score": 69.5,
 		"rank": 76,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "tyranitar_mega",
@@ -4659,7 +4659,7 @@
 		"attacker": 43.8,
 		"score": 69.3,
 		"rank": 77,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zekrom",
@@ -4720,7 +4720,7 @@
 		"attacker": 59.8,
 		"score": 68.9,
 		"rank": 78,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zekrom",
@@ -4781,7 +4781,7 @@
 		"attacker": 41.1,
 		"score": 68.8,
 		"rank": 79,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -4827,67 +4827,6 @@
 			}
 		]
 	},
-	"dragonite_shadow": {
-		"speciesId": "dragonite_shadow",
-		"moveset": [
-			"DRAGON_BREATH",
-			"THUNDER_PUNCH",
-			"SUPER_POWER"
-		],
-		"lead": 66.1,
-		"switch": 56.8,
-		"charger": 80.2,
-		"closer": 59.1,
-		"consistency": 78.4,
-		"attacker": 34.9,
-		"score": 68.5,
-		"rank": 80,
-		"rankChange": -1,
-		"matchups": [
-			{
-				"opponent": "kyogre",
-				"rating": 805
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 625
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 625
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 598
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 521
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 156
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 157
-			},
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 362
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 392
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 450
-			}
-		]
-	},
 	"lopunny_mega": {
 		"speciesId": "lopunny_mega",
 		"moveset": [
@@ -4902,8 +4841,8 @@
 		"consistency": 100,
 		"attacker": 49.2,
 		"score": 68.5,
-		"rank": 81,
-		"rankChange": -1,
+		"rank": 80,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "ursaluna",
@@ -4963,8 +4902,8 @@
 		"consistency": 88.7,
 		"attacker": 50.7,
 		"score": 68.5,
-		"rank": 82,
-		"rankChange": -1,
+		"rank": 81,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "rayquaza_mega",
@@ -5010,6 +4949,67 @@
 			}
 		]
 	},
+	"dragonite_shadow": {
+		"speciesId": "dragonite_shadow",
+		"moveset": [
+			"DRAGON_BREATH",
+			"THUNDER_PUNCH",
+			"SUPER_POWER"
+		],
+		"lead": 66.1,
+		"switch": 56.8,
+		"charger": 80.2,
+		"closer": 59.1,
+		"consistency": 78.4,
+		"attacker": 34.7,
+		"score": 68.4,
+		"rank": 82,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "kyogre",
+				"rating": 805
+			},
+			{
+				"opponent": "dialga_origin",
+				"rating": 625
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 625
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 598
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 521
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 156
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 157
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 362
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 392
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 450
+			}
+		]
+	},
 	"metagross_shadow": {
 		"speciesId": "metagross_shadow",
 		"moveset": [
@@ -5017,12 +5017,12 @@
 			"METEOR_MASH",
 			"EARTHQUAKE"
 		],
-		"lead": 63.4,
+		"lead": 63.3,
 		"switch": 44.8,
 		"charger": 78.9,
 		"closer": 64.9,
 		"consistency": 98.2,
-		"attacker": 27.8,
+		"attacker": 28,
 		"score": 68.4,
 		"rank": 83,
 		"rankChange": 0,
@@ -5086,7 +5086,7 @@
 		"attacker": 33,
 		"score": 68.3,
 		"rank": 84,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "palkia_origin",
@@ -5139,15 +5139,15 @@
 			"AQUA_TAIL",
 			"CRUNCH"
 		],
-		"lead": 69.2,
+		"lead": 69,
 		"switch": 56.7,
 		"charger": 71.9,
 		"closer": 56,
 		"consistency": 92.2,
 		"attacker": 50.4,
-		"score": 68,
+		"score": 67.9,
 		"rank": 85,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "swampert_mega",
@@ -5208,7 +5208,7 @@
 		"attacker": 33.9,
 		"score": 67.9,
 		"rank": 86,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "gyarados_mega",
@@ -5269,7 +5269,7 @@
 		"attacker": 29.5,
 		"score": 67.4,
 		"rank": 87,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -5326,12 +5326,12 @@
 		"lead": 65.7,
 		"switch": 32.5,
 		"charger": 70.4,
-		"closer": 61.2,
+		"closer": 61,
 		"consistency": 98.1,
 		"attacker": 46.7,
-		"score": 67.4,
+		"score": 67.3,
 		"rank": 88,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -5389,10 +5389,10 @@
 		"charger": 72,
 		"closer": 63.1,
 		"consistency": 100,
-		"attacker": 44,
+		"attacker": 43.8,
 		"score": 67.3,
 		"rank": 89,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -5453,7 +5453,7 @@
 		"attacker": 23.1,
 		"score": 67.3,
 		"rank": 90,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "swampert_mega",
@@ -5514,7 +5514,7 @@
 		"attacker": 43.1,
 		"score": 67.2,
 		"rank": 91,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -5575,7 +5575,7 @@
 		"attacker": 59.1,
 		"score": 67.1,
 		"rank": 92,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -5633,10 +5633,10 @@
 		"charger": 74.5,
 		"closer": 60.5,
 		"consistency": 93.8,
-		"attacker": 34.2,
+		"attacker": 33.9,
 		"score": 67.1,
 		"rank": 93,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyurem_black",
@@ -5698,7 +5698,7 @@
 		"attacker": 34.4,
 		"score": 67.1,
 		"rank": 94,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -5752,15 +5752,15 @@
 			"POWER_GEM",
 			"LIQUIDATION_PLUS"
 		],
-		"lead": 63.3,
+		"lead": 63.1,
 		"switch": 52.6,
 		"charger": 77.1,
 		"closer": 57.2,
 		"consistency": 96.1,
-		"attacker": 33,
+		"attacker": 33.2,
 		"score": 67,
 		"rank": 95,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -5821,7 +5821,7 @@
 		"attacker": 50.2,
 		"score": 67,
 		"rank": 96,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zygarde_complete",
@@ -5882,7 +5882,7 @@
 		"attacker": 50.7,
 		"score": 66.9,
 		"rank": 97,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -5943,7 +5943,7 @@
 		"attacker": 30.2,
 		"score": 66.8,
 		"rank": 98,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -6004,7 +6004,7 @@
 		"attacker": 32.2,
 		"score": 66.5,
 		"rank": 99,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -6066,7 +6066,7 @@
 		"attacker": 42.3,
 		"score": 66.5,
 		"rank": 100,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -6127,7 +6127,7 @@
 		"attacker": 27.8,
 		"score": 66.5,
 		"rank": 101,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -6188,7 +6188,7 @@
 		"attacker": 33.7,
 		"score": 66.4,
 		"rank": 102,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -6234,67 +6234,6 @@
 			}
 		]
 	},
-	"golisopod": {
-		"speciesId": "golisopod",
-		"moveset": [
-			"FURY_CUTTER",
-			"AQUA_JET",
-			"X_SCISSOR"
-		],
-		"lead": 66.6,
-		"switch": 51.8,
-		"charger": 69.4,
-		"closer": 55.4,
-		"consistency": 100,
-		"attacker": 46.7,
-		"score": 66.2,
-		"rank": 103,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "kyogre",
-				"rating": 649
-			},
-			{
-				"opponent": "swampert_mega",
-				"rating": 612
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 560
-			},
-			{
-				"opponent": "ursaluna",
-				"rating": 560
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 509
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 187
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 359
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 371
-			},
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 424
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 433
-			}
-		]
-	},
 	"raichu_mega_y": {
 		"speciesId": "raichu_mega_y",
 		"moveset": [
@@ -6306,12 +6245,12 @@
 		"lead": 61.5,
 		"switch": 56.3,
 		"charger": 77.1,
-		"closer": 58,
+		"closer": 57.9,
 		"consistency": 98.1,
-		"attacker": 29.5,
-		"score": 66.2,
-		"rank": 104,
-		"rankChange": -2,
+		"attacker": 29.8,
+		"score": 66.3,
+		"rank": 103,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -6357,6 +6296,67 @@
 			}
 		]
 	},
+	"golisopod": {
+		"speciesId": "golisopod",
+		"moveset": [
+			"FURY_CUTTER",
+			"AQUA_JET",
+			"X_SCISSOR"
+		],
+		"lead": 66.6,
+		"switch": 51.8,
+		"charger": 69.4,
+		"closer": 55.4,
+		"consistency": 100,
+		"attacker": 47,
+		"score": 66.2,
+		"rank": 104,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "kyogre",
+				"rating": 649
+			},
+			{
+				"opponent": "swampert_mega",
+				"rating": 612
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 560
+			},
+			{
+				"opponent": "ursaluna",
+				"rating": 560
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 509
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 187
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 359
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 371
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 424
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 433
+			}
+		]
+	},
 	"genesect_shock": {
 		"speciesId": "genesect_shock",
 		"moveset": [
@@ -6369,10 +6369,10 @@
 		"charger": 71,
 		"closer": 62.1,
 		"consistency": 91.2,
-		"attacker": 35.9,
+		"attacker": 36.2,
 		"score": 66,
 		"rank": 105,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -6418,67 +6418,6 @@
 			}
 		]
 	},
-	"salamence_shadow": {
-		"speciesId": "salamence_shadow",
-		"moveset": [
-			"DRAGON_TAIL",
-			"BRUTAL_SWING",
-			"FLY"
-		],
-		"lead": 65.5,
-		"switch": 51.9,
-		"charger": 80.2,
-		"closer": 51.1,
-		"consistency": 85.9,
-		"attacker": 27.3,
-		"score": 66,
-		"rank": 106,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "lunala",
-				"rating": 811
-			},
-			{
-				"opponent": "swampert_mega",
-				"rating": 731
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 564
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 564
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 564
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 157
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 245
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 266
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 387
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 475
-			}
-		]
-	},
 	"houndoom_mega": {
 		"speciesId": "houndoom_mega",
 		"moveset": [
@@ -6487,15 +6426,15 @@
 			"TRAILBLAZE",
 			"DARK_PULSE_PLUS"
 		],
-		"lead": 66.1,
+		"lead": 66.3,
 		"switch": 53.7,
 		"charger": 70.7,
 		"closer": 56.5,
 		"consistency": 93.1,
-		"attacker": 41.8,
-		"score": 65.9,
-		"rank": 107,
-		"rankChange": -2,
+		"attacker": 42.1,
+		"score": 66,
+		"rank": 106,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -6541,6 +6480,67 @@
 			}
 		]
 	},
+	"salamence_shadow": {
+		"speciesId": "salamence_shadow",
+		"moveset": [
+			"DRAGON_TAIL",
+			"BRUTAL_SWING",
+			"FLY"
+		],
+		"lead": 65.5,
+		"switch": 51.9,
+		"charger": 80.2,
+		"closer": 51.1,
+		"consistency": 85.9,
+		"attacker": 27,
+		"score": 66,
+		"rank": 107,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "lunala",
+				"rating": 811
+			},
+			{
+				"opponent": "swampert_mega",
+				"rating": 731
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 564
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 564
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 564
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 157
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 245
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 266
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 387
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 475
+			}
+		]
+	},
 	"goodra": {
 		"speciesId": "goodra",
 		"moveset": [
@@ -6556,7 +6556,7 @@
 		"attacker": 47.5,
 		"score": 65.8,
 		"rank": 108,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -6617,7 +6617,7 @@
 		"attacker": 50.2,
 		"score": 65.8,
 		"rank": 109,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "tyranitar_mega",
@@ -6673,12 +6673,12 @@
 		"lead": 62.8,
 		"switch": 54.1,
 		"charger": 69,
-		"closer": 59.1,
+		"closer": 59,
 		"consistency": 100,
 		"attacker": 45.3,
 		"score": 65.6,
 		"rank": 110,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zekrom",
@@ -6794,7 +6794,7 @@
 		],
 		"lead": 54.7,
 		"switch": 38.5,
-		"charger": 72,
+		"charger": 71.9,
 		"closer": 65.7,
 		"consistency": 93.2,
 		"attacker": 32.7,
@@ -6858,7 +6858,7 @@
 		"charger": 75.2,
 		"closer": 53.8,
 		"consistency": 82.6,
-		"attacker": 31.5,
+		"attacker": 31.2,
 		"score": 64.8,
 		"rank": 113,
 		"rankChange": 0,
@@ -6914,7 +6914,7 @@
 			"PSYSHOCK",
 			"NATURES_MADNESS"
 		],
-		"lead": 64.1,
+		"lead": 64.2,
 		"switch": 54.1,
 		"charger": 70.4,
 		"closer": 52.4,
@@ -7041,7 +7041,7 @@
 		"charger": 70.3,
 		"closer": 63.1,
 		"consistency": 95,
-		"attacker": 32.7,
+		"attacker": 32.5,
 		"score": 64.4,
 		"rank": 116,
 		"rankChange": 0,
@@ -7098,7 +7098,7 @@
 			"DYNAMIC_PUNCH"
 		],
 		"lead": 65,
-		"switch": 39.1,
+		"switch": 39,
 		"charger": 70.7,
 		"closer": 56.9,
 		"consistency": 88,
@@ -7219,13 +7219,13 @@
 			"FOUL_PLAY",
 			"SHADOW_BALL"
 		],
-		"lead": 57.7,
+		"lead": 57.9,
 		"switch": 54.5,
 		"charger": 77,
 		"closer": 52.2,
 		"consistency": 90.4,
 		"attacker": 30.5,
-		"score": 63.9,
+		"score": 64,
 		"rank": 119,
 		"rankChange": 0,
 		"matchups": [
@@ -7334,67 +7334,6 @@
 			}
 		]
 	},
-	"tapu_fini": {
-		"speciesId": "tapu_fini",
-		"moveset": [
-			"WATER_GUN",
-			"SURF",
-			"NATURES_MADNESS"
-		],
-		"lead": 60.4,
-		"switch": 51.8,
-		"charger": 64,
-		"closer": 54,
-		"consistency": 98.8,
-		"attacker": 60,
-		"score": 63.8,
-		"rank": 121,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "tyranitar_mega",
-				"rating": 579
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 566
-			},
-			{
-				"opponent": "charizard_mega_x",
-				"rating": 563
-			},
-			{
-				"opponent": "groudon",
-				"rating": 557
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 528
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 282
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 298
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 317
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 348
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 440
-			}
-		]
-	},
 	"groudon_shadow": {
 		"speciesId": "groudon_shadow",
 		"moveset": [
@@ -7405,12 +7344,12 @@
 		"lead": 56.9,
 		"switch": 50.7,
 		"charger": 82.4,
-		"closer": 63.1,
+		"closer": 63.2,
 		"consistency": 74,
 		"attacker": 28.3,
 		"score": 63.7,
-		"rank": 122,
-		"rankChange": -1,
+		"rank": 121,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -7453,6 +7392,67 @@
 			{
 				"opponent": "rayquaza_mega",
 				"rating": 320
+			}
+		]
+	},
+	"tapu_fini": {
+		"speciesId": "tapu_fini",
+		"moveset": [
+			"WATER_GUN",
+			"SURF",
+			"NATURES_MADNESS"
+		],
+		"lead": 60.3,
+		"switch": 51.8,
+		"charger": 64,
+		"closer": 54,
+		"consistency": 98.8,
+		"attacker": 60,
+		"score": 63.7,
+		"rank": 122,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "tyranitar_mega",
+				"rating": 579
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 566
+			},
+			{
+				"opponent": "charizard_mega_x",
+				"rating": 563
+			},
+			{
+				"opponent": "groudon",
+				"rating": 557
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 528
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 282
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 298
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 317
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 348
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 440
 			}
 		]
 	},
@@ -7529,7 +7529,7 @@
 		"charger": 69.7,
 		"closer": 54.4,
 		"consistency": 100,
-		"attacker": 36.4,
+		"attacker": 36.2,
 		"score": 63.6,
 		"rank": 124,
 		"rankChange": 0,
@@ -7768,7 +7768,7 @@
 			"PSYCHIC_FANGS",
 			"EARTHQUAKE"
 		],
-		"lead": 62.2,
+		"lead": 62.3,
 		"switch": 27.9,
 		"charger": 68.5,
 		"closer": 59.6,
@@ -7834,7 +7834,7 @@
 		"charger": 69.3,
 		"closer": 53.6,
 		"consistency": 94.4,
-		"attacker": 38.4,
+		"attacker": 38.6,
 		"score": 63.1,
 		"rank": 129,
 		"rankChange": 0,
@@ -8318,13 +8318,13 @@
 			"DRILL_RUN",
 			"ROCK_WRECKER"
 		],
-		"lead": 59,
+		"lead": 59.2,
 		"switch": 26.8,
 		"charger": 68.8,
 		"closer": 58.7,
 		"consistency": 83.8,
 		"attacker": 31,
-		"score": 61.8,
+		"score": 61.9,
 		"rank": 137,
 		"rankChange": 0,
 		"matchups": [
@@ -8689,7 +8689,7 @@
 		"charger": 67.8,
 		"closer": 54.7,
 		"consistency": 88.2,
-		"attacker": 26.3,
+		"attacker": 26.6,
 		"score": 61.5,
 		"rank": 143,
 		"rankChange": 0,
@@ -8747,11 +8747,11 @@
 		],
 		"lead": 57.7,
 		"switch": 49.1,
-		"charger": 63.7,
+		"charger": 63.5,
 		"closer": 59.4,
 		"consistency": 97.1,
 		"attacker": 39.1,
-		"score": 61.4,
+		"score": 61.3,
 		"rank": 144,
 		"rankChange": 0,
 		"matchups": [
@@ -8799,67 +8799,6 @@
 			}
 		]
 	},
-	"volcanion": {
-		"speciesId": "volcanion",
-		"moveset": [
-			"INCINERATE",
-			"SCALD",
-			"EARTH_POWER"
-		],
-		"lead": 61.4,
-		"switch": 49.6,
-		"charger": 65.9,
-		"closer": 47,
-		"consistency": 96.6,
-		"attacker": 42.3,
-		"score": 61.2,
-		"rank": 145,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "xerneas",
-				"rating": 895
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 883
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 779
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 677
-			},
-			{
-				"opponent": "metagross_mega",
-				"rating": 665
-			}
-		],
-		"counters": [
-			{
-				"opponent": "palkia_origin",
-				"rating": 84
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 115
-			},
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 178
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 274
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 286
-			}
-		]
-	},
 	"genesect_douse": {
 		"speciesId": "genesect_douse",
 		"moveset": [
@@ -8872,9 +8811,9 @@
 		"charger": 70.4,
 		"closer": 51,
 		"consistency": 91.2,
-		"attacker": 36.9,
-		"score": 61.1,
-		"rank": 146,
+		"attacker": 37.1,
+		"score": 61.2,
+		"rank": 145,
 		"rankChange": 1,
 		"matchups": [
 			{
@@ -8921,6 +8860,67 @@
 			}
 		]
 	},
+	"volcanion": {
+		"speciesId": "volcanion",
+		"moveset": [
+			"INCINERATE",
+			"SCALD",
+			"EARTH_POWER"
+		],
+		"lead": 61.4,
+		"switch": 49.6,
+		"charger": 65.9,
+		"closer": 47,
+		"consistency": 96.6,
+		"attacker": 42.3,
+		"score": 61.2,
+		"rank": 146,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "xerneas",
+				"rating": 895
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 883
+			},
+			{
+				"opponent": "dialga_origin",
+				"rating": 779
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 677
+			},
+			{
+				"opponent": "metagross_mega",
+				"rating": 665
+			}
+		],
+		"counters": [
+			{
+				"opponent": "palkia_origin",
+				"rating": 84
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 115
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 178
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 274
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 286
+			}
+		]
+	},
 	"tapu_bulu": {
 		"speciesId": "tapu_bulu",
 		"moveset": [
@@ -8929,14 +8929,14 @@
 			"NATURES_MADNESS"
 		],
 		"lead": 61.9,
-		"switch": 42.4,
+		"switch": 42.3,
 		"charger": 60.5,
 		"closer": 48.8,
 		"consistency": 100,
 		"attacker": 52.7,
 		"score": 61.1,
 		"rank": 147,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -8989,13 +8989,13 @@
 			"WILD_CHARGE",
 			"PLAY_ROUGH"
 		],
-		"lead": 55.7,
+		"lead": 55.8,
 		"switch": 33.8,
 		"charger": 64.7,
 		"closer": 62.3,
 		"consistency": 95.6,
 		"attacker": 30.7,
-		"score": 60.9,
+		"score": 61,
 		"rank": 148,
 		"rankChange": 0,
 		"matchups": [
@@ -9053,7 +9053,7 @@
 		"lead": 57.3,
 		"switch": 45,
 		"charger": 65.5,
-		"closer": 52.4,
+		"closer": 52.5,
 		"consistency": 94.4,
 		"attacker": 40.3,
 		"score": 60.8,
@@ -9180,7 +9180,7 @@
 		"attacker": 33.4,
 		"score": 60.6,
 		"rank": 151,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -9236,12 +9236,12 @@
 		"lead": 60.4,
 		"switch": 42.6,
 		"charger": 65.1,
-		"closer": 52.1,
+		"closer": 51.9,
 		"consistency": 91.2,
-		"attacker": 35.7,
+		"attacker": 35.9,
 		"score": 60.5,
 		"rank": 152,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -9360,8 +9360,8 @@
 		"charger": 67.2,
 		"closer": 56.5,
 		"consistency": 82.8,
-		"attacker": 30.2,
-		"score": 60.3,
+		"attacker": 30.5,
+		"score": 60.4,
 		"rank": 154,
 		"rankChange": 0,
 		"matchups": [
@@ -9538,13 +9538,13 @@
 			"ROCK_SLIDE",
 			"ICY_WIND"
 		],
-		"lead": 54.4,
+		"lead": 54.6,
 		"switch": 38.8,
 		"charger": 65.4,
 		"closer": 46.9,
 		"consistency": 98.3,
 		"attacker": 48.2,
-		"score": 60.1,
+		"score": 60.2,
 		"rank": 157,
 		"rankChange": 0,
 		"matchups": [
@@ -9599,7 +9599,7 @@
 			"DOOM_DESIRE",
 			"AURA_SPHERE"
 		],
-		"lead": 60.7,
+		"lead": 60.6,
 		"switch": 48.3,
 		"charger": 63.5,
 		"closer": 49.2,
@@ -9665,8 +9665,8 @@
 		"charger": 67.7,
 		"closer": 50.7,
 		"consistency": 79.5,
-		"attacker": 28.5,
-		"score": 59.8,
+		"attacker": 28.8,
+		"score": 59.9,
 		"rank": 159,
 		"rankChange": 0,
 		"matchups": [
@@ -9723,11 +9723,11 @@
 		],
 		"lead": 46.5,
 		"switch": 26.3,
-		"charger": 61.8,
+		"charger": 62,
 		"closer": 64.5,
 		"consistency": 78.6,
 		"attacker": 43.1,
-		"score": 59.7,
+		"score": 59.8,
 		"rank": 160,
 		"rankChange": 0,
 		"matchups": [
@@ -9836,67 +9836,6 @@
 			}
 		]
 	},
-	"zapdos_galarian": {
-		"speciesId": "zapdos_galarian",
-		"moveset": [
-			"LOW_KICK",
-			"FLY",
-			"BRAVE_BIRD"
-		],
-		"lead": 55.2,
-		"switch": 48.9,
-		"charger": 70.1,
-		"closer": 47.4,
-		"consistency": 86.9,
-		"attacker": 29,
-		"score": 59.3,
-		"rank": 162,
-		"rankChange": 2,
-		"matchups": [
-			{
-				"opponent": "kyogre",
-				"rating": 739
-			},
-			{
-				"opponent": "swampert_mega",
-				"rating": 669
-			},
-			{
-				"opponent": "groudon",
-				"rating": 655
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 620
-			},
-			{
-				"opponent": "ursaluna",
-				"rating": 583
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 110
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 195
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 307
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 338
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 346
-			}
-		]
-	},
 	"heatran": {
 		"speciesId": "heatran",
 		"moveset": [
@@ -9907,12 +9846,12 @@
 		"lead": 58.4,
 		"switch": 33.6,
 		"charger": 64.1,
-		"closer": 49.7,
+		"closer": 49.9,
 		"consistency": 95.1,
 		"attacker": 34.4,
-		"score": 59.2,
-		"rank": 163,
-		"rankChange": -1,
+		"score": 59.3,
+		"rank": 162,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -9970,10 +9909,10 @@
 		"charger": 67.4,
 		"closer": 52.9,
 		"consistency": 89.5,
-		"attacker": 20.6,
-		"score": 59.2,
-		"rank": 164,
-		"rankChange": -1,
+		"attacker": 20.9,
+		"score": 59.3,
+		"rank": 163,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -10016,6 +9955,67 @@
 			{
 				"opponent": "gyarados_mega",
 				"rating": 342
+			}
+		]
+	},
+	"zapdos_galarian": {
+		"speciesId": "zapdos_galarian",
+		"moveset": [
+			"LOW_KICK",
+			"FLY",
+			"BRAVE_BIRD"
+		],
+		"lead": 55.2,
+		"switch": 48.9,
+		"charger": 70.1,
+		"closer": 47.4,
+		"consistency": 86.9,
+		"attacker": 29,
+		"score": 59.3,
+		"rank": 164,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "kyogre",
+				"rating": 739
+			},
+			{
+				"opponent": "swampert_mega",
+				"rating": 669
+			},
+			{
+				"opponent": "groudon",
+				"rating": 655
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 620
+			},
+			{
+				"opponent": "ursaluna",
+				"rating": 583
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 110
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 195
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 307
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 338
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 346
 			}
 		]
 	},
@@ -10092,7 +10092,7 @@
 		"charger": 63.5,
 		"closer": 53.2,
 		"consistency": 91.2,
-		"attacker": 33.9,
+		"attacker": 34.2,
 		"score": 59,
 		"rank": 166,
 		"rankChange": 0,
@@ -10148,13 +10148,13 @@
 			"MAGMA_STORM",
 			"EARTH_POWER"
 		],
-		"lead": 53.3,
+		"lead": 53.4,
 		"switch": 28.4,
 		"charger": 62.8,
-		"closer": 57.4,
+		"closer": 57.6,
 		"consistency": 95.1,
 		"attacker": 31.7,
-		"score": 58.7,
+		"score": 58.8,
 		"rank": 167,
 		"rankChange": 0,
 		"matchups": [
@@ -10263,67 +10263,6 @@
 			}
 		]
 	},
-	"snorlax_shadow": {
-		"speciesId": "snorlax_shadow",
-		"moveset": [
-			"PSYWAVE",
-			"BODY_SLAM",
-			"EARTHQUAKE"
-		],
-		"lead": 50.3,
-		"switch": 44,
-		"charger": 65.3,
-		"closer": 52.9,
-		"consistency": 92.7,
-		"attacker": 34.7,
-		"score": 58.4,
-		"rank": 169,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "reshiram",
-				"rating": 764
-			},
-			{
-				"opponent": "primarina",
-				"rating": 629
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 553
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 541
-			},
-			{
-				"opponent": "necrozma_dawn_wings",
-				"rating": 506
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 201
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 251
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 251
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 261
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 280
-			}
-		]
-	},
 	"magnezone": {
 		"speciesId": "magnezone",
 		"moveset": [
@@ -10336,10 +10275,10 @@
 		"charger": 62.4,
 		"closer": 50.7,
 		"consistency": 88.2,
-		"attacker": 28.3,
-		"score": 58.3,
-		"rank": 170,
-		"rankChange": 0,
+		"attacker": 28.5,
+		"score": 58.4,
+		"rank": 169,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -10385,6 +10324,67 @@
 			}
 		]
 	},
+	"snorlax_shadow": {
+		"speciesId": "snorlax_shadow",
+		"moveset": [
+			"PSYWAVE",
+			"BODY_SLAM",
+			"EARTHQUAKE"
+		],
+		"lead": 50.4,
+		"switch": 44,
+		"charger": 65.3,
+		"closer": 52.9,
+		"consistency": 92.7,
+		"attacker": 34.7,
+		"score": 58.4,
+		"rank": 170,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "reshiram",
+				"rating": 764
+			},
+			{
+				"opponent": "primarina",
+				"rating": 629
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 553
+			},
+			{
+				"opponent": "dialga_origin",
+				"rating": 541
+			},
+			{
+				"opponent": "necrozma_dawn_wings",
+				"rating": 506
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 201
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 251
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 251
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 261
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 280
+			}
+		]
+	},
 	"aggron_shadow": {
 		"speciesId": "aggron_shadow",
 		"moveset": [
@@ -10392,12 +10392,12 @@
 			"METEOR_BEAM",
 			"BRICK_BREAK"
 		],
-		"lead": 54.9,
+		"lead": 55,
 		"switch": 50.2,
 		"charger": 66.8,
 		"closer": 41.4,
 		"consistency": 83.1,
-		"attacker": 41.1,
+		"attacker": 41.3,
 		"score": 58.1,
 		"rank": 171,
 		"rankChange": 0,
@@ -10461,7 +10461,7 @@
 		"attacker": 43.8,
 		"score": 58.1,
 		"rank": 172,
-		"rankChange": 2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "dialga_origin",
@@ -10523,7 +10523,7 @@
 		"attacker": 37.6,
 		"score": 58.1,
 		"rank": 173,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lucario_mega",
@@ -10578,13 +10578,13 @@
 		],
 		"lead": 56,
 		"switch": 44.3,
-		"charger": 58.3,
+		"charger": 58.2,
 		"closer": 47,
 		"consistency": 94.7,
 		"attacker": 53.2,
 		"score": 58.1,
 		"rank": 174,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -10698,13 +10698,13 @@
 			"AQUA_TAIL",
 			"WRAP"
 		],
-		"lead": 57.4,
+		"lead": 57.3,
 		"switch": 35.8,
-		"charger": 62.8,
-		"closer": 40.9,
+		"charger": 62.6,
+		"closer": 40.8,
 		"consistency": 95.7,
 		"attacker": 43.3,
-		"score": 58,
+		"score": 57.9,
 		"rank": 176,
 		"rankChange": 0,
 		"matchups": [
@@ -10752,67 +10752,6 @@
 			}
 		]
 	},
-	"milotic_shadow": {
-		"speciesId": "milotic_shadow",
-		"moveset": [
-			"WATERFALL",
-			"AQUA_TAIL",
-			"WRAP"
-		],
-		"lead": 58.5,
-		"switch": 45.1,
-		"charger": 63.1,
-		"closer": 40.9,
-		"consistency": 95.7,
-		"attacker": 40.1,
-		"score": 57.8,
-		"rank": 177,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 829
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 780
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 744
-			},
-			{
-				"opponent": "groudon",
-				"rating": 719
-			},
-			{
-				"opponent": "delphox_mega",
-				"rating": 541
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 219
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 228
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 265
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 376
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 407
-			}
-		]
-	},
 	"thundurus_incarnate_shadow": {
 		"speciesId": "thundurus_incarnate_shadow",
 		"moveset": [
@@ -10827,8 +10766,8 @@
 		"consistency": 100,
 		"attacker": 33,
 		"score": 57.8,
-		"rank": 178,
-		"rankChange": 0,
+		"rank": 177,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "keldeo_resolute",
@@ -10888,8 +10827,8 @@
 		"consistency": 83.1,
 		"attacker": 49.7,
 		"score": 57.7,
-		"rank": 179,
-		"rankChange": 0,
+		"rank": 178,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -10935,6 +10874,67 @@
 			}
 		]
 	},
+	"milotic_shadow": {
+		"speciesId": "milotic_shadow",
+		"moveset": [
+			"WATERFALL",
+			"AQUA_TAIL",
+			"WRAP"
+		],
+		"lead": 58.5,
+		"switch": 45.1,
+		"charger": 63,
+		"closer": 40.9,
+		"consistency": 95.7,
+		"attacker": 40.1,
+		"score": 57.7,
+		"rank": 179,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 829
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 780
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 744
+			},
+			{
+				"opponent": "groudon",
+				"rating": 719
+			},
+			{
+				"opponent": "delphox_mega",
+				"rating": 541
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 219
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 228
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 265
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 376
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 407
+			}
+		]
+	},
 	"xurkitree": {
 		"speciesId": "xurkitree",
 		"moveset": [
@@ -10947,8 +10947,8 @@
 		"charger": 71.7,
 		"closer": 47.4,
 		"consistency": 92.2,
-		"attacker": 18.7,
-		"score": 57.5,
+		"attacker": 18.9,
+		"score": 57.6,
 		"rank": 180,
 		"rankChange": 0,
 		"matchups": [
@@ -10996,6 +10996,67 @@
 			}
 		]
 	},
+	"hippowdon": {
+		"speciesId": "hippowdon",
+		"moveset": [
+			"SAND_ATTACK",
+			"WEATHER_BALL_ROCK",
+			"EARTH_POWER"
+		],
+		"lead": 58.2,
+		"switch": 46.4,
+		"charger": 62.2,
+		"closer": 48.8,
+		"consistency": 79.5,
+		"attacker": 34.2,
+		"score": 57.4,
+		"rank": 181,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 784
+			},
+			{
+				"opponent": "ho_oh",
+				"rating": 762
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 671
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 530
+			},
+			{
+				"opponent": "dialga_origin",
+				"rating": 528
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 177
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 202
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 291
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 342
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 351
+			}
+		]
+	},
 	"swampert": {
 		"speciesId": "swampert",
 		"moveset": [
@@ -11003,15 +11064,15 @@
 			"HYDRO_CANNON",
 			"EARTHQUAKE"
 		],
-		"lead": 57.1,
+		"lead": 56.9,
 		"switch": 35.7,
 		"charger": 61.4,
 		"closer": 51.1,
 		"consistency": 89.5,
-		"attacker": 32.2,
+		"attacker": 32,
 		"score": 57.4,
-		"rank": 181,
-		"rankChange": 1,
+		"rank": 182,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -11069,10 +11130,10 @@
 		"charger": 65.1,
 		"closer": 57.6,
 		"consistency": 96.7,
-		"attacker": 30.5,
+		"attacker": 30.7,
 		"score": 57.4,
-		"rank": 182,
-		"rankChange": 1,
+		"rank": 183,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zygarde_complete",
@@ -11115,67 +11176,6 @@
 			{
 				"opponent": "rayquaza_mega",
 				"rating": 438
-			}
-		]
-	},
-	"hippowdon": {
-		"speciesId": "hippowdon",
-		"moveset": [
-			"SAND_ATTACK",
-			"WEATHER_BALL_ROCK",
-			"EARTH_POWER"
-		],
-		"lead": 58.2,
-		"switch": 46.4,
-		"charger": 62.2,
-		"closer": 48.8,
-		"consistency": 79.5,
-		"attacker": 33.9,
-		"score": 57.3,
-		"rank": 183,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 784
-			},
-			{
-				"opponent": "ho_oh",
-				"rating": 762
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 671
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 530
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 528
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 177
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 202
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 291
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 342
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 351
 			}
 		]
 	},
@@ -11308,13 +11308,13 @@
 			"ICICLE_SPEAR",
 			"HIGH_HORSEPOWER"
 		],
-		"lead": 55,
+		"lead": 55.2,
 		"switch": 31.1,
 		"charger": 64.2,
 		"closer": 50.7,
 		"consistency": 91.2,
-		"attacker": 23.6,
-		"score": 56.8,
+		"attacker": 23.8,
+		"score": 56.9,
 		"rank": 186,
 		"rankChange": 0,
 		"matchups": [
@@ -11423,67 +11423,6 @@
 			}
 		]
 	},
-	"alakazam_mega": {
-		"speciesId": "alakazam_mega",
-		"moveset": [
-			"PSYCHO_CUT",
-			"SHADOW_BALL",
-			"DAZZLING_GLEAM"
-		],
-		"lead": 42.6,
-		"switch": 40.1,
-		"charger": 72.7,
-		"closer": 55.5,
-		"consistency": 95.2,
-		"attacker": 13.5,
-		"score": 56.4,
-		"rank": 188,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "mewtwo",
-				"rating": 862
-			},
-			{
-				"opponent": "kyurem_black",
-				"rating": 670
-			},
-			{
-				"opponent": "metagross",
-				"rating": 640
-			},
-			{
-				"opponent": "keldeo_resolute",
-				"rating": 581
-			},
-			{
-				"opponent": "lunala",
-				"rating": 551
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 54
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 130
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 169
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 358
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 387
-			}
-		]
-	},
 	"regice": {
 		"speciesId": "regice",
 		"moveset": [
@@ -11498,8 +11437,8 @@
 		"consistency": 95.2,
 		"attacker": 46,
 		"score": 56.4,
-		"rank": 189,
-		"rankChange": -1,
+		"rank": 188,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zygarde_complete",
@@ -11545,6 +11484,67 @@
 			}
 		]
 	},
+	"alakazam_mega": {
+		"speciesId": "alakazam_mega",
+		"moveset": [
+			"PSYCHO_CUT",
+			"SHADOW_BALL",
+			"DAZZLING_GLEAM"
+		],
+		"lead": 42.5,
+		"switch": 40.1,
+		"charger": 72.7,
+		"closer": 55.4,
+		"consistency": 95.2,
+		"attacker": 13.5,
+		"score": 56.3,
+		"rank": 189,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "mewtwo",
+				"rating": 862
+			},
+			{
+				"opponent": "kyurem_black",
+				"rating": 670
+			},
+			{
+				"opponent": "metagross",
+				"rating": 640
+			},
+			{
+				"opponent": "keldeo_resolute",
+				"rating": 581
+			},
+			{
+				"opponent": "lunala",
+				"rating": 551
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 54
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 130
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 169
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 358
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 387
+			}
+		]
+	},
 	"gallade_shadow": {
 		"speciesId": "gallade_shadow",
 		"moveset": [
@@ -11557,7 +11557,7 @@
 		"charger": 66,
 		"closer": 42.3,
 		"consistency": 100,
-		"attacker": 19.2,
+		"attacker": 19.4,
 		"score": 56.3,
 		"rank": 190,
 		"rankChange": 0,
@@ -11613,13 +11613,13 @@
 			"BRAVE_BIRD",
 			"TWISTER"
 		],
-		"lead": 47.6,
+		"lead": 47.7,
 		"switch": 41.2,
 		"charger": 66.4,
 		"closer": 51.8,
 		"consistency": 76.7,
 		"attacker": 27.5,
-		"score": 56.2,
+		"score": 56.3,
 		"rank": 191,
 		"rankChange": 0,
 		"matchups": [
@@ -11729,67 +11729,6 @@
 			}
 		]
 	},
-	"dondozo": {
-		"speciesId": "dondozo",
-		"moveset": [
-			"WATERFALL",
-			"SURF",
-			"OUTRAGE"
-		],
-		"lead": 49,
-		"switch": 28.4,
-		"charger": 56.9,
-		"closer": 55.5,
-		"consistency": 95.1,
-		"attacker": 41.6,
-		"score": 56.1,
-		"rank": 193,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 879
-			},
-			{
-				"opponent": "delphox_mega",
-				"rating": 629
-			},
-			{
-				"opponent": "charizard_mega_x",
-				"rating": 616
-			},
-			{
-				"opponent": "ursaluna",
-				"rating": 565
-			},
-			{
-				"opponent": "groudon",
-				"rating": 560
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 93
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 115
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 185
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 348
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 465
-			}
-		]
-	},
 	"terrakion": {
 		"speciesId": "terrakion",
 		"moveset": [
@@ -11804,8 +11743,8 @@
 		"consistency": 92.5,
 		"attacker": 25.8,
 		"score": 56.1,
-		"rank": 194,
-		"rankChange": -1,
+		"rank": 193,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -11851,6 +11790,67 @@
 			}
 		]
 	},
+	"dondozo": {
+		"speciesId": "dondozo",
+		"moveset": [
+			"WATERFALL",
+			"SURF",
+			"OUTRAGE"
+		],
+		"lead": 48.8,
+		"switch": 28.4,
+		"charger": 56.9,
+		"closer": 55.4,
+		"consistency": 95.1,
+		"attacker": 41.6,
+		"score": 56,
+		"rank": 194,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 879
+			},
+			{
+				"opponent": "delphox_mega",
+				"rating": 629
+			},
+			{
+				"opponent": "charizard_mega_x",
+				"rating": 616
+			},
+			{
+				"opponent": "ursaluna",
+				"rating": 565
+			},
+			{
+				"opponent": "groudon",
+				"rating": 560
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 93
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 115
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 185
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 348
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 465
+			}
+		]
+	},
 	"zygarde": {
 		"speciesId": "zygarde",
 		"moveset": [
@@ -11863,7 +11863,7 @@
 		"charger": 64.8,
 		"closer": 48.8,
 		"consistency": 80.8,
-		"attacker": 28.3,
+		"attacker": 28.5,
 		"score": 55.7,
 		"rank": 195,
 		"rankChange": 0,
@@ -12096,67 +12096,6 @@
 			}
 		]
 	},
-	"avalugg": {
-		"speciesId": "avalugg",
-		"moveset": [
-			"ICE_FANG",
-			"AVALANCHE",
-			"CHILLING_WATER"
-		],
-		"lead": 53.3,
-		"switch": 33.8,
-		"charger": 56.4,
-		"closer": 49.1,
-		"consistency": 100,
-		"attacker": 36.9,
-		"score": 55.1,
-		"rank": 199,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "zygarde_complete",
-				"rating": 731
-			},
-			{
-				"opponent": "ursaluna",
-				"rating": 644
-			},
-			{
-				"opponent": "salamence_mega",
-				"rating": 634
-			},
-			{
-				"opponent": "garchomp_mega",
-				"rating": 628
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 608
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 157
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 202
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 268
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 387
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 438
-			}
-		]
-	},
 	"aurorus_shadow": {
 		"speciesId": "aurorus_shadow",
 		"moveset": [
@@ -12164,15 +12103,15 @@
 			"WEATHER_BALL_ICE",
 			"METEOR_BEAM"
 		],
-		"lead": 51.4,
+		"lead": 51.5,
 		"switch": 40.2,
 		"charger": 63.9,
 		"closer": 42.5,
 		"consistency": 90.5,
 		"attacker": 28.5,
-		"score": 55,
-		"rank": 200,
-		"rankChange": -1,
+		"score": 55.1,
+		"rank": 199,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "garchomp_mega",
@@ -12218,6 +12157,67 @@
 			}
 		]
 	},
+	"avalugg": {
+		"speciesId": "avalugg",
+		"moveset": [
+			"ICE_FANG",
+			"AVALANCHE",
+			"CHILLING_WATER"
+		],
+		"lead": 53.1,
+		"switch": 33.8,
+		"charger": 56.4,
+		"closer": 49.1,
+		"consistency": 100,
+		"attacker": 36.9,
+		"score": 55,
+		"rank": 200,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "zygarde_complete",
+				"rating": 731
+			},
+			{
+				"opponent": "ursaluna",
+				"rating": 644
+			},
+			{
+				"opponent": "salamence_mega",
+				"rating": 634
+			},
+			{
+				"opponent": "garchomp_mega",
+				"rating": 628
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 608
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 157
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 202
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 268
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 387
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 438
+			}
+		]
+	},
 	"grimmsnarl": {
 		"speciesId": "grimmsnarl",
 		"moveset": [
@@ -12225,7 +12225,7 @@
 			"FOUL_PLAY",
 			"DRAINING_KISS"
 		],
-		"lead": 48,
+		"lead": 48.2,
 		"switch": 48.9,
 		"charger": 67.3,
 		"closer": 43.3,
@@ -12286,13 +12286,13 @@
 			"PSYSTRIKE",
 			"SHADOW_BALL"
 		],
-		"lead": 44.6,
+		"lead": 44.4,
 		"switch": 36.4,
 		"charger": 65.8,
 		"closer": 56.9,
 		"consistency": 100,
 		"attacker": 14.2,
-		"score": 55,
+		"score": 54.9,
 		"rank": 202,
 		"rankChange": 0,
 		"matchups": [
@@ -12469,7 +12469,7 @@
 			"PSYSHOCK",
 			"WILD_CHARGE"
 		],
-		"lead": 48.2,
+		"lead": 48,
 		"switch": 33.6,
 		"charger": 59.4,
 		"closer": 48.3,
@@ -12523,67 +12523,6 @@
 			}
 		]
 	},
-	"feraligatr_shadow": {
-		"speciesId": "feraligatr_shadow",
-		"moveset": [
-			"SHADOW_CLAW",
-			"HYDRO_CANNON",
-			"ICE_BEAM"
-		],
-		"lead": 49.8,
-		"switch": 40.1,
-		"charger": 64.7,
-		"closer": 45.2,
-		"consistency": 98.5,
-		"attacker": 19.9,
-		"score": 54.3,
-		"rank": 206,
-		"rankChange": 2,
-		"matchups": [
-			{
-				"opponent": "necrozma_dawn_wings",
-				"rating": 744
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 727
-			},
-			{
-				"opponent": "lunala",
-				"rating": 705
-			},
-			{
-				"opponent": "landorus_therian",
-				"rating": 564
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 561
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 79
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 163
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 221
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 230
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 369
-			}
-		]
-	},
 	"heracross": {
 		"speciesId": "heracross",
 		"moveset": [
@@ -12598,8 +12537,8 @@
 		"consistency": 95.1,
 		"attacker": 20.6,
 		"score": 54.3,
-		"rank": 207,
-		"rankChange": -1,
+		"rank": 206,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zarude",
@@ -12645,67 +12584,6 @@
 			}
 		]
 	},
-	"regirock_shadow": {
-		"speciesId": "regirock_shadow",
-		"moveset": [
-			"LOCK_ON",
-			"METEOR_BEAM",
-			"FOCUS_BLAST"
-		],
-		"lead": 50.9,
-		"switch": 38.5,
-		"charger": 52.3,
-		"closer": 52.1,
-		"consistency": 94.7,
-		"attacker": 50.2,
-		"score": 54.2,
-		"rank": 208,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 880
-			},
-			{
-				"opponent": "delphox_mega",
-				"rating": 659
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 630
-			},
-			{
-				"opponent": "lugia",
-				"rating": 610
-			},
-			{
-				"opponent": "lunala",
-				"rating": 529
-			}
-		],
-		"counters": [
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 242
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 261
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 264
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 288
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 445
-			}
-		]
-	},
 	"centiskorch": {
 		"speciesId": "centiskorch",
 		"moveset": [
@@ -12718,10 +12596,10 @@
 		"charger": 62.7,
 		"closer": 42.5,
 		"consistency": 85,
-		"attacker": 34.4,
-		"score": 54.1,
-		"rank": 209,
-		"rankChange": -2,
+		"attacker": 34.7,
+		"score": 54.2,
+		"rank": 207,
+		"rankChange": 2,
 		"matchups": [
 			{
 				"opponent": "scizor_mega",
@@ -12767,6 +12645,128 @@
 			}
 		]
 	},
+	"feraligatr_shadow": {
+		"speciesId": "feraligatr_shadow",
+		"moveset": [
+			"SHADOW_CLAW",
+			"HYDRO_CANNON",
+			"ICE_BEAM"
+		],
+		"lead": 49.8,
+		"switch": 40.1,
+		"charger": 64.7,
+		"closer": 45,
+		"consistency": 98.5,
+		"attacker": 19.7,
+		"score": 54.2,
+		"rank": 208,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "necrozma_dawn_wings",
+				"rating": 744
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 727
+			},
+			{
+				"opponent": "lunala",
+				"rating": 705
+			},
+			{
+				"opponent": "landorus_therian",
+				"rating": 564
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 561
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 79
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 163
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 221
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 230
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 369
+			}
+		]
+	},
+	"regirock_shadow": {
+		"speciesId": "regirock_shadow",
+		"moveset": [
+			"LOCK_ON",
+			"METEOR_BEAM",
+			"FOCUS_BLAST"
+		],
+		"lead": 50.9,
+		"switch": 38.5,
+		"charger": 52.3,
+		"closer": 52.1,
+		"consistency": 94.7,
+		"attacker": 50.2,
+		"score": 54.2,
+		"rank": 209,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 880
+			},
+			{
+				"opponent": "delphox_mega",
+				"rating": 659
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 630
+			},
+			{
+				"opponent": "lugia",
+				"rating": 610
+			},
+			{
+				"opponent": "lunala",
+				"rating": 529
+			}
+		],
+		"counters": [
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 242
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 261
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 264
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 288
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 445
+			}
+		]
+	},
 	"excadrill_shadow": {
 		"speciesId": "excadrill_shadow",
 		"moveset": [
@@ -12779,8 +12779,8 @@
 		"charger": 63,
 		"closer": 45,
 		"consistency": 100,
-		"attacker": 17.9,
-		"score": 53.7,
+		"attacker": 18.2,
+		"score": 53.8,
 		"rank": 210,
 		"rankChange": 0,
 		"matchups": [
@@ -12828,6 +12828,67 @@
 			}
 		]
 	},
+	"mewtwo": {
+		"speciesId": "mewtwo",
+		"moveset": [
+			"PSYCHO_CUT",
+			"PSYSTRIKE",
+			"SHADOW_BALL"
+		],
+		"lead": 48.2,
+		"switch": 38.7,
+		"charger": 60.1,
+		"closer": 51.4,
+		"consistency": 100,
+		"attacker": 19.9,
+		"score": 53.5,
+		"rank": 211,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "eternatus",
+				"rating": 768
+			},
+			{
+				"opponent": "lunala",
+				"rating": 653
+			},
+			{
+				"opponent": "keldeo_resolute",
+				"rating": 653
+			},
+			{
+				"opponent": "necrozma_dawn_wings",
+				"rating": 622
+			},
+			{
+				"opponent": "lucario_mega",
+				"rating": 598
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 54
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 140
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 328
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 328
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 343
+			}
+		]
+	},
 	"cresselia": {
 		"speciesId": "cresselia",
 		"moveset": [
@@ -12835,15 +12896,15 @@
 			"MOONBLAST",
 			"GRASS_KNOT"
 		],
-		"lead": 49.6,
+		"lead": 49.5,
 		"switch": 36.3,
 		"charger": 54.6,
-		"closer": 47.7,
+		"closer": 47.5,
 		"consistency": 100,
 		"attacker": 40.1,
-		"score": 53.5,
-		"rank": 211,
-		"rankChange": 1,
+		"score": 53.4,
+		"rank": 212,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "keldeo_resolute",
@@ -12896,15 +12957,15 @@
 			"WILD_CHARGE",
 			"ICE_PUNCH"
 		],
-		"lead": 48.8,
+		"lead": 48.7,
 		"switch": 39.9,
 		"charger": 70.3,
 		"closer": 50,
 		"consistency": 75.9,
 		"attacker": 10.8,
-		"score": 53.5,
-		"rank": 212,
-		"rankChange": 1,
+		"score": 53.4,
+		"rank": 213,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "mewtwo",
@@ -12950,67 +13011,6 @@
 			}
 		]
 	},
-	"mewtwo": {
-		"speciesId": "mewtwo",
-		"moveset": [
-			"PSYCHO_CUT",
-			"PSYSTRIKE",
-			"SHADOW_BALL"
-		],
-		"lead": 48.2,
-		"switch": 38.7,
-		"charger": 60.1,
-		"closer": 51.4,
-		"consistency": 100,
-		"attacker": 19.9,
-		"score": 53.5,
-		"rank": 213,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "eternatus",
-				"rating": 768
-			},
-			{
-				"opponent": "lunala",
-				"rating": 653
-			},
-			{
-				"opponent": "keldeo_resolute",
-				"rating": 653
-			},
-			{
-				"opponent": "necrozma_dawn_wings",
-				"rating": 622
-			},
-			{
-				"opponent": "lucario_mega",
-				"rating": 598
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 54
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 140
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 328
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 328
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 343
-			}
-		]
-	},
 	"decidueye_hisuian": {
 		"speciesId": "decidueye_hisuian",
 		"moveset": [
@@ -13023,18 +13023,18 @@
 		"charger": 65.3,
 		"closer": 37.2,
 		"consistency": 99.3,
-		"attacker": 31.5,
+		"attacker": 31.2,
 		"score": 53.3,
 		"rank": 214,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "rhyperior_shadow",
 				"rating": 850
 			},
 			{
-				"opponent": "sharpedo_mega",
-				"rating": 850
+				"opponent": "tapu_fini",
+				"rating": 828
 			},
 			{
 				"opponent": "swampert_mega",
@@ -13087,7 +13087,7 @@
 		"attacker": 23.3,
 		"score": 53.3,
 		"rank": 215,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "tyranitar_mega",
@@ -13148,7 +13148,7 @@
 		"attacker": 24.1,
 		"score": 53.3,
 		"rank": 216,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -13316,67 +13316,6 @@
 			}
 		]
 	},
-	"regidrago": {
-		"speciesId": "regidrago",
-		"moveset": [
-			"DRAGON_BREATH",
-			"DRAGON_ENERGY",
-			"VICE_GRIP"
-		],
-		"lead": 53.3,
-		"switch": 42.8,
-		"charger": 57.9,
-		"closer": 45.8,
-		"consistency": 83.5,
-		"attacker": 26.8,
-		"score": 53.1,
-		"rank": 219,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "palkia_origin",
-				"rating": 682
-			},
-			{
-				"opponent": "zekrom",
-				"rating": 682
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 682
-			},
-			{
-				"opponent": "kyurem_black",
-				"rating": 676
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 650
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 219
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 228
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 274
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 274
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 413
-			}
-		]
-	},
 	"delphox_shadow": {
 		"speciesId": "delphox_shadow",
 		"moveset": [
@@ -13384,15 +13323,15 @@
 			"PSYSHOCK",
 			"BLAST_BURN"
 		],
-		"lead": 49.5,
+		"lead": 49.3,
 		"switch": 38.7,
 		"charger": 60.3,
 		"closer": 45,
 		"consistency": 85.5,
-		"attacker": 26.3,
+		"attacker": 26.6,
 		"score": 53,
-		"rank": 220,
-		"rankChange": 0,
+		"rank": 219,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -13438,6 +13377,67 @@
 			}
 		]
 	},
+	"regidrago": {
+		"speciesId": "regidrago",
+		"moveset": [
+			"DRAGON_BREATH",
+			"DRAGON_ENERGY",
+			"VICE_GRIP"
+		],
+		"lead": 53.3,
+		"switch": 42.8,
+		"charger": 57.9,
+		"closer": 45.8,
+		"consistency": 83.5,
+		"attacker": 26.6,
+		"score": 53,
+		"rank": 220,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "palkia_origin",
+				"rating": 682
+			},
+			{
+				"opponent": "zekrom",
+				"rating": 682
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 682
+			},
+			{
+				"opponent": "kyurem_black",
+				"rating": 676
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 650
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 219
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 228
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 274
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 274
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 413
+			}
+		]
+	},
 	"victini": {
 		"speciesId": "victini",
 		"moveset": [
@@ -13445,10 +13445,10 @@
 			"V_CREATE",
 			"PSYSHOCK"
 		],
-		"lead": 51.9,
+		"lead": 52,
 		"switch": 38.3,
 		"charger": 54.5,
-		"closer": 47,
+		"closer": 47.2,
 		"consistency": 100,
 		"attacker": 32.5,
 		"score": 53,
@@ -13628,7 +13628,7 @@
 			"FLY",
 			"HEAT_WAVE"
 		],
-		"lead": 43.3,
+		"lead": 43.4,
 		"switch": 43.4,
 		"charger": 57.4,
 		"closer": 48.3,
@@ -13819,7 +13819,7 @@
 		"attacker": 26.1,
 		"score": 52.5,
 		"rank": 227,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lucario_mega",
@@ -13880,7 +13880,7 @@
 		"attacker": 17.7,
 		"score": 52.4,
 		"rank": 228,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -13926,67 +13926,6 @@
 			}
 		]
 	},
-	"walrein": {
-		"speciesId": "walrein",
-		"moveset": [
-			"POWDER_SNOW",
-			"ICICLE_SPEAR",
-			"EARTHQUAKE"
-		],
-		"lead": 49.5,
-		"switch": 34.5,
-		"charger": 57.1,
-		"closer": 43.4,
-		"consistency": 94.3,
-		"attacker": 30.5,
-		"score": 52.4,
-		"rank": 229,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "garchomp_mega",
-				"rating": 802
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 788
-			},
-			{
-				"opponent": "landorus_therian",
-				"rating": 702
-			},
-			{
-				"opponent": "salamence_mega",
-				"rating": 674
-			},
-			{
-				"opponent": "zygarde_complete",
-				"rating": 639
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 187
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 235
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 277
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 278
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 395
-			}
-		]
-	},
 	"moltres_galarian": {
 		"speciesId": "moltres_galarian",
 		"moveset": [
@@ -13997,12 +13936,12 @@
 		"lead": 47.1,
 		"switch": 37.1,
 		"charger": 52.8,
-		"closer": 53.2,
+		"closer": 53.3,
 		"consistency": 80.2,
-		"attacker": 37.4,
-		"score": 52.3,
-		"rank": 230,
-		"rankChange": -1,
+		"attacker": 37.6,
+		"score": 52.4,
+		"rank": 229,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "metagross",
@@ -14045,6 +13984,67 @@
 			{
 				"opponent": "groudon_primal",
 				"rating": 271
+			}
+		]
+	},
+	"walrein": {
+		"speciesId": "walrein",
+		"moveset": [
+			"POWDER_SNOW",
+			"ICICLE_SPEAR",
+			"EARTHQUAKE"
+		],
+		"lead": 49.5,
+		"switch": 34.5,
+		"charger": 56.9,
+		"closer": 43.4,
+		"consistency": 94.3,
+		"attacker": 30.5,
+		"score": 52.3,
+		"rank": 230,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "garchomp_mega",
+				"rating": 802
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 788
+			},
+			{
+				"opponent": "landorus_therian",
+				"rating": 702
+			},
+			{
+				"opponent": "salamence_mega",
+				"rating": 674
+			},
+			{
+				"opponent": "zygarde_complete",
+				"rating": 639
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 187
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 235
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 277
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 278
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 395
 			}
 		]
 	},
@@ -14124,7 +14124,7 @@
 		"attacker": 23.8,
 		"score": 52,
 		"rank": 232,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kingambit",
@@ -14185,7 +14185,7 @@
 		"attacker": 17.2,
 		"score": 52,
 		"rank": 233,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "ampharos_mega",
@@ -14360,7 +14360,7 @@
 			"AURA_SPHERE",
 			"LEAF_STORM"
 		],
-		"lead": 46.3,
+		"lead": 46.1,
 		"switch": 33.3,
 		"charger": 55,
 		"closer": 49.7,
@@ -14482,15 +14482,15 @@
 			"HYDRO_CANNON",
 			"DRILL_PECK"
 		],
-		"lead": 49.5,
+		"lead": 49.3,
 		"switch": 44.7,
 		"charger": 59.4,
 		"closer": 41.7,
 		"consistency": 100,
-		"attacker": 19.4,
+		"attacker": 19.7,
 		"score": 51.5,
 		"rank": 238,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "abomasnow_mega",
@@ -14536,6 +14536,67 @@
 			}
 		]
 	},
+	"blacephalon": {
+		"speciesId": "blacephalon",
+		"moveset": [
+			"INCINERATE",
+			"MIND_BLOWN",
+			"SHADOW_BALL"
+		],
+		"lead": 43.3,
+		"switch": 21.9,
+		"charger": 57.9,
+		"closer": 47.8,
+		"consistency": 93.3,
+		"attacker": 24.3,
+		"score": 51.4,
+		"rank": 239,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "xerneas",
+				"rating": 782
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 679
+			},
+			{
+				"opponent": "melmetal",
+				"rating": 603
+			},
+			{
+				"opponent": "dialga_origin",
+				"rating": 599
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 595
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 64
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 81
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 103
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 125
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 157
+			}
+		]
+	},
 	"gigalith": {
 		"speciesId": "gigalith",
 		"moveset": [
@@ -14550,8 +14611,8 @@
 		"consistency": 86.3,
 		"attacker": 32.7,
 		"score": 51.4,
-		"rank": 239,
-		"rankChange": 1,
+		"rank": 240,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -14611,8 +14672,8 @@
 		"consistency": 86.3,
 		"attacker": 22.4,
 		"score": 51.4,
-		"rank": 240,
-		"rankChange": 1,
+		"rank": 241,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -14658,67 +14719,6 @@
 			}
 		]
 	},
-	"blacephalon": {
-		"speciesId": "blacephalon",
-		"moveset": [
-			"INCINERATE",
-			"MIND_BLOWN",
-			"SHADOW_BALL"
-		],
-		"lead": 43.1,
-		"switch": 21.9,
-		"charger": 57.9,
-		"closer": 47.8,
-		"consistency": 93.3,
-		"attacker": 24.3,
-		"score": 51.3,
-		"rank": 241,
-		"rankChange": -3,
-		"matchups": [
-			{
-				"opponent": "xerneas",
-				"rating": 782
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 679
-			},
-			{
-				"opponent": "melmetal",
-				"rating": 603
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 599
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 595
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 64
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 81
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 103
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 125
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 157
-			}
-		]
-	},
 	"walrein_shadow": {
 		"speciesId": "walrein_shadow",
 		"moveset": [
@@ -14731,7 +14731,7 @@
 		"charger": 58.8,
 		"closer": 40.6,
 		"consistency": 94.3,
-		"attacker": 21.6,
+		"attacker": 21.4,
 		"score": 51,
 		"rank": 242,
 		"rankChange": 0,
@@ -14787,7 +14787,7 @@
 			"FLY",
 			"HEAT_WAVE"
 		],
-		"lead": 40.1,
+		"lead": 40.3,
 		"switch": 25.9,
 		"charger": 55,
 		"closer": 49.4,
@@ -14841,67 +14841,6 @@
 			}
 		]
 	},
-	"dhelmise": {
-		"speciesId": "dhelmise",
-		"moveset": [
-			"SHADOW_CLAW",
-			"BRUTAL_SWING",
-			"SHADOW_BALL"
-		],
-		"lead": 55.2,
-		"switch": 37.9,
-		"charger": 58.7,
-		"closer": 35.7,
-		"consistency": 85,
-		"attacker": 19.9,
-		"score": 50.7,
-		"rank": 244,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 751
-			},
-			{
-				"opponent": "mewtwo_mega_x",
-				"rating": 751
-			},
-			{
-				"opponent": "lunala",
-				"rating": 681
-			},
-			{
-				"opponent": "metagross",
-				"rating": 681
-			},
-			{
-				"opponent": "lugia",
-				"rating": 668
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 79
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 220
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 310
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 315
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 419
-			}
-		]
-	},
 	"empoleon": {
 		"speciesId": "empoleon",
 		"moveset": [
@@ -14916,8 +14855,8 @@
 		"consistency": 100,
 		"attacker": 27.8,
 		"score": 50.7,
-		"rank": 245,
-		"rankChange": -1,
+		"rank": 244,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "mamoswine",
@@ -14960,6 +14899,67 @@
 			{
 				"opponent": "groudon_primal",
 				"rating": 397
+			}
+		]
+	},
+	"dhelmise": {
+		"speciesId": "dhelmise",
+		"moveset": [
+			"SHADOW_CLAW",
+			"BRUTAL_SWING",
+			"SHADOW_BALL"
+		],
+		"lead": 55.2,
+		"switch": 37.9,
+		"charger": 58.5,
+		"closer": 35.7,
+		"consistency": 85,
+		"attacker": 19.9,
+		"score": 50.6,
+		"rank": 245,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 751
+			},
+			{
+				"opponent": "mewtwo_mega_x",
+				"rating": 751
+			},
+			{
+				"opponent": "lunala",
+				"rating": 681
+			},
+			{
+				"opponent": "metagross",
+				"rating": 681
+			},
+			{
+				"opponent": "lugia",
+				"rating": 668
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 79
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 220
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 310
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 315
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 419
 			}
 		]
 	},
@@ -15085,6 +15085,67 @@
 			}
 		]
 	},
+	"goodra_hisuian": {
+		"speciesId": "goodra_hisuian",
+		"moveset": [
+			"DRAGON_TAIL",
+			"HEAVY_SLAM",
+			"DRACO_METEOR"
+		],
+		"lead": 46.6,
+		"switch": 33.1,
+		"charger": 56,
+		"closer": 45.6,
+		"consistency": 77.8,
+		"attacker": 26.3,
+		"score": 50.3,
+		"rank": 248,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "giratina_altered",
+				"rating": 691
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 674
+			},
+			{
+				"opponent": "kyogre",
+				"rating": 625
+			},
+			{
+				"opponent": "ampharos_mega",
+				"rating": 622
+			},
+			{
+				"opponent": "eternatus",
+				"rating": 590
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 141
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 196
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 258
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 389
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 443
+			}
+		]
+	},
 	"guzzlord": {
 		"speciesId": "guzzlord",
 		"moveset": [
@@ -15099,8 +15160,8 @@
 		"consistency": 93.4,
 		"attacker": 28.3,
 		"score": 50.3,
-		"rank": 248,
-		"rankChange": 0,
+		"rank": 249,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "mewtwo",
@@ -15160,8 +15221,8 @@
 		"consistency": 82.9,
 		"attacker": 25.1,
 		"score": 50.3,
-		"rank": 249,
-		"rankChange": 0,
+		"rank": 250,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zamazenta_crowned_shield",
@@ -15207,128 +15268,6 @@
 			}
 		]
 	},
-	"goodra_hisuian": {
-		"speciesId": "goodra_hisuian",
-		"moveset": [
-			"DRAGON_TAIL",
-			"HEAVY_SLAM",
-			"DRACO_METEOR"
-		],
-		"lead": 46.6,
-		"switch": 33.1,
-		"charger": 56,
-		"closer": 45.6,
-		"consistency": 77.8,
-		"attacker": 26.1,
-		"score": 50.2,
-		"rank": 250,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "giratina_altered",
-				"rating": 691
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 674
-			},
-			{
-				"opponent": "kyogre",
-				"rating": 625
-			},
-			{
-				"opponent": "ampharos_mega",
-				"rating": 622
-			},
-			{
-				"opponent": "eternatus",
-				"rating": 590
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 141
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 196
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 258
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 389
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 443
-			}
-		]
-	},
-	"hariyama_shadow": {
-		"speciesId": "hariyama_shadow",
-		"moveset": [
-			"FORCE_PALM",
-			"UPPER_HAND",
-			"HEAVY_SLAM"
-		],
-		"lead": 44.6,
-		"switch": 30,
-		"charger": 59.6,
-		"closer": 38.6,
-		"consistency": 95.2,
-		"attacker": 23.3,
-		"score": 50.2,
-		"rank": 251,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "zamazenta_crowned_shield",
-				"rating": 704
-			},
-			{
-				"opponent": "dialga_origin",
-				"rating": 682
-			},
-			{
-				"opponent": "melmetal",
-				"rating": 642
-			},
-			{
-				"opponent": "aggron_mega",
-				"rating": 620
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 507
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 152
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 182
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 207
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 248
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 456
-			}
-		]
-	},
 	"golurk_shadow": {
 		"speciesId": "golurk_shadow",
 		"moveset": [
@@ -15336,15 +15275,15 @@
 			"SHADOW_PUNCH",
 			"EARTH_POWER"
 		],
-		"lead": 49.8,
-		"switch": 25.5,
+		"lead": 50,
+		"switch": 25.7,
 		"charger": 61.9,
 		"closer": 31.7,
 		"consistency": 89.2,
 		"attacker": 20.6,
-		"score": 50.1,
-		"rank": 252,
-		"rankChange": -2,
+		"score": 50.2,
+		"rank": 251,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "delphox_mega",
@@ -15390,64 +15329,64 @@
 			}
 		]
 	},
-	"pinsir_shadow": {
-		"speciesId": "pinsir_shadow",
+	"hariyama_shadow": {
+		"speciesId": "hariyama_shadow",
 		"moveset": [
-			"FURY_CUTTER",
-			"CLOSE_COMBAT",
-			"X_SCISSOR"
+			"FORCE_PALM",
+			"UPPER_HAND",
+			"HEAVY_SLAM"
 		],
-		"lead": 47.1,
-		"switch": 36.8,
-		"charger": 61.1,
-		"closer": 41.1,
-		"consistency": 90.6,
-		"attacker": 15,
-		"score": 50,
-		"rank": 253,
-		"rankChange": 1,
+		"lead": 44.6,
+		"switch": 30,
+		"charger": 59.6,
+		"closer": 38.6,
+		"consistency": 95.2,
+		"attacker": 23.3,
+		"score": 50.2,
+		"rank": 252,
+		"rankChange": -1,
 		"matchups": [
 			{
-				"opponent": "mewtwo",
-				"rating": 795
+				"opponent": "zamazenta_crowned_shield",
+				"rating": 704
 			},
 			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 694
+				"opponent": "dialga_origin",
+				"rating": 682
 			},
 			{
-				"opponent": "lucario_mega",
-				"rating": 691
+				"opponent": "melmetal",
+				"rating": 642
 			},
 			{
-				"opponent": "kyurem_black",
-				"rating": 667
+				"opponent": "aggron_mega",
+				"rating": 620
 			},
 			{
-				"opponent": "kyurem_white",
-				"rating": 627
+				"opponent": "gyarados_mega",
+				"rating": 507
 			}
 		],
 		"counters": [
 			{
-				"opponent": "groudon_primal",
-				"rating": 192
-			},
-			{
 				"opponent": "rayquaza_mega",
-				"rating": 201
+				"rating": 152
 			},
 			{
-				"opponent": "gyarados_mega",
-				"rating": 234
+				"opponent": "groudon_primal",
+				"rating": 182
 			},
 			{
 				"opponent": "kyogre_primal",
-				"rating": 297
+				"rating": 207
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 248
 			},
 			{
 				"opponent": "zacian_crowned_sword",
-				"rating": 395
+				"rating": 456
 			}
 		]
 	},
@@ -15459,14 +15398,14 @@
 			"ROCK_TOMB"
 		],
 		"lead": 49.3,
-		"switch": 22.4,
+		"switch": 22.5,
 		"charger": 56.6,
-		"closer": 35,
+		"closer": 35.1,
 		"consistency": 100,
-		"attacker": 25.1,
-		"score": 49.9,
-		"rank": 254,
-		"rankChange": -1,
+		"attacker": 25.3,
+		"score": 50,
+		"rank": 253,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -15512,6 +15451,67 @@
 			}
 		]
 	},
+	"pinsir_shadow": {
+		"speciesId": "pinsir_shadow",
+		"moveset": [
+			"FURY_CUTTER",
+			"CLOSE_COMBAT",
+			"X_SCISSOR"
+		],
+		"lead": 47.1,
+		"switch": 36.8,
+		"charger": 61.1,
+		"closer": 41.1,
+		"consistency": 90.6,
+		"attacker": 15,
+		"score": 50,
+		"rank": 254,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "mewtwo",
+				"rating": 795
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 694
+			},
+			{
+				"opponent": "lucario_mega",
+				"rating": 691
+			},
+			{
+				"opponent": "kyurem_black",
+				"rating": 667
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 627
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 192
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 201
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 234
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 297
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 395
+			}
+		]
+	},
 	"emboar_shadow": {
 		"speciesId": "emboar_shadow",
 		"moveset": [
@@ -15519,7 +15519,7 @@
 			"ROCK_SLIDE",
 			"BLAST_BURN"
 		],
-		"lead": 48.4,
+		"lead": 48.5,
 		"switch": 36.6,
 		"charger": 61.8,
 		"closer": 39.4,
@@ -15580,7 +15580,7 @@
 			"PSYSTRIKE",
 			"DYNAMIC_PUNCH"
 		],
-		"lead": 48.4,
+		"lead": 48.5,
 		"switch": 34.1,
 		"charger": 48.9,
 		"closer": 48.9,
@@ -15756,67 +15756,6 @@
 			}
 		]
 	},
-	"necrozma": {
-		"speciesId": "necrozma",
-		"moveset": [
-			"SHADOW_CLAW",
-			"DARK_PULSE",
-			"IRON_HEAD"
-		],
-		"lead": 46.5,
-		"switch": 37.4,
-		"charger": 53.3,
-		"closer": 46.4,
-		"consistency": 94.9,
-		"attacker": 24.3,
-		"score": 49.7,
-		"rank": 259,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "latios_mega",
-				"rating": 752
-			},
-			{
-				"opponent": "lunala",
-				"rating": 691
-			},
-			{
-				"opponent": "melmetal",
-				"rating": 553
-			},
-			{
-				"opponent": "xerneas",
-				"rating": 545
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 545
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 95
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 140
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 251
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 251
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 387
-			}
-		]
-	},
 	"entei": {
 		"speciesId": "entei",
 		"moveset": [
@@ -15824,15 +15763,15 @@
 			"FLAME_CHARGE",
 			"SCORCHING_SANDS"
 		],
-		"lead": 44.9,
+		"lead": 45,
 		"switch": 24.9,
 		"charger": 52.9,
-		"closer": 39.8,
+		"closer": 39.7,
 		"consistency": 100,
 		"attacker": 35.9,
-		"score": 49.6,
-		"rank": 260,
-		"rankChange": -1,
+		"score": 49.7,
+		"rank": 259,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "scizor_mega",
@@ -15875,6 +15814,67 @@
 			{
 				"opponent": "gyarados_mega",
 				"rating": 229
+			}
+		]
+	},
+	"necrozma": {
+		"speciesId": "necrozma",
+		"moveset": [
+			"SHADOW_CLAW",
+			"DARK_PULSE",
+			"IRON_HEAD"
+		],
+		"lead": 46.3,
+		"switch": 37.4,
+		"charger": 53.3,
+		"closer": 46.4,
+		"consistency": 94.9,
+		"attacker": 24.3,
+		"score": 49.7,
+		"rank": 260,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "latios_mega",
+				"rating": 752
+			},
+			{
+				"opponent": "lunala",
+				"rating": 691
+			},
+			{
+				"opponent": "melmetal",
+				"rating": 553
+			},
+			{
+				"opponent": "xerneas",
+				"rating": 545
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 545
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 95
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 140
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 251
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 251
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 387
 			}
 		]
 	},
@@ -16183,67 +16183,6 @@
 			}
 		]
 	},
-	"haxorus": {
-		"speciesId": "haxorus",
-		"moveset": [
-			"DRAGON_TAIL",
-			"NIGHT_SLASH",
-			"DRAGON_CLAW"
-		],
-		"lead": 45.8,
-		"switch": 32,
-		"charger": 63.2,
-		"closer": 33.7,
-		"consistency": 79.3,
-		"attacker": 17.2,
-		"score": 49,
-		"rank": 266,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "camerupt_mega",
-				"rating": 828
-			},
-			{
-				"opponent": "thundurus_therian",
-				"rating": 816
-			},
-			{
-				"opponent": "raichu_mega_y",
-				"rating": 801
-			},
-			{
-				"opponent": "ampharos_mega",
-				"rating": 620
-			},
-			{
-				"opponent": "eternatus",
-				"rating": 563
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 141
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 215
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 219
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 335
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 376
-			}
-		]
-	},
 	"armarouge": {
 		"speciesId": "armarouge",
 		"moveset": [
@@ -16251,15 +16190,15 @@
 			"PSYSHOCK",
 			"HEAT_WAVE"
 		],
-		"lead": 44.2,
+		"lead": 44.1,
 		"switch": 29.2,
 		"charger": 52.5,
 		"closer": 41.1,
 		"consistency": 89.3,
 		"attacker": 34.4,
 		"score": 48.9,
-		"rank": 267,
-		"rankChange": 0,
+		"rank": 266,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -16302,6 +16241,67 @@
 			{
 				"opponent": "groudon_primal",
 				"rating": 243
+			}
+		]
+	},
+	"haxorus": {
+		"speciesId": "haxorus",
+		"moveset": [
+			"DRAGON_TAIL",
+			"NIGHT_SLASH",
+			"DRAGON_CLAW"
+		],
+		"lead": 45.8,
+		"switch": 32,
+		"charger": 63.2,
+		"closer": 33.7,
+		"consistency": 79.3,
+		"attacker": 16.9,
+		"score": 48.9,
+		"rank": 267,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "camerupt_mega",
+				"rating": 828
+			},
+			{
+				"opponent": "thundurus_therian",
+				"rating": 816
+			},
+			{
+				"opponent": "raichu_mega_y",
+				"rating": 801
+			},
+			{
+				"opponent": "ampharos_mega",
+				"rating": 620
+			},
+			{
+				"opponent": "eternatus",
+				"rating": 563
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 141
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 215
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 219
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 335
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 376
 			}
 		]
 	},
@@ -16373,7 +16373,7 @@
 			"CRUNCH",
 			"SAND_TOMB"
 		],
-		"lead": 46.3,
+		"lead": 46.5,
 		"switch": 31.7,
 		"charger": 57,
 		"closer": 30.6,
@@ -16625,7 +16625,7 @@
 		"attacker": 39.9,
 		"score": 48,
 		"rank": 273,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "raichu_mega_y",
@@ -16671,67 +16671,6 @@
 			}
 		]
 	},
-	"kingdra_shadow": {
-		"speciesId": "kingdra_shadow",
-		"moveset": [
-			"DRAGON_BREATH",
-			"SURF",
-			"SWIFT"
-		],
-		"lead": 51.5,
-		"switch": 43.7,
-		"charger": 55.7,
-		"closer": 34.6,
-		"consistency": 85.6,
-		"attacker": 17.2,
-		"score": 48,
-		"rank": 274,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "camerupt_mega",
-				"rating": 875
-			},
-			{
-				"opponent": "manectric_mega",
-				"rating": 868
-			},
-			{
-				"opponent": "houndoom_mega",
-				"rating": 853
-			},
-			{
-				"opponent": "ho_oh_shadow",
-				"rating": 829
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 704
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 239
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 284
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 379
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 407
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 497
-			}
-		]
-	},
 	"charizard": {
 		"speciesId": "charizard",
 		"moveset": [
@@ -16746,8 +16685,8 @@
 		"consistency": 81.7,
 		"attacker": 27.5,
 		"score": 47.9,
-		"rank": 275,
-		"rankChange": -2,
+		"rank": 274,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "sceptile_mega",
@@ -16793,6 +16732,67 @@
 			}
 		]
 	},
+	"kingdra_shadow": {
+		"speciesId": "kingdra_shadow",
+		"moveset": [
+			"DRAGON_BREATH",
+			"SURF",
+			"SWIFT"
+		],
+		"lead": 51.5,
+		"switch": 43.7,
+		"charger": 55.7,
+		"closer": 34.6,
+		"consistency": 85.6,
+		"attacker": 16.9,
+		"score": 47.9,
+		"rank": 275,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "camerupt_mega",
+				"rating": 875
+			},
+			{
+				"opponent": "manectric_mega",
+				"rating": 868
+			},
+			{
+				"opponent": "houndoom_mega",
+				"rating": 853
+			},
+			{
+				"opponent": "ho_oh_shadow",
+				"rating": 829
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 704
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 239
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 284
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 379
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 407
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 497
+			}
+		]
+	},
 	"hariyama": {
 		"speciesId": "hariyama",
 		"moveset": [
@@ -16805,7 +16805,7 @@
 		"charger": 53.2,
 		"closer": 36.5,
 		"consistency": 95.2,
-		"attacker": 22.4,
+		"attacker": 22.6,
 		"score": 47.8,
 		"rank": 276,
 		"rankChange": 0,
@@ -16854,6 +16854,67 @@
 			}
 		]
 	},
+	"sharpedo_mega": {
+		"speciesId": "sharpedo_mega",
+		"moveset": [
+			"BITE",
+			"CRUNCH",
+			"POISON_FANG"
+		],
+		"lead": 49.3,
+		"switch": 41.2,
+		"charger": 55.8,
+		"closer": 31.2,
+		"consistency": 79.2,
+		"attacker": 24.6,
+		"score": 47.8,
+		"rank": 277,
+		"rankChange": 9,
+		"matchups": [
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 856
+			},
+			{
+				"opponent": "metagross_mega",
+				"rating": 821
+			},
+			{
+				"opponent": "lunala",
+				"rating": 821
+			},
+			{
+				"opponent": "metagross",
+				"rating": 821
+			},
+			{
+				"opponent": "necrozma_dusk_mane",
+				"rating": 821
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 110
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 280
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 309
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 340
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 374
+			}
+		]
+	},
 	"tangrowth_shadow": {
 		"speciesId": "tangrowth_shadow",
 		"moveset": [
@@ -16868,8 +16929,8 @@
 		"consistency": 87.7,
 		"attacker": 17.4,
 		"score": 47.4,
-		"rank": 277,
-		"rankChange": 1,
+		"rank": 278,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "kyogre",
@@ -16915,6 +16976,67 @@
 			}
 		]
 	},
+	"absol_mega": {
+		"speciesId": "absol_mega",
+		"moveset": [
+			"PSYCHO_CUT",
+			"BRUTAL_SWING",
+			"MEGAHORN"
+		],
+		"lead": 45.2,
+		"switch": 33.3,
+		"charger": 63.7,
+		"closer": 30.2,
+		"consistency": 90.6,
+		"attacker": 11.8,
+		"score": 47.3,
+		"rank": 279,
+		"rankChange": 1,
+		"matchups": [
+			{
+				"opponent": "mewtwo",
+				"rating": 895
+			},
+			{
+				"opponent": "necrozma_dawn_wings",
+				"rating": 835
+			},
+			{
+				"opponent": "lunala",
+				"rating": 734
+			},
+			{
+				"opponent": "giratina_altered",
+				"rating": 661
+			},
+			{
+				"opponent": "necrozma_dusk_mane",
+				"rating": 573
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 48
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 235
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 246
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 326
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 337
+			}
+		]
+	},
 	"ceruledge": {
 		"speciesId": "ceruledge",
 		"moveset": [
@@ -16929,8 +17051,8 @@
 		"consistency": 91.9,
 		"attacker": 31.7,
 		"score": 47.3,
-		"rank": 278,
-		"rankChange": 1,
+		"rank": 280,
+		"rankChange": -2,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -16986,12 +17108,12 @@
 		"lead": 37.4,
 		"switch": 26.8,
 		"charger": 59,
-		"closer": 31.5,
+		"closer": 31.3,
 		"consistency": 100,
 		"attacker": 27.5,
 		"score": 47.3,
-		"rank": 279,
-		"rankChange": 1,
+		"rank": 281,
+		"rankChange": -2,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -17037,67 +17159,6 @@
 			}
 		]
 	},
-	"absol_mega": {
-		"speciesId": "absol_mega",
-		"moveset": [
-			"PSYCHO_CUT",
-			"BRUTAL_SWING",
-			"MEGAHORN"
-		],
-		"lead": 45.2,
-		"switch": 33.3,
-		"charger": 63.7,
-		"closer": 30.2,
-		"consistency": 90.6,
-		"attacker": 11.5,
-		"score": 47.2,
-		"rank": 280,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "mewtwo",
-				"rating": 895
-			},
-			{
-				"opponent": "necrozma_dawn_wings",
-				"rating": 835
-			},
-			{
-				"opponent": "lunala",
-				"rating": 734
-			},
-			{
-				"opponent": "giratina_altered",
-				"rating": 661
-			},
-			{
-				"opponent": "necrozma_dusk_mane",
-				"rating": 573
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 48
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 235
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 246
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 326
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 337
-			}
-		]
-	},
 	"glalie_mega": {
 		"speciesId": "glalie_mega",
 		"moveset": [
@@ -17112,8 +17173,8 @@
 		"consistency": 94.7,
 		"attacker": 17.9,
 		"score": 47.2,
-		"rank": 281,
-		"rankChange": 1,
+		"rank": 282,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zygarde_complete",
@@ -17173,8 +17234,8 @@
 		"consistency": 88.2,
 		"attacker": 23.3,
 		"score": 47.2,
-		"rank": 282,
-		"rankChange": 1,
+		"rank": 283,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -17234,8 +17295,8 @@
 		"consistency": 76.4,
 		"attacker": 17.9,
 		"score": 47.1,
-		"rank": 283,
-		"rankChange": 1,
+		"rank": 284,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "xerneas",
@@ -17291,12 +17352,12 @@
 		"lead": 39.2,
 		"switch": 23.6,
 		"charger": 52,
-		"closer": 38.9,
+		"closer": 39,
 		"consistency": 100,
 		"attacker": 31.2,
 		"score": 47.1,
-		"rank": 284,
-		"rankChange": 1,
+		"rank": 285,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "scizor_mega",
@@ -17352,12 +17413,12 @@
 		"lead": 46.5,
 		"switch": 22.9,
 		"charger": 55,
-		"closer": 32.4,
+		"closer": 32.3,
 		"consistency": 89.2,
 		"attacker": 21.1,
 		"score": 47,
-		"rank": 285,
-		"rankChange": 1,
+		"rank": 286,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "delphox_mega",
@@ -17403,67 +17464,6 @@
 			}
 		]
 	},
-	"sharpedo_mega": {
-		"speciesId": "sharpedo_mega",
-		"moveset": [
-			"WATERFALL",
-			"CRUNCH",
-			"POISON_FANG"
-		],
-		"lead": 45,
-		"switch": 36.4,
-		"charger": 55.6,
-		"closer": 30.4,
-		"consistency": 85.7,
-		"attacker": 25.1,
-		"score": 46.9,
-		"rank": 286,
-		"rankChange": -9,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 792
-			},
-			{
-				"opponent": "groudon",
-				"rating": 611
-			},
-			{
-				"opponent": "necrozma_dusk_mane",
-				"rating": 598
-			},
-			{
-				"opponent": "xerneas",
-				"rating": 563
-			},
-			{
-				"opponent": "metagross",
-				"rating": 522
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 235
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 252
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 266
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 407
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 464
-			}
-		]
-	},
 	"mudsdale": {
 		"speciesId": "mudsdale",
 		"moveset": [
@@ -17474,7 +17474,7 @@
 		"lead": 41.9,
 		"switch": 34.5,
 		"charger": 52.1,
-		"closer": 35.7,
+		"closer": 35.9,
 		"consistency": 96.1,
 		"attacker": 29,
 		"score": 46.8,
@@ -17532,12 +17532,12 @@
 			"NIGHT_SLASH",
 			"TRAILBLAZE"
 		],
-		"lead": 46.8,
+		"lead": 46.6,
 		"switch": 37.4,
 		"charger": 49.5,
 		"closer": 32.1,
 		"consistency": 97.2,
-		"attacker": 33.4,
+		"attacker": 33.7,
 		"score": 46.8,
 		"rank": 288,
 		"rankChange": 0,
@@ -17596,10 +17596,10 @@
 		"lead": 41.4,
 		"switch": 31.7,
 		"charger": 51.6,
-		"closer": 36.4,
+		"closer": 36.5,
 		"consistency": 95.7,
 		"attacker": 29.5,
-		"score": 46.6,
+		"score": 46.7,
 		"rank": 289,
 		"rankChange": 0,
 		"matchups": [
@@ -17647,6 +17647,67 @@
 			}
 		]
 	},
+	"escavalier": {
+		"speciesId": "escavalier",
+		"moveset": [
+			"BUG_BITE",
+			"DRILL_RUN",
+			"MEGAHORN"
+		],
+		"lead": 38.8,
+		"switch": 29,
+		"charger": 55.1,
+		"closer": 37.8,
+		"consistency": 86.5,
+		"attacker": 23.6,
+		"score": 46.5,
+		"rank": 290,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "absol_mega",
+				"rating": 920
+			},
+			{
+				"opponent": "mawile_mega",
+				"rating": 780
+			},
+			{
+				"opponent": "metagross",
+				"rating": 538
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 538
+			},
+			{
+				"opponent": "necrozma_dusk_mane",
+				"rating": 506
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 110
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 157
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 210
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 346
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 458
+			}
+		]
+	},
 	"roserade": {
 		"speciesId": "roserade",
 		"moveset": [
@@ -17661,8 +17722,8 @@
 		"consistency": 71.9,
 		"attacker": 19.4,
 		"score": 46.5,
-		"rank": 290,
-		"rankChange": 0,
+		"rank": 291,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "swampert_mega",
@@ -17722,8 +17783,8 @@
 		"consistency": 99.6,
 		"attacker": 31.5,
 		"score": 46.5,
-		"rank": 291,
-		"rankChange": 0,
+		"rank": 292,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "camerupt_mega",
@@ -17766,67 +17827,6 @@
 			{
 				"opponent": "gyarados_mega",
 				"rating": 394
-			}
-		]
-	},
-	"escavalier": {
-		"speciesId": "escavalier",
-		"moveset": [
-			"BUG_BITE",
-			"DRILL_RUN",
-			"MEGAHORN"
-		],
-		"lead": 38.8,
-		"switch": 29,
-		"charger": 55.1,
-		"closer": 37.8,
-		"consistency": 86.5,
-		"attacker": 23.3,
-		"score": 46.4,
-		"rank": 292,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "absol_mega",
-				"rating": 920
-			},
-			{
-				"opponent": "mawile_mega",
-				"rating": 780
-			},
-			{
-				"opponent": "metagross",
-				"rating": 538
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 538
-			},
-			{
-				"opponent": "necrozma_dusk_mane",
-				"rating": 506
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 110
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 157
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 210
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 346
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 458
 			}
 		]
 	},
@@ -17961,11 +17961,11 @@
 		],
 		"lead": 45.8,
 		"switch": 41.8,
-		"charger": 54.5,
+		"charger": 54.3,
 		"closer": 33.1,
 		"consistency": 92.5,
 		"attacker": 17.2,
-		"score": 46.2,
+		"score": 46.1,
 		"rank": 295,
 		"rankChange": 0,
 		"matchups": [
@@ -17978,11 +17978,11 @@
 				"rating": 758
 			},
 			{
-				"opponent": "sharpedo_mega",
-				"rating": 735
+				"opponent": "gengar_mega",
+				"rating": 675
 			},
 			{
-				"opponent": "gengar_mega",
+				"opponent": "sneasler_shadow",
 				"rating": 675
 			},
 			{
@@ -18020,8 +18020,8 @@
 			"HYDRO_CANNON",
 			"RAZOR_SHELL"
 		],
-		"lead": 52.5,
-		"switch": 44.3,
+		"lead": 52.3,
+		"switch": 44.2,
 		"charger": 58.5,
 		"closer": 39.4,
 		"consistency": 63.2,
@@ -18081,10 +18081,10 @@
 			"SHADOW_BALL",
 			"ENERGY_BALL"
 		],
-		"lead": 39,
+		"lead": 39.2,
 		"switch": 21.3,
 		"charger": 57.8,
-		"closer": 27.9,
+		"closer": 27.7,
 		"consistency": 91.4,
 		"attacker": 26.3,
 		"score": 46,
@@ -18147,7 +18147,7 @@
 		"charger": 54,
 		"closer": 44.4,
 		"consistency": 75.9,
-		"attacker": 14.5,
+		"attacker": 14.7,
 		"score": 45.9,
 		"rank": 298,
 		"rankChange": 0,
@@ -18211,7 +18211,7 @@
 		"attacker": 17.9,
 		"score": 45.9,
 		"rank": 299,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "primarina",
@@ -18272,7 +18272,7 @@
 		"attacker": 21.1,
 		"score": 45.8,
 		"rank": 300,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "lunala",
@@ -18318,67 +18318,6 @@
 			}
 		]
 	},
-	"aerodactyl_shadow": {
-		"speciesId": "aerodactyl_shadow",
-		"moveset": [
-			"DRAGON_BREATH",
-			"BRUTAL_SWING",
-			"ROCK_SLIDE"
-		],
-		"lead": 43.9,
-		"switch": 31.2,
-		"charger": 55.7,
-		"closer": 34.8,
-		"consistency": 86.9,
-		"attacker": 14,
-		"score": 45.6,
-		"rank": 301,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 787
-			},
-			{
-				"opponent": "reshiram",
-				"rating": 720
-			},
-			{
-				"opponent": "kyurem_black",
-				"rating": 718
-			},
-			{
-				"opponent": "kyurem_white",
-				"rating": 665
-			},
-			{
-				"opponent": "lugia",
-				"rating": 607
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 74
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 141
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 176
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 246
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 445
-			}
-		]
-	},
 	"celesteela": {
 		"speciesId": "celesteela",
 		"moveset": [
@@ -18386,15 +18325,15 @@
 			"BODY_SLAM",
 			"BULLDOZE"
 		],
-		"lead": 43,
+		"lead": 43.1,
 		"switch": 31.1,
-		"charger": 45,
+		"charger": 45.2,
 		"closer": 37.9,
 		"consistency": 97.7,
 		"attacker": 39.1,
-		"score": 45.6,
-		"rank": 302,
-		"rankChange": -1,
+		"score": 45.7,
+		"rank": 301,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "pinsir_mega",
@@ -18437,6 +18376,67 @@
 			{
 				"opponent": "zacian_crowned_sword",
 				"rating": 427
+			}
+		]
+	},
+	"aerodactyl_shadow": {
+		"speciesId": "aerodactyl_shadow",
+		"moveset": [
+			"DRAGON_BREATH",
+			"BRUTAL_SWING",
+			"ROCK_SLIDE"
+		],
+		"lead": 44.1,
+		"switch": 31.2,
+		"charger": 55.7,
+		"closer": 34.8,
+		"consistency": 86.9,
+		"attacker": 14,
+		"score": 45.6,
+		"rank": 302,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 787
+			},
+			{
+				"opponent": "reshiram",
+				"rating": 720
+			},
+			{
+				"opponent": "kyurem_black",
+				"rating": 718
+			},
+			{
+				"opponent": "kyurem_white",
+				"rating": 665
+			},
+			{
+				"opponent": "lugia",
+				"rating": 607
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 74
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 141
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 176
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 246
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 445
 			}
 		]
 	},
@@ -18510,7 +18510,7 @@
 		],
 		"lead": 39.6,
 		"switch": 25.5,
-		"charger": 44.3,
+		"charger": 44.2,
 		"closer": 46.7,
 		"consistency": 90.5,
 		"attacker": 28.5,
@@ -18691,13 +18691,13 @@
 			"ENERGY_BALL",
 			"GRASS_KNOT"
 		],
-		"lead": 39,
+		"lead": 38.8,
 		"switch": 19.5,
 		"charger": 50.9,
 		"closer": 35.3,
 		"consistency": 99.5,
 		"attacker": 25.3,
-		"score": 45.1,
+		"score": 45,
 		"rank": 307,
 		"rankChange": 0,
 		"matchups": [
@@ -18760,7 +18760,7 @@
 		"attacker": 19.7,
 		"score": 45,
 		"rank": 308,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "swampert_mega",
@@ -18821,7 +18821,7 @@
 		"attacker": 21.9,
 		"score": 44.9,
 		"rank": 309,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "alakazam_mega",
@@ -18877,10 +18877,10 @@
 		"lead": 43,
 		"switch": 30.4,
 		"charger": 51,
-		"closer": 29.8,
+		"closer": 29.6,
 		"consistency": 86.8,
-		"attacker": 28.5,
-		"score": 44.9,
+		"attacker": 28.3,
+		"score": 44.8,
 		"rank": 310,
 		"rankChange": 0,
 		"matchups": [
@@ -18928,67 +18928,6 @@
 			}
 		]
 	},
-	"kingdra": {
-		"speciesId": "kingdra",
-		"moveset": [
-			"DRAGON_BREATH",
-			"SURF",
-			"SWIFT"
-		],
-		"lead": 45.5,
-		"switch": 35.5,
-		"charger": 48.9,
-		"closer": 33.7,
-		"consistency": 85.6,
-		"attacker": 22.1,
-		"score": 44.6,
-		"rank": 311,
-		"rankChange": 2,
-		"matchups": [
-			{
-				"opponent": "camerupt_mega",
-				"rating": 899
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 759
-			},
-			{
-				"opponent": "rhyperior",
-				"rating": 728
-			},
-			{
-				"opponent": "sableye_mega",
-				"rating": 725
-			},
-			{
-				"opponent": "kyogre",
-				"rating": 570
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 175
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 279
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 349
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 362
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 405
-			}
-		]
-	},
 	"ampharos_shadow": {
 		"speciesId": "ampharos_shadow",
 		"moveset": [
@@ -18999,12 +18938,12 @@
 		"lead": 43.1,
 		"switch": 34.2,
 		"charger": 50.3,
-		"closer": 35,
+		"closer": 35.1,
 		"consistency": 93,
 		"attacker": 18.7,
-		"score": 44.5,
-		"rank": 312,
-		"rankChange": -1,
+		"score": 44.6,
+		"rank": 311,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "necrozma_dawn_wings",
@@ -19057,15 +18996,15 @@
 			"EARTHQUAKE",
 			"TRAILBLAZE"
 		],
-		"lead": 41.7,
-		"switch": 29.6,
+		"lead": 41.9,
+		"switch": 29.8,
 		"charger": 52.3,
-		"closer": 29.3,
+		"closer": 29.5,
 		"consistency": 79.4,
 		"attacker": 26.8,
-		"score": 44.5,
-		"rank": 313,
-		"rankChange": -1,
+		"score": 44.6,
+		"rank": 312,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "raichu_mega_y",
@@ -19111,6 +19050,67 @@
 			}
 		]
 	},
+	"kingdra": {
+		"speciesId": "kingdra",
+		"moveset": [
+			"DRAGON_BREATH",
+			"SURF",
+			"SWIFT"
+		],
+		"lead": 45.5,
+		"switch": 35.5,
+		"charger": 48.9,
+		"closer": 33.7,
+		"consistency": 85.6,
+		"attacker": 22.1,
+		"score": 44.6,
+		"rank": 313,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "camerupt_mega",
+				"rating": 899
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 759
+			},
+			{
+				"opponent": "rhyperior",
+				"rating": 728
+			},
+			{
+				"opponent": "sableye_mega",
+				"rating": 725
+			},
+			{
+				"opponent": "kyogre",
+				"rating": 570
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 175
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 279
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 349
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 362
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 405
+			}
+		]
+	},
 	"escavalier_shadow": {
 		"speciesId": "escavalier_shadow",
 		"moveset": [
@@ -19118,7 +19118,7 @@
 			"DRILL_RUN",
 			"MEGAHORN"
 		],
-		"lead": 37.4,
+		"lead": 37.3,
 		"switch": 27.9,
 		"charger": 51.3,
 		"closer": 36.4,
@@ -19179,7 +19179,7 @@
 			"WILD_CHARGE",
 			"PSYCHIC_FANGS"
 		],
-		"lead": 46.5,
+		"lead": 46.3,
 		"switch": 21.6,
 		"charger": 56.2,
 		"closer": 41.9,
@@ -19233,6 +19233,67 @@
 			}
 		]
 	},
+	"incineroar": {
+		"speciesId": "incineroar",
+		"moveset": [
+			"FIRE_FANG",
+			"BLAZE_KICK",
+			"BRUTAL_SWING"
+		],
+		"lead": 42,
+		"switch": 26.6,
+		"charger": 46.6,
+		"closer": 34.8,
+		"consistency": 100,
+		"attacker": 26.8,
+		"score": 44.2,
+		"rank": 316,
+		"rankChange": 3,
+		"matchups": [
+			{
+				"opponent": "metagross",
+				"rating": 873
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 829
+			},
+			{
+				"opponent": "scizor_mega",
+				"rating": 659
+			},
+			{
+				"opponent": "lunala",
+				"rating": 587
+			},
+			{
+				"opponent": "melmetal",
+				"rating": 556
+			}
+		],
+		"counters": [
+			{
+				"opponent": "palkia_origin",
+				"rating": 99
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 115
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 115
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 120
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 223
+			}
+		]
+	},
 	"overqwil": {
 		"speciesId": "overqwil",
 		"moveset": [
@@ -19240,15 +19301,15 @@
 			"AQUA_TAIL",
 			"DARK_PULSE"
 		],
-		"lead": 40.3,
+		"lead": 40.4,
 		"switch": 38.7,
 		"charger": 53.5,
 		"closer": 33.1,
 		"consistency": 80.8,
 		"attacker": 18.4,
 		"score": 44.2,
-		"rank": 316,
-		"rankChange": 2,
+		"rank": 317,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "mewtwo_shadow",
@@ -19308,7 +19369,7 @@
 		"consistency": 87.7,
 		"attacker": 23.8,
 		"score": 44.2,
-		"rank": 317,
+		"rank": 318,
 		"rankChange": -1,
 		"matchups": [
 			{
@@ -19369,8 +19430,8 @@
 		"consistency": 100,
 		"attacker": 12.8,
 		"score": 44,
-		"rank": 318,
-		"rankChange": 1,
+		"rank": 319,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zacian_crowned_sword",
@@ -19416,67 +19477,6 @@
 			}
 		]
 	},
-	"incineroar": {
-		"speciesId": "incineroar",
-		"moveset": [
-			"FIRE_FANG",
-			"BLAZE_KICK",
-			"BRUTAL_SWING"
-		],
-		"lead": 42,
-		"switch": 26.6,
-		"charger": 46.5,
-		"closer": 34.6,
-		"consistency": 100,
-		"attacker": 26.6,
-		"score": 44,
-		"rank": 319,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "metagross",
-				"rating": 873
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 829
-			},
-			{
-				"opponent": "scizor_mega",
-				"rating": 659
-			},
-			{
-				"opponent": "lunala",
-				"rating": 587
-			},
-			{
-				"opponent": "melmetal",
-				"rating": 556
-			}
-		],
-		"counters": [
-			{
-				"opponent": "palkia_origin",
-				"rating": 99
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 115
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 115
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 120
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 223
-			}
-		]
-	},
 	"ampharos": {
 		"speciesId": "ampharos",
 		"moveset": [
@@ -19485,14 +19485,14 @@
 			"THUNDER_PUNCH"
 		],
 		"lead": 43,
-		"switch": 30.9,
+		"switch": 30.8,
 		"charger": 46.7,
 		"closer": 34.5,
 		"consistency": 93,
 		"attacker": 24.8,
 		"score": 43.9,
 		"rank": 320,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "moltres",
@@ -19553,7 +19553,7 @@
 		"attacker": 20.9,
 		"score": 43.9,
 		"rank": 321,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "rhyperior_shadow",
@@ -19608,7 +19608,7 @@
 		],
 		"lead": 35.5,
 		"switch": 35.5,
-		"charger": 51.7,
+		"charger": 51.5,
 		"closer": 37.8,
 		"consistency": 94.3,
 		"attacker": 18.9,
@@ -19855,7 +19855,7 @@
 		"charger": 51.9,
 		"closer": 34.2,
 		"consistency": 82.7,
-		"attacker": 16.9,
+		"attacker": 17.2,
 		"score": 43.3,
 		"rank": 326,
 		"rankChange": 0,
@@ -19911,7 +19911,7 @@
 			"DYNAMIC_PUNCH",
 			"ROCK_TOMB"
 		],
-		"lead": 37.9,
+		"lead": 38,
 		"switch": 27.9,
 		"charger": 48.1,
 		"closer": 34.6,
@@ -19965,6 +19965,67 @@
 			}
 		]
 	},
+	"tauros_blaze": {
+		"speciesId": "tauros_blaze",
+		"moveset": [
+			"DOUBLE_KICK",
+			"FLAME_CHARGE",
+			"TRAILBLAZE"
+		],
+		"lead": 41.4,
+		"switch": 32,
+		"charger": 44,
+		"closer": 26.3,
+		"consistency": 98.3,
+		"attacker": 37.6,
+		"score": 43.3,
+		"rank": 328,
+		"rankChange": 1,
+		"matchups": [
+			{
+				"opponent": "mawile_mega",
+				"rating": 725
+			},
+			{
+				"opponent": "abomasnow_mega",
+				"rating": 716
+			},
+			{
+				"opponent": "sharpedo_mega",
+				"rating": 701
+			},
+			{
+				"opponent": "kingambit",
+				"rating": 692
+			},
+			{
+				"opponent": "scizor_mega",
+				"rating": 600
+			}
+		],
+		"counters": [
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 120
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 225
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 292
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 329
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 395
+			}
+		]
+	},
 	"cryogonal": {
 		"speciesId": "cryogonal",
 		"moveset": [
@@ -19979,8 +20040,8 @@
 		"consistency": 96.2,
 		"attacker": 31.5,
 		"score": 43.2,
-		"rank": 328,
-		"rankChange": 1,
+		"rank": 329,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "ampharos_mega",
@@ -20026,128 +20087,6 @@
 			}
 		]
 	},
-	"tauros_blaze": {
-		"speciesId": "tauros_blaze",
-		"moveset": [
-			"DOUBLE_KICK",
-			"FLAME_CHARGE",
-			"TRAILBLAZE"
-		],
-		"lead": 41.4,
-		"switch": 32,
-		"charger": 44,
-		"closer": 26.3,
-		"consistency": 98.3,
-		"attacker": 37.4,
-		"score": 43.2,
-		"rank": 329,
-		"rankChange": -1,
-		"matchups": [
-			{
-				"opponent": "mawile_mega",
-				"rating": 725
-			},
-			{
-				"opponent": "abomasnow_mega",
-				"rating": 716
-			},
-			{
-				"opponent": "kingambit",
-				"rating": 692
-			},
-			{
-				"opponent": "cobalion",
-				"rating": 682
-			},
-			{
-				"opponent": "scizor_mega",
-				"rating": 600
-			}
-		],
-		"counters": [
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 120
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 225
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 292
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 329
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 395
-			}
-		]
-	},
-	"hoopa_unbound": {
-		"speciesId": "hoopa_unbound",
-		"moveset": [
-			"CONFUSION",
-			"DARK_PULSE",
-			"SHADOW_BALL"
-		],
-		"lead": 37.1,
-		"switch": 30.8,
-		"charger": 51.4,
-		"closer": 31.5,
-		"consistency": 97,
-		"attacker": 20.1,
-		"score": 43.1,
-		"rank": 330,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "ho_oh",
-				"rating": 678
-			},
-			{
-				"opponent": "keldeo_resolute",
-				"rating": 563
-			},
-			{
-				"opponent": "mewtwo_mega_x",
-				"rating": 531
-			},
-			{
-				"opponent": "mewtwo_mega_y",
-				"rating": 525
-			},
-			{
-				"opponent": "necrozma_dusk_mane",
-				"rating": 512
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 110
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 194
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 216
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 233
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 349
-			}
-		]
-	},
 	"cresselia_shadow": {
 		"speciesId": "cresselia_shadow",
 		"moveset": [
@@ -20157,13 +20096,13 @@
 		],
 		"lead": 35.7,
 		"switch": 24.3,
-		"charger": 41.3,
-		"closer": 45,
+		"charger": 41.4,
+		"closer": 45.2,
 		"consistency": 100,
 		"attacker": 23.3,
-		"score": 43,
-		"rank": 331,
-		"rankChange": -1,
+		"score": 43.1,
+		"rank": 330,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "primarina",
@@ -20209,6 +20148,67 @@
 			}
 		]
 	},
+	"hoopa_unbound": {
+		"speciesId": "hoopa_unbound",
+		"moveset": [
+			"CONFUSION",
+			"DARK_PULSE",
+			"SHADOW_BALL"
+		],
+		"lead": 37.1,
+		"switch": 30.8,
+		"charger": 51.4,
+		"closer": 31.5,
+		"consistency": 97,
+		"attacker": 20.1,
+		"score": 43.1,
+		"rank": 331,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "ho_oh",
+				"rating": 678
+			},
+			{
+				"opponent": "keldeo_resolute",
+				"rating": 563
+			},
+			{
+				"opponent": "mewtwo_mega_x",
+				"rating": 531
+			},
+			{
+				"opponent": "mewtwo_mega_y",
+				"rating": 525
+			},
+			{
+				"opponent": "necrozma_dusk_mane",
+				"rating": 512
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 110
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 194
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 216
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 233
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 349
+			}
+		]
+	},
 	"typhlosion_shadow": {
 		"speciesId": "typhlosion_shadow",
 		"moveset": [
@@ -20216,13 +20216,13 @@
 			"BLAST_BURN",
 			"THUNDER_PUNCH"
 		],
-		"lead": 38.8,
+		"lead": 39,
 		"switch": 31.9,
 		"charger": 53.2,
 		"closer": 31.7,
 		"consistency": 76.3,
 		"attacker": 17.2,
-		"score": 43,
+		"score": 43.1,
 		"rank": 332,
 		"rankChange": 0,
 		"matchups": [
@@ -20645,11 +20645,11 @@
 		],
 		"lead": 38.7,
 		"switch": 30.6,
-		"charger": 47.6,
-		"closer": 35.1,
+		"charger": 47.8,
+		"closer": 35.3,
 		"consistency": 79.9,
 		"attacker": 17.9,
-		"score": 41.7,
+		"score": 41.9,
 		"rank": 339,
 		"rankChange": 0,
 		"matchups": [
@@ -20766,7 +20766,7 @@
 			"THUNDER_PUNCH"
 		],
 		"lead": 39,
-		"switch": 27.9,
+		"switch": 28.1,
 		"charger": 47.6,
 		"closer": 34.5,
 		"consistency": 76.3,
@@ -20842,7 +20842,7 @@
 			},
 			{
 				"opponent": "sharpedo_mega",
-				"rating": 781
+				"rating": 704
 			},
 			{
 				"opponent": "absol_mega",
@@ -20902,8 +20902,8 @@
 				"rating": 736
 			},
 			{
-				"opponent": "sharpedo_mega",
-				"rating": 650
+				"opponent": "darkrai_shadow",
+				"rating": 728
 			},
 			{
 				"opponent": "lucario_mega",
@@ -21131,7 +21131,7 @@
 			"SCALD",
 			"ICE_BEAM"
 		],
-		"lead": 36.9,
+		"lead": 36.8,
 		"switch": 23.8,
 		"charger": 41.1,
 		"closer": 40.8,
@@ -21193,7 +21193,7 @@
 			"HURRICANE"
 		],
 		"lead": 35.8,
-		"switch": 27.6,
+		"switch": 27.4,
 		"charger": 55.6,
 		"closer": 29.3,
 		"consistency": 82.9,
@@ -21316,7 +21316,7 @@
 		],
 		"lead": 37.1,
 		"switch": 22.9,
-		"charger": 45.5,
+		"charger": 45.4,
 		"closer": 30.9,
 		"consistency": 98.2,
 		"attacker": 22.4,
@@ -21378,7 +21378,7 @@
 		"lead": 39.8,
 		"switch": 28.9,
 		"charger": 49.6,
-		"closer": 30.7,
+		"closer": 30.6,
 		"consistency": 88.9,
 		"attacker": 11.5,
 		"score": 40.9,
@@ -21429,6 +21429,67 @@
 			}
 		]
 	},
+	"armaldo": {
+		"speciesId": "armaldo",
+		"moveset": [
+			"FURY_CUTTER",
+			"ROCK_SLIDE",
+			"LIQUIDATION"
+		],
+		"lead": 36.6,
+		"switch": 34.9,
+		"charger": 46,
+		"closer": 36.2,
+		"consistency": 93.1,
+		"attacker": 15.5,
+		"score": 40.8,
+		"rank": 352,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "centiskorch",
+				"rating": 875
+			},
+			{
+				"opponent": "golisopod_shadow",
+				"rating": 814
+			},
+			{
+				"opponent": "moltres",
+				"rating": 814
+			},
+			{
+				"opponent": "sharpedo_mega",
+				"rating": 789
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 698
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 105
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 110
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 188
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 205
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 298
+			}
+		]
+	},
 	"cursola": {
 		"speciesId": "cursola",
 		"moveset": [
@@ -21443,8 +21504,8 @@
 		"consistency": 92.3,
 		"attacker": 19.4,
 		"score": 40.8,
-		"rank": 352,
-		"rankChange": 1,
+		"rank": 353,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "annihilape_shadow",
@@ -21504,8 +21565,8 @@
 		"consistency": 95.5,
 		"attacker": 20.6,
 		"score": 40.8,
-		"rank": 353,
-		"rankChange": 1,
+		"rank": 354,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "ho_oh",
@@ -21548,67 +21609,6 @@
 			{
 				"opponent": "rayquaza_mega",
 				"rating": 275
-			}
-		]
-	},
-	"armaldo": {
-		"speciesId": "armaldo",
-		"moveset": [
-			"FURY_CUTTER",
-			"ROCK_SLIDE",
-			"LIQUIDATION"
-		],
-		"lead": 36.6,
-		"switch": 34.9,
-		"charger": 46,
-		"closer": 36.2,
-		"consistency": 93.1,
-		"attacker": 15.2,
-		"score": 40.7,
-		"rank": 354,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "centiskorch",
-				"rating": 875
-			},
-			{
-				"opponent": "golisopod_shadow",
-				"rating": 814
-			},
-			{
-				"opponent": "moltres",
-				"rating": 814
-			},
-			{
-				"opponent": "zarude",
-				"rating": 786
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 698
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 105
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 110
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 188
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 205
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 298
 			}
 		]
 	},
@@ -21695,16 +21695,16 @@
 				"rating": 700
 			},
 			{
+				"opponent": "sharpedo_mega",
+				"rating": 697
+			},
+			{
 				"opponent": "giratina_altered_shadow",
 				"rating": 682
 			},
 			{
 				"opponent": "dragonite_shadow",
 				"rating": 680
-			},
-			{
-				"opponent": "absol_mega",
-				"rating": 675
 			},
 			{
 				"opponent": "giratina_altered",
@@ -21741,7 +21741,7 @@
 			"SEED_BOMB",
 			"DRACO_METEOR"
 		],
-		"lead": 36.1,
+		"lead": 36,
 		"switch": 31.4,
 		"charger": 56.8,
 		"closer": 23.5,
@@ -22046,13 +22046,13 @@
 			"AIR_CUTTER",
 			"IRON_HEAD"
 		],
-		"lead": 32,
+		"lead": 32.2,
 		"switch": 29.3,
-		"charger": 42.5,
+		"charger": 42.6,
 		"closer": 36.2,
 		"consistency": 88,
 		"attacker": 26.3,
-		"score": 39.9,
+		"score": 40,
 		"rank": 362,
 		"rankChange": 0,
 		"matchups": [
@@ -22231,11 +22231,11 @@
 		],
 		"lead": 33.8,
 		"switch": 16.4,
-		"charger": 44.7,
+		"charger": 44.9,
 		"closer": 34.3,
 		"consistency": 92.6,
 		"attacker": 17.2,
-		"score": 39.5,
+		"score": 39.6,
 		"rank": 365,
 		"rankChange": 0,
 		"matchups": [
@@ -22415,7 +22415,7 @@
 		"lead": 32,
 		"switch": 17.2,
 		"charger": 44.9,
-		"closer": 33.1,
+		"closer": 33.2,
 		"consistency": 94.7,
 		"attacker": 19.2,
 		"score": 39.4,
@@ -22476,7 +22476,7 @@
 		"lead": 43,
 		"switch": 30.9,
 		"charger": 45.1,
-		"closer": 25.4,
+		"closer": 25.5,
 		"consistency": 86.5,
 		"attacker": 15,
 		"score": 39.4,
@@ -22527,6 +22527,67 @@
 			}
 		]
 	},
+	"mawile_mega": {
+		"speciesId": "mawile_mega",
+		"moveset": [
+			"FAIRY_WIND",
+			"VICE_GRIP",
+			"IRON_HEAD"
+		],
+		"lead": 36.6,
+		"switch": 28.2,
+		"charger": 44.4,
+		"closer": 28.4,
+		"consistency": 87.4,
+		"attacker": 20.4,
+		"score": 39.3,
+		"rank": 370,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "dragonite_shadow",
+				"rating": 881
+			},
+			{
+				"opponent": "diancie_mega",
+				"rating": 838
+			},
+			{
+				"opponent": "kyurem_black",
+				"rating": 555
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 519
+			},
+			{
+				"opponent": "xerneas",
+				"rating": 503
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 133
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 187
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 229
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 236
+			},
+			{
+				"opponent": "palkia_origin",
+				"rating": 307
+			}
+		]
+	},
 	"tornadus_incarnate": {
 		"speciesId": "tornadus_incarnate",
 		"moveset": [
@@ -22541,8 +22602,8 @@
 		"consistency": 82.9,
 		"attacker": 11.3,
 		"score": 39.3,
-		"rank": 370,
-		"rankChange": 1,
+		"rank": 371,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "gholdengo",
@@ -22602,8 +22663,8 @@
 		"consistency": 70.7,
 		"attacker": 20.6,
 		"score": 39.2,
-		"rank": 371,
-		"rankChange": 1,
+		"rank": 372,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "falinks_mega",
@@ -22649,67 +22710,6 @@
 			}
 		]
 	},
-	"mawile_mega": {
-		"speciesId": "mawile_mega",
-		"moveset": [
-			"FAIRY_WIND",
-			"VICE_GRIP",
-			"IRON_HEAD"
-		],
-		"lead": 36.5,
-		"switch": 28.2,
-		"charger": 44.4,
-		"closer": 28.4,
-		"consistency": 87.4,
-		"attacker": 20.1,
-		"score": 39.2,
-		"rank": 372,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "dragonite_shadow",
-				"rating": 881
-			},
-			{
-				"opponent": "diancie_mega",
-				"rating": 838
-			},
-			{
-				"opponent": "kyurem_black",
-				"rating": 555
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 519
-			},
-			{
-				"opponent": "xerneas",
-				"rating": 503
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 133
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 187
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 229
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 236
-			},
-			{
-				"opponent": "palkia_origin",
-				"rating": 307
-			}
-		]
-	},
 	"donphan_shadow": {
 		"speciesId": "donphan_shadow",
 		"moveset": [
@@ -22717,13 +22717,13 @@
 			"EARTHQUAKE",
 			"TRAILBLAZE"
 		],
-		"lead": 34.1,
-		"switch": 24.8,
+		"lead": 34.2,
+		"switch": 24.9,
 		"charger": 46.9,
 		"closer": 26,
 		"consistency": 79.4,
-		"attacker": 22.6,
-		"score": 39.1,
+		"attacker": 22.9,
+		"score": 39.2,
 		"rank": 373,
 		"rankChange": 0,
 		"matchups": [
@@ -22832,67 +22832,6 @@
 			}
 		]
 	},
-	"omastar": {
-		"speciesId": "omastar",
-		"moveset": [
-			"MUD_SHOT",
-			"ROCK_SLIDE",
-			"SCALD"
-		],
-		"lead": 32.6,
-		"switch": 31.5,
-		"charger": 47.4,
-		"closer": 30.6,
-		"consistency": 88.6,
-		"attacker": 15.2,
-		"score": 39,
-		"rank": 375,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "camerupt_mega",
-				"rating": 894
-			},
-			{
-				"opponent": "heatran_shadow",
-				"rating": 885
-			},
-			{
-				"opponent": "ho_oh",
-				"rating": 869
-			},
-			{
-				"opponent": "rhyperior_shadow",
-				"rating": 550
-			},
-			{
-				"opponent": "delphox_mega",
-				"rating": 538
-			}
-		],
-		"counters": [
-			{
-				"opponent": "kyogre_primal",
-				"rating": 179
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 190
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 199
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 274
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 438
-			}
-		]
-	},
 	"archeops_shadow": {
 		"speciesId": "archeops_shadow",
 		"moveset": [
@@ -22900,15 +22839,15 @@
 			"CRUNCH",
 			"ANCIENT_POWER"
 		],
-		"lead": 27.1,
+		"lead": 27.3,
 		"switch": 20.5,
 		"charger": 53.3,
 		"closer": 29,
 		"consistency": 96.7,
 		"attacker": 12,
-		"score": 38.9,
-		"rank": 376,
-		"rankChange": -1,
+		"score": 39,
+		"rank": 375,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "moltres",
@@ -22954,6 +22893,67 @@
 			}
 		]
 	},
+	"omastar": {
+		"speciesId": "omastar",
+		"moveset": [
+			"MUD_SHOT",
+			"ROCK_SLIDE",
+			"SCALD"
+		],
+		"lead": 32.6,
+		"switch": 31.5,
+		"charger": 47.4,
+		"closer": 30.6,
+		"consistency": 88.6,
+		"attacker": 15.2,
+		"score": 39,
+		"rank": 376,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "camerupt_mega",
+				"rating": 894
+			},
+			{
+				"opponent": "heatran_shadow",
+				"rating": 885
+			},
+			{
+				"opponent": "ho_oh",
+				"rating": 869
+			},
+			{
+				"opponent": "rhyperior_shadow",
+				"rating": 550
+			},
+			{
+				"opponent": "delphox_mega",
+				"rating": 538
+			}
+		],
+		"counters": [
+			{
+				"opponent": "kyogre_primal",
+				"rating": 179
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 190
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 199
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 274
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 438
+			}
+		]
+	},
 	"poliwrath": {
 		"speciesId": "poliwrath",
 		"moveset": [
@@ -22966,7 +22966,7 @@
 		"charger": 43,
 		"closer": 29.5,
 		"consistency": 86,
-		"attacker": 24.6,
+		"attacker": 24.3,
 		"score": 38.9,
 		"rank": 377,
 		"rankChange": 0,
@@ -22985,7 +22985,7 @@
 			},
 			{
 				"opponent": "sharpedo_mega",
-				"rating": 672
+				"rating": 607
 			},
 			{
 				"opponent": "rhyperior_shadow",
@@ -23022,13 +23022,13 @@
 			"EARTH_POWER",
 			"WRAP"
 		],
-		"lead": 34.2,
+		"lead": 34.4,
 		"switch": 27.6,
 		"charger": 44.1,
 		"closer": 28.1,
 		"consistency": 85.4,
 		"attacker": 23.3,
-		"score": 38.8,
+		"score": 38.9,
 		"rank": 378,
 		"rankChange": 0,
 		"matchups": [
@@ -23088,8 +23088,8 @@
 		"charger": 51.2,
 		"closer": 24.6,
 		"consistency": 72.2,
-		"attacker": 16.7,
-		"score": 38.7,
+		"attacker": 16.5,
+		"score": 38.6,
 		"rank": 379,
 		"rankChange": 0,
 		"matchups": [
@@ -23285,12 +23285,12 @@
 				"rating": 730
 			},
 			{
-				"opponent": "sharpedo_mega",
-				"rating": 696
-			},
-			{
 				"opponent": "gyarados",
 				"rating": 657
+			},
+			{
+				"opponent": "sharpedo_mega",
+				"rating": 634
 			},
 			{
 				"opponent": "lunala",
@@ -23343,7 +23343,7 @@
 			},
 			{
 				"opponent": "sharpedo_mega",
-				"rating": 762
+				"rating": 757
 			},
 			{
 				"opponent": "audino_mega",
@@ -23388,15 +23388,15 @@
 			"FIRE_PUNCH",
 			"SHADOW_BALL"
 		],
-		"lead": 31.9,
+		"lead": 31.7,
 		"switch": 26.5,
 		"charger": 50.5,
 		"closer": 27.9,
 		"consistency": 87,
 		"attacker": 9.6,
-		"score": 38,
+		"score": 37.9,
 		"rank": 384,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "chesnaught_shadow",
@@ -23457,7 +23457,7 @@
 		"attacker": 19.7,
 		"score": 37.9,
 		"rank": 385,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zamazenta_hero",
@@ -23518,7 +23518,7 @@
 		"attacker": 19.9,
 		"score": 37.9,
 		"rank": 386,
-		"rankChange": -2,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "metagross",
@@ -23647,12 +23647,12 @@
 				"rating": 750
 			},
 			{
-				"opponent": "sylveon",
-				"rating": 742
+				"opponent": "gardevoir_mega",
+				"rating": 747
 			},
 			{
-				"opponent": "tapu_fini",
-				"rating": 737
+				"opponent": "sylveon",
+				"rating": 742
 			},
 			{
 				"opponent": "xerneas",
@@ -23815,7 +23815,7 @@
 			"EARTHQUAKE",
 			"CRUNCH"
 		],
-		"lead": 31.5,
+		"lead": 31.7,
 		"switch": 21.6,
 		"charger": 41.8,
 		"closer": 33.9,
@@ -23878,8 +23878,8 @@
 		],
 		"lead": 33.1,
 		"switch": 31.4,
-		"charger": 41.5,
-		"closer": 31.3,
+		"charger": 41.6,
+		"closer": 31.2,
 		"consistency": 97.2,
 		"attacker": 16.2,
 		"score": 37.4,
@@ -23937,7 +23937,7 @@
 			"WILD_CHARGE",
 			"CRUNCH"
 		],
-		"lead": 34.1,
+		"lead": 33.9,
 		"switch": 21.3,
 		"charger": 46.8,
 		"closer": 30.7,
@@ -24001,9 +24001,9 @@
 		"lead": 32,
 		"switch": 25.5,
 		"charger": 40,
-		"closer": 31.5,
+		"closer": 31.3,
 		"consistency": 92.1,
-		"attacker": 21.1,
+		"attacker": 20.9,
 		"score": 37.1,
 		"rank": 394,
 		"rankChange": 0,
@@ -24052,67 +24052,6 @@
 			}
 		]
 	},
-	"weavile": {
-		"speciesId": "weavile",
-		"moveset": [
-			"SNARL",
-			"AVALANCHE",
-			"FOCUS_BLAST"
-		],
-		"lead": 33.4,
-		"switch": 23.3,
-		"charger": 45.7,
-		"closer": 27.4,
-		"consistency": 94.1,
-		"attacker": 10.3,
-		"score": 37,
-		"rank": 395,
-		"rankChange": 0,
-		"matchups": [
-			{
-				"opponent": "alakazam_mega",
-				"rating": 901
-			},
-			{
-				"opponent": "banette_mega",
-				"rating": 805
-			},
-			{
-				"opponent": "rayquaza",
-				"rating": 729
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 646
-			},
-			{
-				"opponent": "landorus_therian",
-				"rating": 582
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 74
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 170
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 187
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 202
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 487
-			}
-		]
-	},
 	"arcanine": {
 		"speciesId": "arcanine",
 		"moveset": [
@@ -24125,10 +24064,10 @@
 		"charger": 40.4,
 		"closer": 32.4,
 		"consistency": 96.7,
-		"attacker": 16.9,
-		"score": 36.9,
-		"rank": 396,
-		"rankChange": 0,
+		"attacker": 17.2,
+		"score": 37,
+		"rank": 395,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "pinsir_mega",
@@ -24174,6 +24113,67 @@
 			}
 		]
 	},
+	"weavile": {
+		"speciesId": "weavile",
+		"moveset": [
+			"SNARL",
+			"AVALANCHE",
+			"FOCUS_BLAST"
+		],
+		"lead": 33.4,
+		"switch": 23.3,
+		"charger": 45.8,
+		"closer": 27.4,
+		"consistency": 94.1,
+		"attacker": 10.3,
+		"score": 37,
+		"rank": 396,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "alakazam_mega",
+				"rating": 901
+			},
+			{
+				"opponent": "banette_mega",
+				"rating": 805
+			},
+			{
+				"opponent": "rayquaza",
+				"rating": 729
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 646
+			},
+			{
+				"opponent": "landorus_therian",
+				"rating": 582
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 74
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 170
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 187
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 202
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 487
+			}
+		]
+	},
 	"volcarona": {
 		"speciesId": "volcarona",
 		"moveset": [
@@ -24186,7 +24186,7 @@
 		"charger": 30.7,
 		"closer": 39.2,
 		"consistency": 76.3,
-		"attacker": 29.5,
+		"attacker": 29.8,
 		"score": 36.7,
 		"rank": 397,
 		"rankChange": 0,
@@ -24257,16 +24257,16 @@
 				"rating": 764
 			},
 			{
+				"opponent": "sharpedo_mega",
+				"rating": 757
+			},
+			{
 				"opponent": "glalie_mega",
 				"rating": 750
 			},
 			{
 				"opponent": "machamp_shadow",
 				"rating": 707
-			},
-			{
-				"opponent": "sharpedo_mega",
-				"rating": 700
 			},
 			{
 				"opponent": "sneasler_shadow",
@@ -24418,67 +24418,6 @@
 			}
 		]
 	},
-	"duraludon": {
-		"speciesId": "duraludon",
-		"moveset": [
-			"DRAGON_TAIL",
-			"DRAGON_CLAW",
-			"FLASH_CANNON"
-		],
-		"lead": 24.1,
-		"switch": 24.3,
-		"charger": 47.8,
-		"closer": 26.6,
-		"consistency": 88.7,
-		"attacker": 14.7,
-		"score": 35.9,
-		"rank": 401,
-		"rankChange": 2,
-		"matchups": [
-			{
-				"opponent": "manectric_mega",
-				"rating": 780
-			},
-			{
-				"opponent": "victreebel_mega",
-				"rating": 777
-			},
-			{
-				"opponent": "nihilego",
-				"rating": 716
-			},
-			{
-				"opponent": "florges",
-				"rating": 538
-			},
-			{
-				"opponent": "mewtwo",
-				"rating": 522
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 128
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 146
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 164
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 243
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 309
-			}
-		]
-	},
 	"jolteon": {
 		"speciesId": "jolteon",
 		"moveset": [
@@ -24491,10 +24430,10 @@
 		"charger": 39.3,
 		"closer": 27.4,
 		"consistency": 88.9,
-		"attacker": 17.4,
-		"score": 35.9,
-		"rank": 402,
-		"rankChange": -1,
+		"attacker": 17.7,
+		"score": 36,
+		"rank": 401,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "moltres",
@@ -24540,67 +24479,6 @@
 			}
 		]
 	},
-	"crobat_shadow": {
-		"speciesId": "crobat_shadow",
-		"moveset": [
-			"GUST",
-			"AIR_CUTTER",
-			"SHADOW_BALL"
-		],
-		"lead": 30.7,
-		"switch": 26.8,
-		"charger": 41.3,
-		"closer": 26.6,
-		"consistency": 89.6,
-		"attacker": 17.9,
-		"score": 35.8,
-		"rank": 403,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "chesnaught_shadow",
-				"rating": 921
-			},
-			{
-				"opponent": "beedrill_mega",
-				"rating": 879
-			},
-			{
-				"opponent": "annihilape_shadow",
-				"rating": 817
-			},
-			{
-				"opponent": "lucario_mega",
-				"rating": 654
-			},
-			{
-				"opponent": "keldeo_resolute",
-				"rating": 609
-			}
-		],
-		"counters": [
-			{
-				"opponent": "groudon_primal",
-				"rating": 156
-			},
-			{
-				"opponent": "gyarados_mega",
-				"rating": 157
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 165
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 248
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 294
-			}
-		]
-	},
 	"diancie": {
 		"speciesId": "diancie",
 		"moveset": [
@@ -24608,15 +24486,15 @@
 			"ROCK_SLIDE",
 			"MOONBLAST"
 		],
-		"lead": 29,
+		"lead": 29.2,
 		"switch": 19.5,
 		"charger": 38,
 		"closer": 34.5,
 		"consistency": 92.4,
 		"attacker": 16.9,
-		"score": 35.8,
-		"rank": 404,
-		"rankChange": -2,
+		"score": 35.9,
+		"rank": 402,
+		"rankChange": 2,
 		"matchups": [
 			{
 				"opponent": "charizard_mega_y",
@@ -24659,6 +24537,128 @@
 			{
 				"opponent": "palkia_origin",
 				"rating": 166
+			}
+		]
+	},
+	"duraludon": {
+		"speciesId": "duraludon",
+		"moveset": [
+			"DRAGON_TAIL",
+			"DRAGON_CLAW",
+			"FLASH_CANNON"
+		],
+		"lead": 24.1,
+		"switch": 24.3,
+		"charger": 47.8,
+		"closer": 26.6,
+		"consistency": 88.7,
+		"attacker": 14.7,
+		"score": 35.9,
+		"rank": 403,
+		"rankChange": -2,
+		"matchups": [
+			{
+				"opponent": "manectric_mega",
+				"rating": 780
+			},
+			{
+				"opponent": "victreebel_mega",
+				"rating": 777
+			},
+			{
+				"opponent": "nihilego",
+				"rating": 716
+			},
+			{
+				"opponent": "florges",
+				"rating": 538
+			},
+			{
+				"opponent": "mewtwo",
+				"rating": 522
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 128
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 146
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 164
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 243
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 309
+			}
+		]
+	},
+	"crobat_shadow": {
+		"speciesId": "crobat_shadow",
+		"moveset": [
+			"GUST",
+			"AIR_CUTTER",
+			"SHADOW_BALL"
+		],
+		"lead": 30.7,
+		"switch": 26.8,
+		"charger": 41.3,
+		"closer": 26.6,
+		"consistency": 89.6,
+		"attacker": 17.9,
+		"score": 35.8,
+		"rank": 404,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "chesnaught_shadow",
+				"rating": 921
+			},
+			{
+				"opponent": "beedrill_mega",
+				"rating": 879
+			},
+			{
+				"opponent": "annihilape_shadow",
+				"rating": 817
+			},
+			{
+				"opponent": "lucario_mega",
+				"rating": 654
+			},
+			{
+				"opponent": "keldeo_resolute",
+				"rating": 609
+			}
+		],
+		"counters": [
+			{
+				"opponent": "groudon_primal",
+				"rating": 156
+			},
+			{
+				"opponent": "gyarados_mega",
+				"rating": 157
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 165
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 248
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 294
 			}
 		]
 	},
@@ -24730,19 +24730,23 @@
 			"BRICK_BREAK",
 			"ICE_PUNCH"
 		],
-		"lead": 30.7,
+		"lead": 30.9,
 		"switch": 30.4,
 		"charger": 43.9,
 		"closer": 19.1,
 		"consistency": 100,
 		"attacker": 18.7,
-		"score": 35.4,
+		"score": 35.5,
 		"rank": 406,
 		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "diancie_mega",
 				"rating": 691
+			},
+			{
+				"opponent": "sharpedo_mega",
+				"rating": 683
 			},
 			{
 				"opponent": "avalugg_hisuian",
@@ -24755,10 +24759,6 @@
 			{
 				"opponent": "landorus_therian",
 				"rating": 553
-			},
-			{
-				"opponent": "glalie_mega",
-				"rating": 535
 			}
 		],
 		"counters": [
@@ -24799,7 +24799,7 @@
 		"attacker": 15,
 		"score": 35.4,
 		"rank": 407,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "alakazam_mega",
@@ -24857,10 +24857,10 @@
 		"charger": 38.6,
 		"closer": 32.3,
 		"consistency": 79.9,
-		"attacker": 16,
+		"attacker": 16.2,
 		"score": 35.4,
 		"rank": 408,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "nihilego",
@@ -25050,11 +25050,11 @@
 				"rating": 805
 			},
 			{
-				"opponent": "alakazam_mega",
-				"rating": 773
+				"opponent": "sharpedo_mega",
+				"rating": 780
 			},
 			{
-				"opponent": "mewtwo_shadow",
+				"opponent": "alakazam_mega",
 				"rating": 773
 			},
 			{
@@ -25104,7 +25104,7 @@
 		"attacker": 16.2,
 		"score": 35.2,
 		"rank": 412,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "annihilape",
@@ -25159,13 +25159,13 @@
 		],
 		"lead": 31.1,
 		"switch": 16.2,
-		"charger": 38.1,
+		"charger": 38.3,
 		"closer": 24.6,
 		"consistency": 96.7,
 		"attacker": 22.9,
 		"score": 35.1,
 		"rank": 413,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "kartana",
@@ -25218,7 +25218,7 @@
 			"TRI_ATTACK",
 			"BLIZZARD"
 		],
-		"lead": 25.7,
+		"lead": 25.5,
 		"switch": 27.3,
 		"charger": 56.3,
 		"closer": 26.6,
@@ -25279,13 +25279,13 @@
 			"SCALD",
 			"PAYBACK"
 		],
-		"lead": 24.6,
+		"lead": 24.4,
 		"switch": 25.9,
 		"charger": 41,
 		"closer": 32,
 		"consistency": 91.3,
 		"attacker": 13.3,
-		"score": 34.9,
+		"score": 34.8,
 		"rank": 415,
 		"rankChange": 0,
 		"matchups": [
@@ -25341,8 +25341,8 @@
 			"PSYCHIC"
 		],
 		"lead": 30.7,
-		"switch": 23,
-		"charger": 38.7,
+		"switch": 22.9,
+		"charger": 38.6,
 		"closer": 26.5,
 		"consistency": 88.9,
 		"attacker": 16,
@@ -25406,7 +25406,7 @@
 		"charger": 44.1,
 		"closer": 22.9,
 		"consistency": 95.9,
-		"attacker": 16.9,
+		"attacker": 16.7,
 		"score": 34.3,
 		"rank": 417,
 		"rankChange": 0,
@@ -25528,7 +25528,7 @@
 		"charger": 36,
 		"closer": 19.4,
 		"consistency": 100,
-		"attacker": 25.1,
+		"attacker": 25.3,
 		"score": 34,
 		"rank": 419,
 		"rankChange": 0,
@@ -25586,10 +25586,10 @@
 		],
 		"lead": 27.4,
 		"switch": 15.9,
-		"charger": 39.5,
+		"charger": 39.4,
 		"closer": 27.9,
 		"consistency": 90.8,
-		"attacker": 13.7,
+		"attacker": 14,
 		"score": 33.8,
 		"rank": 420,
 		"rankChange": 0,
@@ -25638,6 +25638,67 @@
 			}
 		]
 	},
+	"porygon_z": {
+		"speciesId": "porygon_z",
+		"moveset": [
+			"LOCK_ON",
+			"TRI_ATTACK",
+			"BLIZZARD"
+		],
+		"lead": 24.2,
+		"switch": 25.7,
+		"charger": 55.9,
+		"closer": 24.1,
+		"consistency": 73.9,
+		"attacker": 7.6,
+		"score": 33.7,
+		"rank": 421,
+		"rankChange": 2,
+		"matchups": [
+			{
+				"opponent": "banette_mega",
+				"rating": 862
+			},
+			{
+				"opponent": "tapu_fini",
+				"rating": 727
+			},
+			{
+				"opponent": "yveltal",
+				"rating": 626
+			},
+			{
+				"opponent": "groudon",
+				"rating": 558
+			},
+			{
+				"opponent": "landorus_therian",
+				"rating": 544
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 54
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 182
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 184
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 197
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 257
+			}
+		]
+	},
 	"revavroom": {
 		"speciesId": "revavroom",
 		"moveset": [
@@ -25645,15 +25706,15 @@
 			"GYRO_BALL",
 			"OVERHEAT"
 		],
-		"lead": 26.9,
+		"lead": 26.8,
 		"switch": 22.4,
 		"charger": 38.3,
 		"closer": 29.9,
 		"consistency": 87.1,
 		"attacker": 14.2,
-		"score": 33.8,
-		"rank": 421,
-		"rankChange": 1,
+		"score": 33.7,
+		"rank": 422,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "zacian_hero",
@@ -25706,15 +25767,15 @@
 			"SURF",
 			"DRAIN_PUNCH"
 		],
-		"lead": 30.6,
+		"lead": 30.4,
 		"switch": 20.5,
-		"charger": 35.9,
+		"charger": 35.8,
 		"closer": 25.2,
 		"consistency": 83.1,
 		"attacker": 23.6,
-		"score": 33.8,
-		"rank": 422,
-		"rankChange": 1,
+		"score": 33.7,
+		"rank": 423,
+		"rankChange": -1,
 		"matchups": [
 			{
 				"opponent": "medicham_mega",
@@ -25757,67 +25818,6 @@
 			{
 				"opponent": "zacian_crowned_sword",
 				"rating": 436
-			}
-		]
-	},
-	"porygon_z": {
-		"speciesId": "porygon_z",
-		"moveset": [
-			"LOCK_ON",
-			"TRI_ATTACK",
-			"BLIZZARD"
-		],
-		"lead": 24.2,
-		"switch": 25.7,
-		"charger": 55.9,
-		"closer": 24.1,
-		"consistency": 73.9,
-		"attacker": 7.6,
-		"score": 33.7,
-		"rank": 423,
-		"rankChange": -2,
-		"matchups": [
-			{
-				"opponent": "banette_mega",
-				"rating": 862
-			},
-			{
-				"opponent": "tapu_fini",
-				"rating": 727
-			},
-			{
-				"opponent": "yveltal",
-				"rating": 626
-			},
-			{
-				"opponent": "groudon",
-				"rating": 558
-			},
-			{
-				"opponent": "landorus_therian",
-				"rating": 544
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 54
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 182
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 184
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 197
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 257
 			}
 		]
 	},
@@ -25882,67 +25882,6 @@
 			}
 		]
 	},
-	"noivern_shadow": {
-		"speciesId": "noivern_shadow",
-		"moveset": [
-			"BITE",
-			"HEAT_WAVE",
-			"HURRICANE"
-		],
-		"lead": 29.8,
-		"switch": 18.4,
-		"charger": 40.8,
-		"closer": 24.4,
-		"consistency": 86.8,
-		"attacker": 10.8,
-		"score": 33.5,
-		"rank": 425,
-		"rankChange": 1,
-		"matchups": [
-			{
-				"opponent": "genesect",
-				"rating": 803
-			},
-			{
-				"opponent": "genesect_chill",
-				"rating": 803
-			},
-			{
-				"opponent": "lucario_mega",
-				"rating": 721
-			},
-			{
-				"opponent": "scizor_mega",
-				"rating": 640
-			},
-			{
-				"opponent": "keldeo_resolute",
-				"rating": 609
-			}
-		],
-		"counters": [
-			{
-				"opponent": "gyarados_mega",
-				"rating": 48
-			},
-			{
-				"opponent": "rayquaza_mega",
-				"rating": 105
-			},
-			{
-				"opponent": "groudon_primal",
-				"rating": 110
-			},
-			{
-				"opponent": "kyogre_primal",
-				"rating": 141
-			},
-			{
-				"opponent": "zacian_crowned_sword",
-				"rating": 358
-			}
-		]
-	},
 	"coalossal": {
 		"speciesId": "coalossal",
 		"moveset": [
@@ -25950,15 +25889,15 @@
 			"ROCK_SLIDE",
 			"FLAME_CHARGE"
 		],
-		"lead": 31.4,
+		"lead": 31.5,
 		"switch": 16.4,
 		"charger": 33,
 		"closer": 26,
 		"consistency": 97,
 		"attacker": 25.3,
-		"score": 33.4,
-		"rank": 426,
-		"rankChange": -1,
+		"score": 33.5,
+		"rank": 425,
+		"rankChange": 1,
 		"matchups": [
 			{
 				"opponent": "mawile_mega",
@@ -26004,6 +25943,67 @@
 			}
 		]
 	},
+	"noivern_shadow": {
+		"speciesId": "noivern_shadow",
+		"moveset": [
+			"BITE",
+			"HEAT_WAVE",
+			"HURRICANE"
+		],
+		"lead": 29.8,
+		"switch": 18.4,
+		"charger": 40.8,
+		"closer": 24.4,
+		"consistency": 86.8,
+		"attacker": 10.5,
+		"score": 33.4,
+		"rank": 426,
+		"rankChange": -1,
+		"matchups": [
+			{
+				"opponent": "genesect",
+				"rating": 803
+			},
+			{
+				"opponent": "genesect_chill",
+				"rating": 803
+			},
+			{
+				"opponent": "lucario_mega",
+				"rating": 721
+			},
+			{
+				"opponent": "scizor_mega",
+				"rating": 640
+			},
+			{
+				"opponent": "keldeo_resolute",
+				"rating": 609
+			}
+		],
+		"counters": [
+			{
+				"opponent": "gyarados_mega",
+				"rating": 48
+			},
+			{
+				"opponent": "rayquaza_mega",
+				"rating": 105
+			},
+			{
+				"opponent": "groudon_primal",
+				"rating": 110
+			},
+			{
+				"opponent": "kyogre_primal",
+				"rating": 141
+			},
+			{
+				"opponent": "zacian_crowned_sword",
+				"rating": 358
+			}
+		]
+	},
 	"rhydon_shadow": {
 		"speciesId": "rhydon_shadow",
 		"moveset": [
@@ -26013,11 +26013,11 @@
 		],
 		"lead": 33.1,
 		"switch": 18.7,
-		"charger": 34,
+		"charger": 34.1,
 		"closer": 24.1,
 		"consistency": 90.9,
 		"attacker": 21.6,
-		"score": 33.3,
+		"score": 33.4,
 		"rank": 427,
 		"rankChange": 0,
 		"matchups": [
@@ -26095,12 +26095,12 @@
 				"rating": 793
 			},
 			{
-				"opponent": "necrozma_dawn_wings",
-				"rating": 764
+				"opponent": "sharpedo_mega",
+				"rating": 784
 			},
 			{
-				"opponent": "banette_mega",
-				"rating": 735
+				"opponent": "necrozma_dawn_wings",
+				"rating": 764
 			}
 		],
 		"counters": [
@@ -26133,13 +26133,13 @@
 			"ROCK_SLIDE",
 			"FLAMETHROWER"
 		],
-		"lead": 33.4,
+		"lead": 33.6,
 		"switch": 19.7,
 		"charger": 35.9,
 		"closer": 17.4,
 		"consistency": 97.3,
 		"attacker": 20.9,
-		"score": 33.1,
+		"score": 33.2,
 		"rank": 429,
 		"rankChange": 0,
 		"matchups": [
@@ -26202,7 +26202,7 @@
 		"attacker": 18.2,
 		"score": 32.9,
 		"rank": 430,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "camerupt_mega",
@@ -26263,7 +26263,7 @@
 		"attacker": 13.3,
 		"score": 32.8,
 		"rank": 431,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "moltres",
@@ -26319,9 +26319,9 @@
 		"lead": 29,
 		"switch": 17.2,
 		"charger": 33.4,
-		"closer": 28.7,
+		"closer": 28.8,
 		"consistency": 90.9,
-		"attacker": 18.7,
+		"attacker": 18.9,
 		"score": 32.6,
 		"rank": 432,
 		"rankChange": 0,
@@ -26438,13 +26438,13 @@
 			"SURF",
 			"DRAIN_PUNCH"
 		],
-		"lead": 27.1,
+		"lead": 26.9,
 		"switch": 18,
 		"charger": 34.7,
 		"closer": 24.9,
 		"consistency": 83.1,
 		"attacker": 23.3,
-		"score": 32.3,
+		"score": 32.2,
 		"rank": 434,
 		"rankChange": 0,
 		"matchups": [
@@ -26499,7 +26499,7 @@
 			"CLOSE_COMBAT",
 			"BRAVE_BIRD"
 		],
-		"lead": 21.4,
+		"lead": 21.5,
 		"switch": 15.4,
 		"charger": 33.6,
 		"closer": 35.1,
@@ -26621,13 +26621,13 @@
 			"NIGHT_SLASH",
 			"DRAGON_CLAW"
 		],
-		"lead": 29.2,
+		"lead": 29,
 		"switch": 22.2,
 		"charger": 40.7,
 		"closer": 19.1,
 		"consistency": 79.3,
 		"attacker": 11.3,
-		"score": 32,
+		"score": 31.9,
 		"rank": 437,
 		"rankChange": 0,
 		"matchups": [
@@ -26748,7 +26748,7 @@
 		"charger": 36.4,
 		"closer": 25.5,
 		"consistency": 86.8,
-		"attacker": 13.3,
+		"attacker": 13,
 		"score": 31.7,
 		"rank": 439,
 		"rankChange": 0,
@@ -26804,7 +26804,7 @@
 			"BODY_SLAM",
 			"DIG"
 		],
-		"lead": 27.7,
+		"lead": 27.9,
 		"switch": 25.2,
 		"charger": 35.9,
 		"closer": 23.2,
@@ -26868,7 +26868,7 @@
 		"lead": 21.4,
 		"switch": 16.4,
 		"charger": 41.6,
-		"closer": 21,
+		"closer": 20.8,
 		"consistency": 98.3,
 		"attacker": 14.2,
 		"score": 31.5,
@@ -26927,8 +26927,8 @@
 			"SHADOW_BALL"
 		],
 		"lead": 26.1,
-		"switch": 20,
-		"charger": 33.7,
+		"switch": 20.2,
+		"charger": 33.9,
 		"closer": 25.9,
 		"consistency": 93.4,
 		"attacker": 17.7,
@@ -27056,7 +27056,7 @@
 		"attacker": 23.8,
 		"score": 31.3,
 		"rank": 444,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "landorus_incarnate_shadow",
@@ -27117,7 +27117,7 @@
 		"attacker": 17.2,
 		"score": 31.2,
 		"rank": 445,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "swampert",
@@ -27170,7 +27170,7 @@
 			"SWIFT",
 			"FUTURE_SIGHT"
 		],
-		"lead": 31.2,
+		"lead": 31.1,
 		"switch": 23.3,
 		"charger": 34.5,
 		"closer": 19.9,
@@ -27233,11 +27233,11 @@
 		],
 		"lead": 28.5,
 		"switch": 18.4,
-		"charger": 28.4,
+		"charger": 28.6,
 		"closer": 25.4,
 		"consistency": 100,
 		"attacker": 27,
-		"score": 30.8,
+		"score": 30.9,
 		"rank": 447,
 		"rankChange": 0,
 		"matchups": [
@@ -27297,8 +27297,8 @@
 		"charger": 30.6,
 		"closer": 18.3,
 		"consistency": 97.8,
-		"attacker": 22.6,
-		"score": 30.6,
+		"attacker": 22.9,
+		"score": 30.7,
 		"rank": 448,
 		"rankChange": 0,
 		"matchups": [
@@ -27354,7 +27354,7 @@
 			"DARK_PULSE"
 		],
 		"lead": 26.8,
-		"switch": 18.3,
+		"switch": 18.1,
 		"charger": 29.7,
 		"closer": 26.6,
 		"consistency": 95.4,
@@ -27414,13 +27414,13 @@
 			"EARTHQUAKE",
 			"STONE_EDGE"
 		],
-		"lead": 26.3,
+		"lead": 26.5,
 		"switch": 16.1,
 		"charger": 30.5,
 		"closer": 25.4,
 		"consistency": 90.9,
 		"attacker": 16.7,
-		"score": 29.7,
+		"score": 29.8,
 		"rank": 450,
 		"rankChange": 0,
 		"matchups": [
@@ -27602,7 +27602,7 @@
 		"charger": 29.4,
 		"closer": 21.6,
 		"consistency": 90.9,
-		"attacker": 19.4,
+		"attacker": 19.7,
 		"score": 29.2,
 		"rank": 453,
 		"rankChange": 0,
@@ -27723,10 +27723,10 @@
 		"lead": 27.7,
 		"switch": 23,
 		"charger": 32.7,
-		"closer": 18.3,
+		"closer": 18.5,
 		"consistency": 97.7,
-		"attacker": 10.8,
-		"score": 28.7,
+		"attacker": 11,
+		"score": 28.8,
 		"rank": 455,
 		"rankChange": 0,
 		"matchups": [
@@ -27869,8 +27869,8 @@
 				"rating": 676
 			},
 			{
-				"opponent": "sharpedo_mega",
-				"rating": 648
+				"opponent": "keldeo_ordinary",
+				"rating": 544
 			}
 		],
 		"counters": [
@@ -27966,11 +27966,11 @@
 		],
 		"lead": 23.9,
 		"switch": 17.2,
-		"charger": 25,
-		"closer": 27.6,
+		"charger": 24.9,
+		"closer": 27.7,
 		"consistency": 92.3,
 		"attacker": 19.4,
-		"score": 28.1,
+		"score": 28.2,
 		"rank": 459,
 		"rankChange": 0,
 		"matchups": [
@@ -28040,6 +28040,10 @@
 				"rating": 632
 			},
 			{
+				"opponent": "sharpedo_mega",
+				"rating": 623
+			},
+			{
 				"opponent": "audino_mega",
 				"rating": 612
 			},
@@ -28050,10 +28054,6 @@
 			{
 				"opponent": "zacian_hero",
 				"rating": 570
-			},
-			{
-				"opponent": "tapu_bulu",
-				"rating": 553
 			}
 		],
 		"counters": [
@@ -28086,7 +28086,7 @@
 			"SURF",
 			"PSYCHIC"
 		],
-		"lead": 20.9,
+		"lead": 20.7,
 		"switch": 16.4,
 		"charger": 27.2,
 		"closer": 24.3,
@@ -28094,7 +28094,7 @@
 		"attacker": 19.7,
 		"score": 27.2,
 		"rank": 461,
-		"rankChange": 1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "zamazenta_hero",
@@ -28155,7 +28155,7 @@
 		"attacker": 11.5,
 		"score": 27.1,
 		"rank": 462,
-		"rankChange": -1,
+		"rankChange": 0,
 		"matchups": [
 			{
 				"opponent": "gengar_mega",
@@ -28333,10 +28333,10 @@
 		"lead": 23.4,
 		"switch": 18.9,
 		"charger": 30.5,
-		"closer": 25.1,
+		"closer": 25.2,
 		"consistency": 69.9,
 		"attacker": 7.1,
-		"score": 26,
+		"score": 26.1,
 		"rank": 465,
 		"rankChange": 0,
 		"matchups": [
@@ -28393,11 +28393,11 @@
 		],
 		"lead": 21.9,
 		"switch": 16.5,
-		"charger": 29.2,
+		"charger": 29,
 		"closer": 15.2,
 		"consistency": 100,
 		"attacker": 15,
-		"score": 25.8,
+		"score": 25.7,
 		"rank": 466,
 		"rankChange": 0,
 		"matchups": [
@@ -28513,12 +28513,12 @@
 			"MIRROR_SHOT",
 			"FLASH_CANNON"
 		],
-		"lead": 18.8,
+		"lead": 18.7,
 		"switch": 12.9,
 		"charger": 23.9,
 		"closer": 21.9,
 		"consistency": 67.5,
-		"attacker": 12.5,
+		"attacker": 12.8,
 		"score": 23.9,
 		"rank": 468,
 		"rankChange": 0,
@@ -28692,7 +28692,7 @@
 			"PSYCHO_BOOST",
 			"SWIFT"
 		],
-		"lead": 21.1,
+		"lead": 20.9,
 		"switch": 15.7,
 		"charger": 21,
 		"closer": 17.7,
@@ -28814,13 +28814,13 @@
 			"BODY_SLAM",
 			"EARTHQUAKE"
 		],
-		"lead": 7.9,
+		"lead": 8,
 		"switch": 10.2,
 		"charger": 0,
 		"closer": 19.1,
 		"consistency": 89.2,
 		"attacker": 5.1,
-		"score": 14.6,
+		"score": 14.7,
 		"rank": 473,
 		"rankChange": 0,
 		"matchups": [

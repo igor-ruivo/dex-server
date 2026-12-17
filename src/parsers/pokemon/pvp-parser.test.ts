@@ -24,6 +24,7 @@ describe('PvPoke ranking formats', () => {
 			'fantasy',
 			'gymbreakers',
 			'halloweenmega',
+			'holiday',
 			'laic2027',
 			'ligaultra',
 			'little',

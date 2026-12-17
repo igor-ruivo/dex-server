@@ -100,6 +100,8 @@ const REQUIRED_KEYS = [
 	'color_cup_great_title',
 	'fantasy_cup_great_title',
 	'halloween_cup_title',
+	'holiday_cup_title',
+	'mountain_cup_great_title',
 	'catch_cup_title',
 	...[
 		'bug',

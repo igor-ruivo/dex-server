@@ -20,6 +20,7 @@ const dynamicLeagueIds = [
 	['fantasy', 1500],
 	// A named cup's Mega variant: PvPoke appends `mega` onto the cup's format name (like `colormega`).
 	['halloweenmega', 1500],
+	['holiday', 1500],
 	['ligaultra', 2500],
 	['little', 500],
 	// PvPoke's yearly Latin America International Championship cup — the id

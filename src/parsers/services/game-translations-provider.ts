@@ -175,6 +175,10 @@ const DISPLAY_SOURCE_KEYS: Record<string, string> = {
 	colorCupTitle: 'color_cup_great_title',
 	fantasyCupTitle: 'fantasy_cup_great_title',
 	halloweenCupTitle: 'halloween_cup_title',
+	holidayCupTitle: 'holiday_cup_title',
+	// Only the "Great League Edition" title is data-mined for Mountain Cup;
+	// go-pokedex strips the edition suffix (stripBakedInEdition).
+	mountainCupTitle: 'mountain_cup_great_title',
 	catchCupTitle: 'catch_cup_title',
 	cpDisplay: 'pokemon_info_cp',
 	raidDisplay: 'raid',

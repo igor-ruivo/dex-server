@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import {
 	buildGameTranslations,
+	localizeEggComment,
 	validateGameTranslations,
 } from './game-translations-provider';
 import type GameMasterTranslator from './gamemaster-translator';
@@ -334,5 +335,24 @@ describe('validateGameTranslations', () => {
 				}
 			)
 		).toThrow(/types\.fire\.search/);
+	});
+});
+
+describe('localizeEggComment', () => {
+	it('hands out a copy, so filling in locales on an egg never rewrites the shared table', () => {
+		const translations = {
+			routeRewards: {
+				[AvailableLocales.en]: 'Routes Rewards',
+				[AvailableLocales.ptbr]: 'Rotas Recompensas',
+			},
+		};
+
+		const comment = localizeEggComment('Route Rewards', translations);
+		expect(comment).toEqual(translations.routeRewards);
+
+		comment![AvailableLocales.ptbr] = 'overwritten';
+		expect(translations.routeRewards[AvailableLocales.ptbr]).toBe(
+			'Rotas Recompensas'
+		);
 	});
 });

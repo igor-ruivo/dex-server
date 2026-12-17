@@ -510,11 +510,13 @@ export const pairEventTranslations = (
 					return;
 				}
 
-				const translatedComment = getEggCommentTranslation(
+				// A comment that already carries this locale (the season parser localizes its egg comments from the game's own
+				// text, e.g. "Routes Rewards") is kept: the phrase table below only knows the LeekDuck wording, and a miss
+				// there returns the English phrase, which would overwrite the real translation.
+				egg.comment[locale] ||= getEggCommentTranslation(
 					locale,
 					egg.comment.en
 				);
-				egg.comment[locale] = translatedComment;
 			});
 		}
 

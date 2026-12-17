@@ -704,5 +704,7 @@ export function localizeEggComment(
 	translations: GameTranslations
 ): Partial<Record<AvailableLocales, string>> | undefined {
 	const translationKey = EGG_COMMENT_TRANSLATION_KEYS[scrapedEnglishText];
-	return translationKey ? translations[translationKey] : undefined;
+	// A copy: callers (egg entries) keep this record and later fill in more locales on it, which must never write through to the
+	// shared translations table (and into game-translations.json).
+	return translationKey ? { ...translations[translationKey] } : undefined;
 }

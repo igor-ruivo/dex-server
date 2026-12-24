@@ -6865,7 +6865,13 @@
 		"imageUrl": "https://lh3.googleusercontent.com/ixgWLGmjHePq9E1Ogoia-oEIMRn6yFRBGXECQrRODQl0PTB0yI1uhEejhE3nyWeogSVUmpICWipiwOKgADazZaIqxFHrazfmGn-TrnPDWA=s0-e365",
 		"source": "pokemongo",
 		"wild": [],
-		"raids": [],
+		"raids": [
+			{
+				"speciesId": "froslass_mega",
+				"shiny": true,
+				"kind": "mega"
+			}
+		],
 		"eggs": [],
 		"researches": [
 			{

@@ -560,6 +560,54 @@ class MovesProvider {
 			};
 		}
 
+		const dischargePlusMoveName: Partial<Record<AvailableLocales, string>> = {};
+		Object.values(AvailableLocales).forEach((locale) => {
+			dischargePlusMoveName[locale] =
+				`${this.translatorService.getRawString(locale, 'move_name_0035')}+`;
+		});
+
+		if (!movesDictionary.DISCHARGE_PLUS) {
+			// PvP numbers from PvPoke, PvE numbers from community sites (Dittobase, Pokémon GO Hub) until the Game Master ships the move
+			movesDictionary.DISCHARGE_PLUS = {
+				moveId: 'DISCHARGE_PLUS',
+				vId: '0035',
+				type: 'electric',
+				isFast: false,
+				isSuperMega: true,
+				pvpPower: 50,
+				pvePower: 150,
+				pvpEnergy: -35,
+				pveEnergy: -100,
+				pvpCooldown: 0,
+				pveCooldown: 2.5,
+				moveName: dischargePlusMoveName,
+			};
+		}
+
+		const iceBeamPlusMoveName: Partial<Record<AvailableLocales, string>> = {};
+		Object.values(AvailableLocales).forEach((locale) => {
+			iceBeamPlusMoveName[locale] =
+				`${this.translatorService.getRawString(locale, 'move_name_0039')}+`;
+		});
+
+		if (!movesDictionary.ICE_BEAM_PLUS) {
+			// PvP numbers from PvPoke, PvE numbers from community sites (Dittobase, Pokémon GO Hub) until the Game Master ships the move
+			movesDictionary.ICE_BEAM_PLUS = {
+				moveId: 'ICE_BEAM_PLUS',
+				vId: '0039',
+				type: 'ice',
+				isFast: false,
+				isSuperMega: true,
+				pvpPower: 80,
+				pvePower: 170,
+				pvpEnergy: -50,
+				pveEnergy: -100,
+				pvpCooldown: 0,
+				pveCooldown: 3.5,
+				moveName: iceBeamPlusMoveName,
+			};
+		}
+
 		const soakMoveName: Partial<Record<AvailableLocales, string>> = {};
 		Object.values(AvailableLocales).forEach((locale) => {
 			soakMoveName[locale] = normalizedMoveName('SOAK');

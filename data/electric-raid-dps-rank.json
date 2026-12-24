@@ -8,7 +8,18 @@
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 323,
 		"dpsRank": 1,
-		"tdoRank": 16
+		"tdoRank": 17
+	},
+	"manectric_mega": {
+		"fastMove": "THUNDER_FANG",
+		"chargedMove": "DISCHARGE_PLUS",
+		"dps": 34.84772617229639,
+		"tdo": 990.9863992998805,
+		"speciesId": "manectric_mega",
+		"fastMoveDmg": 15,
+		"chargedMoveDmg": 258,
+		"dpsRank": 2,
+		"tdoRank": 9
 	},
 	"zekrom_shadow": {
 		"fastMove": "CHARGE_BEAM",
@@ -18,7 +29,7 @@
 		"speciesId": "zekrom_shadow",
 		"fastMoveDmg": 12,
 		"chargedMoveDmg": 232,
-		"dpsRank": 2,
+		"dpsRank": 3,
 		"tdoRank": 5
 	},
 	"raichu_mega_x": {
@@ -29,8 +40,8 @@
 		"speciesId": "raichu_mega_x",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 283,
-		"dpsRank": 3,
-		"tdoRank": 10
+		"dpsRank": 4,
+		"tdoRank": 11
 	},
 	"regieleki": {
 		"fastMove": "LOCK_ON",
@@ -40,7 +51,7 @@
 		"speciesId": "regieleki",
 		"fastMoveDmg": 2,
 		"chargedMoveDmg": 277,
-		"dpsRank": 4,
+		"dpsRank": 5,
 		"tdoRank": 36
 	},
 	"electivire_shadow": {
@@ -51,7 +62,7 @@
 		"speciesId": "electivire_shadow",
 		"fastMoveDmg": 7,
 		"chargedMoveDmg": 136,
-		"dpsRank": 5,
+		"dpsRank": 6,
 		"tdoRank": 44
 	},
 	"mewtwo_mega_y": {
@@ -62,7 +73,7 @@
 		"speciesId": "mewtwo_mega_y",
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 136,
-		"dpsRank": 6,
+		"dpsRank": 7,
 		"tdoRank": 1
 	},
 	"zeraora": {
@@ -73,7 +84,7 @@
 		"speciesId": "zeraora",
 		"fastMoveDmg": 17,
 		"chargedMoveDmg": 172,
-		"dpsRank": 7,
+		"dpsRank": 8,
 		"tdoRank": 7
 	},
 	"thundurus_therian": {
@@ -84,19 +95,8 @@
 		"speciesId": "thundurus_therian",
 		"fastMoveDmg": 20,
 		"chargedMoveDmg": 221,
-		"dpsRank": 8,
-		"tdoRank": 20
-	},
-	"manectric_mega": {
-		"fastMove": "THUNDER_FANG",
-		"chargedMove": "WILD_CHARGE",
-		"dps": 29.851654145387005,
-		"tdo": 848.9100008539522,
-		"speciesId": "manectric_mega",
-		"fastMoveDmg": 15,
-		"chargedMoveDmg": 129,
 		"dpsRank": 9,
-		"tdoRank": 17
+		"tdoRank": 20
 	},
 	"xurkitree": {
 		"fastMove": "THUNDER_SHOCK",
@@ -118,7 +118,7 @@
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 132,
 		"dpsRank": 11,
-		"tdoRank": 13
+		"tdoRank": 14
 	},
 	"zapdos_shadow": {
 		"fastMove": "THUNDER_SHOCK",
@@ -261,7 +261,7 @@
 		"fastMoveDmg": 5,
 		"chargedMoveDmg": 110,
 		"dpsRank": 24,
-		"tdoRank": 12
+		"tdoRank": 13
 	},
 	"kyurem_black": {
 		"fastMove": "DRAGON_TAIL",
@@ -294,7 +294,7 @@
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 179,
 		"dpsRank": 27,
-		"tdoRank": 15
+		"tdoRank": 16
 	},
 	"magnezone": {
 		"fastMove": "VOLT_SWITCH",
@@ -668,7 +668,7 @@
 		"fastMoveDmg": 14,
 		"chargedMoveDmg": 63,
 		"dpsRank": 61,
-		"tdoRank": 9
+		"tdoRank": 10
 	},
 	"magneton": {
 		"fastMove": "THUNDER_SHOCK",
@@ -1020,7 +1020,7 @@
 		"fastMoveDmg": 6,
 		"chargedMoveDmg": 121,
 		"dpsRank": 93,
-		"tdoRank": 11
+		"tdoRank": 12
 	},
 	"absol_shadow": {
 		"fastMove": "SNARL",
@@ -1988,7 +1988,7 @@
 		"fastMoveDmg": 3,
 		"chargedMoveDmg": 52,
 		"dpsRank": 181,
-		"tdoRank": 14
+		"tdoRank": 15
 	},
 	"elekid": {
 		"fastMove": "THUNDER_SHOCK",

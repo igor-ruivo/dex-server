@@ -29038,14 +29038,17 @@
 			"WILD_CHARGE",
 			"OVERHEAT",
 			"PSYCHIC_FANGS",
+			"DISCHARGE_PLUS",
 			"RETURN"
 		],
-		"extraChargedMoves": [],
+		"extraChargedMoves": [
+			"DISCHARGE_PLUS"
+		],
 		"eliteMoves": [],
 		"legacyMoves": [],
 		"isShadow": false,
 		"isMega": true,
-		"isSuperMega": false,
+		"isSuperMega": true,
 		"family": {
 			"id": "FAMILY_ELECTRIKE",
 			"parent": "electrike"
@@ -33151,14 +33154,17 @@
 			"AVALANCHE",
 			"GYRO_BALL",
 			"SHADOW_BALL",
+			"ICE_BEAM_PLUS",
 			"RETURN"
 		],
-		"extraChargedMoves": [],
+		"extraChargedMoves": [
+			"ICE_BEAM_PLUS"
+		],
 		"eliteMoves": [],
 		"legacyMoves": [],
 		"isShadow": false,
 		"isMega": true,
-		"isSuperMega": false,
+		"isSuperMega": true,
 		"form": "Mega",
 		"isLegendary": false,
 		"isMythical": false,
@@ -42332,6 +42338,9 @@
 		"isLegendary": false,
 		"isMythical": false,
 		"isBeast": false,
+		"megaFormsIds": [
+			"froslass_mega"
+		],
 		"shadowSpecies": "froslass_shadow"
 	},
 	"froslass_shadow": {
@@ -42376,6 +42385,49 @@
 		"isMythical": false,
 		"isBeast": false,
 		"nonShadowSpecies": "froslass"
+	},
+	"froslass_mega": {
+		"dex": 478,
+		"speciesId": "froslass_mega",
+		"speciesName": "Froslass (Mega)",
+		"types": [
+			"Ice",
+			"Ghost"
+		],
+		"imageUrl": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/478_f2.png",
+		"goImageUrl": "478.fMEGA.icon.png",
+		"shinyGoImageUrl": "478.fMEGA.s.icon.png",
+		"baseStats": {
+			"atk": 289,
+			"def": 194,
+			"hp": 172
+		},
+		"fastMoves": [
+			"HEX",
+			"POWDER_SNOW"
+		],
+		"chargedMoves": [
+			"AVALANCHE",
+			"CRUNCH",
+			"SHADOW_BALL",
+			"TRIPLE_AXEL",
+			"RETURN"
+		],
+		"extraChargedMoves": [],
+		"eliteMoves": [],
+		"legacyMoves": [],
+		"isShadow": false,
+		"isMega": true,
+		"isSuperMega": true,
+		"family": {
+			"id": "FAMILY_SNORUNT",
+			"parent": "snorunt"
+		},
+		"form": "Mega",
+		"isLegendary": false,
+		"isMythical": false,
+		"isBeast": false,
+		"baseSpecies": "froslass"
 	},
 	"rotom": {
 		"dex": 479,

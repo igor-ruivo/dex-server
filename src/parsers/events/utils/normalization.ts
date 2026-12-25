@@ -164,21 +164,37 @@ export const parseEventDateRange = (
 		}
 	}
 
-	const start = parseDateFromString(parsedDate[0]);
-	const end = parsedDate[1] ? parseDateFromString(parsedDate[1]) : start;
+	// A range inside one year has the year on its end only ("January 5, at 10:00 am to January 11, 2027, at 8:00 pm"): the start is of
+	// that year too, not of the year the page is read in. If that puts it after the end, the range crosses New Year.
+	const endText = parsedDate[1] ? parsedDate[1] : parsedDate[0];
+	const end = parseDateFromString(endText);
+	const endYear = yearIn(endText);
+	let start = parseDateFromString(parsedDate[0], endYear);
+	if (endYear !== undefined && start > end) {
+		start = parseDateFromString(parsedDate[0], endYear - 1);
+	}
 	if (isNaN(start) || isNaN(end)) return [];
 	return [{ start, end }];
 };
 
-export const parseDateFromString = (side: string) => {
+/** The year written in a date ("January 11, 2027, at 8:00 pm"), if there is one. */
+const yearIn = (side: string): number | undefined => {
+	const match = /, (\d{4})/.exec(side);
+	return match ? Number(match[1]) : undefined;
+};
+
+/** `defaultYear` is for a date with no year written in it. */
+export const parseDateFromString = (
+	side: string,
+	defaultYear = new Date().getFullYear()
+) => {
 	if (!side || typeof side !== 'string') return NaN;
 	side = fixDateString(stripLeadingFrom(side));
 	side = side.replace(/^[A-Za-z]+day,\s*/, '');
-	let year = new Date().getFullYear();
-	const yearMatch = /, (\d{4})/.exec(side);
-	if (yearMatch) {
-		year = Number(yearMatch[1]);
-		side = side.replace(', ' + year, '');
+	const writtenYear = yearIn(side);
+	const year = writtenYear ?? defaultYear;
+	if (writtenYear !== undefined) {
+		side = side.replace(', ' + writtenYear, '');
 	}
 	let timeMatch = /, at (\d{1,2}):(\d{2}) ([ap]m)/i.exec(side);
 	let hour = 0,

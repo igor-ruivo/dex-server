@@ -141,4 +141,10 @@ export interface TeamBuilderData {
 	excludedThreats: Array<string>;
 	/** PvPoke's per-league "meta" group — the species its threat ranking favours. */
 	meta: Record<string, Array<string>>;
+	/**
+	 * How much each species counts for as an opponent in a league, from PvPoke's own weights: only the ones that count for more than
+	 * one. A cup PvPoke has no weights for has no entry. go-pokedex works out a Pokémon's best and worst matchups itself, and shows the
+	 * ones against these first.
+	 */
+	weights: Record<string, Record<string, number>>;
 }

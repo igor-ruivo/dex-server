@@ -22,7 +22,13 @@ import {
 	type TeamBuilderMove,
 	type TeamLeague,
 } from '../types/teams';
-import { cupMetaGroupUrls, metaGroupUrl, PVPOKE_MOVES_URL } from './config';
+import {
+	cupMetaGroupUrls,
+	metaGroupUrl,
+	overridesUrl,
+	PVPOKE_MOVES_URL,
+	TEAM_LEAGUE_CP,
+} from './config';
 import {
 	buildSimulatorStatus,
 	findChangedSimulatorSources,
@@ -31,6 +37,10 @@ import {
 
 interface RawGroupEntry {
 	speciesId: string;
+}
+interface RawOverride {
+	speciesId: string;
+	weight?: number;
 }
 
 /** Ranked species per league (the keys of each `*-league-pvp.json`). */
@@ -92,6 +102,19 @@ export const moveAbbreviation = (
 		.map((word) => word.charAt(0))
 		.join('');
 
+/** Who counts for more than one as an opponent, under the id the rankings have it by. */
+export const opponentWeights = (
+	overrides: ReadonlyArray<RawOverride>,
+	idOf: (speciesId: string) => string
+): Record<string, number> => {
+	const weights: Record<string, number> = {};
+	for (const { speciesId, weight = 1 } of overrides) {
+		const id = idOf(speciesId);
+		if (weight > 1) weights[id] = Math.max(weight, weights[id] ?? 0);
+	}
+	return weights;
+};
+
 const toTeamBuilderMove = (move: PvPokeMove): TeamBuilderMove => {
 	const out: TeamBuilderMove = {
 		abbreviation: moveAbbreviation(move),
@@ -127,18 +150,24 @@ class TeamBuilderParser {
 		extraLeagues: ReadonlyArray<ExtraTeamLeague> = []
 	): Promise<TeamBuilderData> {
 		console.log('Fetching PvPoke team-builder sources...');
-		const [rawMoves, rawPokemon, groups, extraGroups] = await Promise.all([
-			this.dataFetcher.fetchJson<Array<PvPokeMove>>(PVPOKE_MOVES_URL),
-			this.dataFetcher.fetchJson<Array<BasePokemon>>(POKEMON_CONFIG.SOURCE_URL),
-			Promise.all(
-				TEAM_LEAGUES.map((league) =>
-					this.dataFetcher.fetchJson<Array<RawGroupEntry>>(metaGroupUrl(league))
-				)
-			),
-			Promise.all(
-				extraLeagues.map((league) => this.fetchCupMeta(league, rankedSpecies))
-			),
-		]);
+		const [rawMoves, rawPokemon, groups, extraGroups, weights] =
+			await Promise.all([
+				this.dataFetcher.fetchJson<Array<PvPokeMove>>(PVPOKE_MOVES_URL),
+				this.dataFetcher.fetchJson<Array<BasePokemon>>(
+					POKEMON_CONFIG.SOURCE_URL
+				),
+				Promise.all(
+					TEAM_LEAGUES.map((league) =>
+						this.dataFetcher.fetchJson<Array<RawGroupEntry>>(
+							metaGroupUrl(league)
+						)
+					)
+				),
+				Promise.all(
+					extraLeagues.map((league) => this.fetchCupMeta(league, rankedSpecies))
+				),
+				this.fetchWeights(extraLeagues),
+			]);
 
 		const simulator = buildSimulatorStatus(
 			await findChangedSimulatorSources(this.dataFetcher),
@@ -166,8 +195,37 @@ class TeamBuilderParser {
 				extraLeagues,
 				extraGroups
 			),
+			weights,
 			simulator,
 		};
+	}
+
+	/** How much each species counts for as an opponent, for every league PvPoke has weights for: always the three permanent ones. */
+	private async fetchWeights(
+		extraLeagues: ReadonlyArray<ExtraTeamLeague>
+	): Promise<TeamBuilderData['weights']> {
+		const fetchOf = async (format: string, cpCap: number) =>
+			opponentWeights(
+				await this.dataFetcher.fetchJson<Array<RawOverride>>(
+					overridesUrl(format, cpCap)
+				),
+				(id) => this.gameMaster[id]?.aliasId ?? id
+			);
+		const entries = await Promise.all([
+			...TEAM_LEAGUES.map(
+				async (league) =>
+					[league, await fetchOf('all', TEAM_LEAGUE_CP[league])] as const
+			),
+			...extraLeagues.map(async ({ id, format, cpCap }) => {
+				try {
+					return [id, await fetchOf(format, cpCap)] as const;
+				} catch {
+					// none for this cup
+					return undefined;
+				}
+			}),
+		]);
+		return Object.fromEntries(entries.filter((entry) => entry !== undefined));
 	}
 
 	/**
@@ -200,7 +258,7 @@ class TeamBuilderParser {
 		bestIvSpreads: SpeciesSearchMetadataMap,
 		extraLeagues: ReadonlyArray<ExtraTeamLeague>,
 		extraGroups: Array<Array<string>>
-	): Omit<TeamBuilderData, 'simulator'> {
+	): Omit<TeamBuilderData, 'simulator' | 'weights'> {
 		const rawById = new Map(rawPokemon.map((p) => [p.speciesId, p]));
 		const ivs: TeamBuilderData['ivs'] = {};
 		const superMegaIvs: TeamBuilderData['superMegaIvs'] = {};

@@ -139,8 +139,6 @@ export interface BasePvPEntry {
 	moveset: Array<string>;
 	score: number;
 	scores: Array<number>;
-	matchups: Array<MatchUp>;
-	counters: Array<MatchUp>;
 }
 
 export type PvPEntry = Omit<BasePvPEntry, 'scores'> & {
@@ -162,12 +160,6 @@ export interface PvPLeagueMetadata {
 	format: string;
 	rankingFile: string;
 }
-
-export type MatchUp = {
-	opponent: string;
-	rating: number;
-	opRating?: number;
-};
 
 export interface BasePokemon {
 	dex: number;

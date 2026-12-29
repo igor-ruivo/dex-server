@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
 import { calculateCP } from '../../computations/best-iv-spread-calculator';
-import { moveAbbreviation, pickBestIvs } from './team-builder-parser';
+import {
+	moveAbbreviation,
+	opponentWeights,
+	pickBestIvs,
+} from './team-builder-parser';
 
 describe('moveAbbreviation', () => {
 	it('prefers PvPoke explicit abbreviations', () => {
@@ -10,6 +14,23 @@ describe('moveAbbreviation', () => {
 
 	it('falls back to the initials of each word', () => {
 		expect(moveAbbreviation({ moveId: 'SHADOW_BALL' })).toBe('SB');
+	});
+});
+
+describe('opponentWeights', () => {
+	it('keeps the ones that count for more than one, by the id of the rankings', () => {
+		expect(
+			opponentWeights(
+				[
+					{ speciesId: 'azumarill', weight: 40 },
+					{ speciesId: 'abomasnow_shadow', weight: 1 },
+					{ speciesId: 'accelgor' },
+					{ speciesId: 'aegislash_blade', weight: 0 },
+					{ speciesId: 'lanturnw', weight: 4 },
+				],
+				(id) => (id === 'lanturnw' ? 'lanturn' : id)
+			)
+		).toEqual({ azumarill: 40, lanturn: 4 });
 	});
 });
 

@@ -18,6 +18,10 @@ export const TEAM_LEAGUE_CP: Record<TeamLeague, number> = {
 export const metaGroupUrl = (league: TeamLeague) =>
 	`${PVPOKE_RAW}/groups/${league}.json`;
 
+/** The movesets PvPoke sets by hand for a format's ranking, each with how much it counts for as an opponent. */
+export const overridesUrl = (format: string, cpCap: number) =>
+	`${PVPOKE_RAW}/overrides/${format}/${cpCap}.json`;
+
 /** The quick-fill group files a cup's meta may be in: PvPoke names them after the format, with the league's name when the
  *  same format has one group per cap (`megagreat`, `megaultra`). First one that exists wins. */
 export const cupMetaGroupUrls = (

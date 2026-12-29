@@ -43,6 +43,9 @@ fails the daily run twice over — `simulator-guard.upstream.test.ts` in `pnpm r
 `assertSimulatorVerified` in `pnpm run generate` — so nothing is published and the Discord alert fires until
 the port is re-verified (see go-pokedex's `scripts/pvp-sim-parity`).
 
+The rankings carry no matchups: go-pokedex fights them itself, with everyone's best IVs. What it takes from PvPoke for that is how much
+each opponent counts for (`weights` in `team-builder.json`), which decides the ones worth showing.
+
 Every Pokémon is rated at its **rank-1 IVs** (`ivs` in `team-builder.json`), taken from the level-50
 tied-for-best spreads already in `species-search-metadata.json` (ties: highest Attack, then Defense, then
 HP) — not PvPoke's default IVs.

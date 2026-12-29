@@ -61,9 +61,7 @@ class PvPParser {
 								(entry) =>
 									!entry.speciesId ||
 									!Array.isArray(entry.moveset) ||
-									!Array.isArray(entry.scores) ||
-									!Array.isArray(entry.matchups) ||
-									!Array.isArray(entry.counters)
+									!Array.isArray(entry.scores)
 							)
 						) {
 							throw new Error(
@@ -202,12 +200,6 @@ class PvPParser {
 				score: entry.score,
 				rank: computedRank,
 				rankChange,
-				matchups: entry.matchups.map(({ opRating: _, ...rest }) => {
-					return rest;
-				}),
-				counters: entry.counters.map(({ opRating: _, ...rest }) => {
-					return rest;
-				}),
 			};
 		});
 

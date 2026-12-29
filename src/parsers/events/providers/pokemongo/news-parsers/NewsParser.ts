@@ -6,6 +6,13 @@ import type {
 } from '../../../../types/events';
 import { trimEventDateString } from '../../../utils/normalization';
 
+// What an event's block holds, right inside it or inside one of the container
+// blocks in it: some articles wrap the text once more, dates included.
+const inBlock = (selector: string) =>
+	`:scope > ${selector}, :scope [class*="_containerBlock_"] > ${selector}`;
+const BLOCK_PARAGRAPH = inBlock('[class*="_markdown_"] p');
+const BLOCK_IMAGE = inBlock('[class*="_ImageBlock_"]');
+
 class PokemonGoNewsParser implements IPokemonGoHtmlParser {
 	private document: Document;
 
@@ -55,10 +62,7 @@ class PokemonGoNewsParser implements IPokemonGoHtmlParser {
 	}
 
 	private extractDateString(block: Element): string {
-		const raw =
-			block
-				.querySelector(':scope > [class*="_markdown_"] p')
-				?.textContent?.trim() ?? '';
+		const raw = block.querySelector(BLOCK_PARAGRAPH)?.textContent?.trim() ?? '';
 
 		return trimEventDateString(raw);
 	}
@@ -74,7 +78,7 @@ class PokemonGoNewsParser implements IPokemonGoHtmlParser {
 			return false;
 		}
 
-		if (block.querySelector(':scope > [class*="_ImageBlock_"]')) {
+		if (block.querySelector(BLOCK_IMAGE)) {
 			return true;
 		}
 
@@ -83,7 +87,7 @@ class PokemonGoNewsParser implements IPokemonGoHtmlParser {
 			return false;
 		}
 
-		return !!block.querySelector(':scope > [class*="_markdown_"] p');
+		return !!block.querySelector(BLOCK_PARAGRAPH);
 	}
 
 	private getContainerBlocks(): Array<Element> {

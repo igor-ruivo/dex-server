@@ -174,6 +174,7 @@ const DISPLAY_SOURCE_KEYS: Record<string, string> = {
 	littleCupTitle: 'little_cup_title',
 	colorCupTitle: 'color_cup_great_title',
 	fantasyCupTitle: 'fantasy_cup_great_title',
+	fightingCupTitle: 'fighting_cup_title',
 	halloweenCupTitle: 'halloween_cup_title',
 	holidayCupTitle: 'holiday_cup_title',
 	// Only the "Great League Edition" title is data-mined for Mountain Cup;

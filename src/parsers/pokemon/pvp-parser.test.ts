@@ -22,6 +22,7 @@ describe('PvPoke ranking formats', () => {
 			'copadiluvio',
 			'coupedusillage',
 			'fantasy',
+			'fighting',
 			'gymbreakers',
 			'halloweenmega',
 			'holiday',

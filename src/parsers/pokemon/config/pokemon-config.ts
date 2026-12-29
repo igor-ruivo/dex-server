@@ -18,6 +18,7 @@ const dynamicLeagueIds = [
 	['copadiluvio', 1500],
 	['coupedusillage', 10000],
 	['fantasy', 1500],
+	['fighting', 1500],
 	// A named cup's Mega variant: PvPoke appends `mega` onto the cup's format name (like `colormega`).
 	['halloweenmega', 1500],
 	['holiday', 1500],

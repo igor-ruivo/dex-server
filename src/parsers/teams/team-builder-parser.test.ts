@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { calculateCP } from '../../computations/best-iv-spread-calculator';
 import {
+	assertWeighted,
 	moveAbbreviation,
 	opponentWeights,
 	pickBestIvs,
@@ -18,19 +19,44 @@ describe('moveAbbreviation', () => {
 });
 
 describe('opponentWeights', () => {
-	it('keeps the ones that count for more than one, by the id of the rankings', () => {
+	it('keeps the ones that do not count for one, by the id of the rankings', () => {
 		expect(
 			opponentWeights(
 				[
 					{ speciesId: 'azumarill', weight: 40 },
 					{ speciesId: 'abomasnow_shadow', weight: 1 },
 					{ speciesId: 'accelgor' },
-					{ speciesId: 'aegislash_blade', weight: 0 },
+					{ speciesId: 'gourgeist_small', weight: 0 },
 					{ speciesId: 'lanturnw', weight: 4 },
 				],
 				(id) => (id === 'lanturnw' ? 'lanturn' : id)
 			)
-		).toEqual({ azumarill: 40, lanturn: 4 });
+		).toEqual({ azumarill: 40, gourgeist_small: 0, lanturn: 4 });
+	});
+
+	it('takes the highest of the ones that share an id', () => {
+		const idOf = () => 'lanturn';
+		expect(
+			opponentWeights(
+				[
+					{ speciesId: 'lanturn', weight: 1 },
+					{ speciesId: 'lanturnw', weight: 0 },
+				],
+				idOf
+			)
+		).toEqual({});
+	});
+});
+
+describe('assertWeighted', () => {
+	it('lets weights through', () => {
+		const weights = { azumarill: 40, gourgeist_small: 0 };
+		expect(assertWeighted('great', weights)).toBe(weights);
+	});
+
+	it('fails when nobody counts for more than the rest', () => {
+		expect(() => assertWeighted('great', {})).toThrow(/great/);
+		expect(() => assertWeighted('great', { gourgeist_small: 0 })).toThrow();
 	});
 });
 

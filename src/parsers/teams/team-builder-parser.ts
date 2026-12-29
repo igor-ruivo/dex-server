@@ -102,7 +102,7 @@ export const moveAbbreviation = (
 		.map((word) => word.charAt(0))
 		.join('');
 
-/** Who counts for more than one as an opponent, under the id the rankings have it by. */
+/** Who counts for more or less than one as an opponent (for nothing, with a weight of 0), under the id the rankings have it by. */
 export const opponentWeights = (
 	overrides: ReadonlyArray<RawOverride>,
 	idOf: (speciesId: string) => string
@@ -110,9 +110,25 @@ export const opponentWeights = (
 	const weights: Record<string, number> = {};
 	for (const { speciesId, weight = 1 } of overrides) {
 		const id = idOf(speciesId);
-		if (weight > 1) weights[id] = Math.max(weight, weights[id] ?? 0);
+		weights[id] = Math.max(weight, weights[id] ?? 0);
 	}
-	return weights;
+	return Object.fromEntries(
+		Object.entries(weights).filter(([, weight]) => weight !== 1)
+	);
+};
+
+/**
+ * PvPoke always has some opponents of a permanent league count for more than the rest. When none does, its file has changed its format,
+ * and everyone counting the same would go unnoticed.
+ */
+export const assertWeighted = (
+	league: string,
+	weights: Record<string, number>
+): Record<string, number> => {
+	if (Object.values(weights).some((weight) => weight > 1)) return weights;
+	throw new Error(
+		`PvPoke's overrides for ${league} have no weights: did the format of the file change?`
+	);
 };
 
 const toTeamBuilderMove = (move: PvPokeMove): TeamBuilderMove => {
@@ -214,7 +230,13 @@ class TeamBuilderParser {
 		const entries = await Promise.all([
 			...TEAM_LEAGUES.map(
 				async (league) =>
-					[league, await fetchOf('all', TEAM_LEAGUE_CP[league])] as const
+					[
+						league,
+						assertWeighted(
+							league,
+							await fetchOf('all', TEAM_LEAGUE_CP[league])
+						),
+					] as const
 			),
 			...extraLeagues.map(async ({ id, format, cpCap }) => {
 				try {

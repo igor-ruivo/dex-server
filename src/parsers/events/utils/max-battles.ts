@@ -128,22 +128,28 @@ const compactTime = (time: string): string =>
 /**
  * The window a heading's own text gives ("Wednesday, November 11": that whole day; "Wednesday, November 11, from 6:00 p.m. to
  * 7:00 p.m.": those hours). Nothing outside the heading is read, so a sentence somewhere else in the section never gives it
- * hours. The year is not in the text: it is the event's, and without it only the label is kept.
+ * hours. The year is not in the text: it is the one that brings the day the closest to the event's start (an event that crosses New
+ * Year has days of two years), and without that only the label is kept.
  */
-const windowOf = (label: string, year: number | undefined): IEntryWindow => {
-	if (!year) {
+const windowOf = (
+	label: string,
+	eventStart: number | undefined
+): IEntryWindow => {
+	if (!eventStart) {
 		return { label };
 	}
 	const hours = HOURS.exec(label);
-	const day = `${label
+	const day = label
 		.replace(HOURS, '')
 		.replace(/^[A-Za-z]+day,\s*/, '')
-		.replace(/[\s,]+$/, '')}, ${year}`;
+		.replace(/[\s,]+$/, '');
 	const start = parseDateFromString(
-		`${day}, at ${hours ? compactTime(hours[1]) : '12:00 am'}`
+		`${day}, at ${hours ? compactTime(hours[1]) : '12:00 am'}`,
+		eventStart
 	);
 	const end = parseDateFromString(
-		`${day}, at ${hours ? compactTime(hours[2]) : '11:59 pm'}`
+		`${day}, at ${hours ? compactTime(hours[2]) : '11:59 pm'}`,
+		start
 	);
 	if (isNaN(start) || isNaN(end)) {
 		return { label };
@@ -161,7 +167,7 @@ const windowOf = (label: string, year: number | undefined): IEntryWindow => {
 export const parseTieredMaxBattleEntries = (
 	lines: ReadonlyArray<string>,
 	matcher: PokemonMatcher,
-	year?: number
+	eventStart?: number
 ): Array<IEntry> => {
 	let tier: string | undefined;
 	let window: IEntryWindow | undefined;
@@ -171,7 +177,7 @@ export const parseTieredMaxBattleEntries = (
 		if (heading) {
 			const word = heading[1].toLowerCase();
 			tier = TIER_WORDS[word] ?? word;
-			window = heading[2] ? windowOf(heading[2].trim(), year) : undefined;
+			window = heading[2] ? windowOf(heading[2].trim(), eventStart) : undefined;
 			continue;
 		}
 		// a footnote ("*If you're lucky…") or a sentence is not a name; before the first heading nothing is

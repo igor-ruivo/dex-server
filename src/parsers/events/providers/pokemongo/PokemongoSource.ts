@@ -502,7 +502,7 @@ class PokemonGoSource implements IEventSource {
 				parser.getTitle().toLocaleLowerCase().includes('community day'),
 				parser.getTitle().toLocaleLowerCase().includes('raid day'),
 				parser.getTitle().toLocaleLowerCase(),
-				new Date(startDate).getUTCFullYear()
+				startDate
 			);
 			const event = buildEventObject(
 				post,
@@ -562,7 +562,7 @@ class PokemonGoSource implements IEventSource {
 		gameMasterPokemon: GameMasterData,
 		domain: Array<GameMasterPokemon>,
 		title?: string,
-		year?: number
+		eventStart?: number
 	): boolean {
 		const isFeatured = EVENT_SECTION_TYPES.FEATURED.some(
 			(x) => x === sectionType
@@ -583,7 +583,7 @@ class PokemonGoSource implements IEventSource {
 		// a section that lists plain names under a heading per tier ("Five-Star Max Battles: Wednesday, November 11") is read first
 		const headedLines = maxBattleHeadedLinesOf(sectionBodies.slice(1));
 		let entries = EVENT_SECTION_TYPES.MAX_BATTLES.some((x) => x === sectionType)
-			? parseTieredMaxBattleEntries(headedLines, matcher, year)
+			? parseTieredMaxBattleEntries(headedLines, matcher, eventStart)
 			: [];
 		if (entries.length === 0) {
 			entries = parseMaxBattleEntries(lines, matcher);
@@ -615,7 +615,7 @@ class PokemonGoSource implements IEventSource {
 		isCommunityDay: boolean,
 		isRaidDay: boolean,
 		title?: string,
-		year?: number
+		eventStart?: number
 	): void {
 		if (
 			this.processMaxBattleSection(
@@ -625,7 +625,7 @@ class PokemonGoSource implements IEventSource {
 				gameMasterPokemon,
 				domain,
 				title,
-				year
+				eventStart
 			)
 		) {
 			return;
@@ -844,7 +844,7 @@ class PokemonGoSource implements IEventSource {
 		isCommunityDay: boolean,
 		isRaidDay: boolean,
 		title?: string,
-		year?: number
+		eventStart?: number
 	): EventBlock {
 		const eventBlock = this.createEmptyEventBlock();
 
@@ -882,7 +882,7 @@ class PokemonGoSource implements IEventSource {
 				isCommunityDay,
 				isRaidDay,
 				title,
-				year
+				eventStart
 			);
 
 			// The same section also has rewards (rare candy, a Lucky Egg…) next to the Pokémon taken from it above: they are kept as

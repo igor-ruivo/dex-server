@@ -13,6 +13,9 @@ import {
 } from './max-battles';
 import type PokemonMatcher from './pokemon-matcher';
 
+/** When the event of these sections begins: the days in them are written without a year. */
+const EVENT_START = Date.UTC(2026, 10, 9, 10);
+
 /** Stands in for the real matcher: a name becomes its species id. */
 const matcher = {
 	matchPokemonFromText: (texts: Array<string>): Array<IEntry> =>
@@ -77,7 +80,7 @@ describe('Max Battle sections by tier, as the page lays them out', () => {
 		const lines = maxBattleHeadedLinesOf(Array.from(section.children).slice(1));
 		expect(lines).toContain('One-Star Max Battles');
 		expect(lines).toContain('Ralts*');
-		const entries = parseTieredMaxBattleEntries(lines, matcher, 2026);
+		const entries = parseTieredMaxBattleEntries(lines, matcher, EVENT_START);
 		expect(entries.map((e) => [e.speciesId, e.tier, e.window?.label])).toEqual([
 			['ralts', '1', undefined],
 			['registeel', '5', 'Wednesday, November 11'],
@@ -105,7 +108,7 @@ describe('Max Battle sections by tier', () => {
 	];
 
 	it('reads the plain names under each tier heading, with the tier, the form and the shiny asterisk', () => {
-		const entries = parseTieredMaxBattleEntries(lines, matcher, 2026);
+		const entries = parseTieredMaxBattleEntries(lines, matcher, EVENT_START);
 		expect(entries.map((e) => [e.speciesId, e.tier, e.kind, e.shiny])).toEqual([
 			['ralts', '1', 'dynamax', true],
 			['machop', '2', 'dynamax', true],
@@ -120,7 +123,7 @@ describe('Max Battle sections by tier', () => {
 		const [ralts, , registeel, , latias] = parseTieredMaxBattleEntries(
 			lines,
 			matcher,
-			2026
+			EVENT_START
 		);
 		expect(ralts.window).toBeUndefined();
 		expect(registeel.window).toEqual({
@@ -139,7 +142,7 @@ describe('Max Battle sections by tier', () => {
 				'Registeel*',
 			],
 			matcher,
-			2026
+			EVENT_START
 		);
 		expect(entry.window).toMatchObject({
 			start: Date.UTC(2026, 10, 11, 18, 0),
@@ -148,7 +151,25 @@ describe('Max Battle sections by tier', () => {
 		expect(entry.window?.allDay).toBeUndefined();
 	});
 
-	it('keeps only the label when the year is not known, and reads nothing without a tier heading', () => {
+	it('gives a day after New Year the next year, in an event that began before it', () => {
+		const [before, after] = parseTieredMaxBattleEntries(
+			[
+				'Five-Star Max Battles: Wednesday, December 30',
+				'Registeel*',
+				'Five-Star Max Battles: Saturday, January 2',
+				'Latias*',
+			],
+			matcher,
+			Date.UTC(2026, 11, 29, 10)
+		);
+		expect(before.window?.start).toBe(Date.UTC(2026, 11, 30));
+		expect(after.window).toMatchObject({
+			start: Date.UTC(2027, 0, 2, 0, 0),
+			end: Date.UTC(2027, 0, 2, 23, 59),
+		});
+	});
+
+	it('keeps only the label when the start of the event is not known, and reads nothing without a tier heading', () => {
 		expect(parseTieredMaxBattleEntries(lines, matcher)[2].window).toEqual({
 			label: 'Wednesday, November 11',
 		});

@@ -85,6 +85,47 @@ describe('PvPoke ranking formats', () => {
 		).not.toThrow();
 	});
 
+	it.each([2027, 2028])(
+		'knows the championship cups of %i by their name: only the GBL one is listed',
+		(year) => {
+			const active = getActiveLeagueDefinitions([
+				{
+					title: `LAIC ${year}`,
+					cup: `laic${year}`,
+					cp: 1500,
+					showFormat: true,
+				},
+				{
+					title: `LAIC ${year} GBL`,
+					cup: `laic${year}gbl`,
+					cp: 1500,
+					showFormat: true,
+				},
+				{
+					title: `EUIC ${year} Championship Series Cup`,
+					cup: `euic${year}`,
+					cp: 1500,
+					showFormat: true,
+				},
+			]);
+
+			expect(Object.keys(active)).toEqual([
+				'great',
+				'ultra',
+				'master',
+				`laic${year}gbl-1500`,
+			]);
+			expect(active[`laic${year}gbl-1500`]).toMatchObject({
+				cpCap: 1500,
+				format: `laic${year}gbl`,
+				rankingFile: `laic${year}gbl-1500-league-pvp.json`,
+			});
+			expect(active[`laic${year}gbl-1500`].url).toContain(
+				`/laic${year}gbl/overall/rankings-1500.json`
+			);
+		}
+	);
+
 	it('selects only visible ranking formats and permanent leagues', () => {
 		const active = getActiveLeagueDefinitions([
 			{ title: 'Visible', cup: 'mega', cp: 1500, showFormat: true },

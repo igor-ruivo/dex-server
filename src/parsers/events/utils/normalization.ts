@@ -79,10 +79,11 @@ export const parseEventDateRange = (
 	date: string
 ): Array<{ start: number; end: number }> => {
 	if (!date) return [];
-	// Remove trailing period
-	if (date.endsWith('.')) date = date.slice(0, -1);
 	// Normalize spaces and time suffixes
-	date = stripLeadingFrom(dateWithoutTimezone(dateModifierNormalization(date)));
+	date = dateModifierNormalization(date);
+	// Remove trailing period, which is not the one of a "p.m." anymore
+	if (date.endsWith('.')) date = date.slice(0, -1);
+	date = stripLeadingFrom(dateWithoutTimezone(date));
 	// Remove weekday at start
 	date = date.replace(/^[A-Za-z]+day,\s*/, '');
 
@@ -107,16 +108,26 @@ export const parseEventDateRange = (
 			multiDayMatch?.[4] &&
 			multiDayMatch?.[5]
 		) {
-			const year = multiDayMatch[3] || String(new Date().getFullYear());
-			const startDate = multiDayMatch[1] + ', ' + year;
-			const endDate = multiDayMatch[2] + ', ' + year;
+			const startDate = multiDayMatch[1];
+			// the year, if there is one, is written after the second day
+			const endDate =
+				multiDayMatch[2] + (multiDayMatch[3] ? ', ' + multiDayMatch[3] : '');
 			const startTime = multiDayMatch[4];
 			const endTime = multiDayMatch[5];
 			if (startDate && endDate && startTime && endTime) {
-				const day1Start = parseDateFromString(startDate + ', at ' + startTime);
-				const day1End = parseDateFromString(startDate + ', at ' + endTime);
 				const day2Start = parseDateFromString(endDate + ', at ' + startTime);
-				const day2End = parseDateFromString(endDate + ', at ' + endTime);
+				const day2End = parseDateFromString(
+					endDate + ', at ' + endTime,
+					day2Start
+				);
+				const day1Start = parseDateFromString(
+					startDate + ', at ' + startTime,
+					day2Start
+				);
+				const day1End = parseDateFromString(
+					startDate + ', at ' + endTime,
+					day1Start
+				);
 				if (
 					!isNaN(day1Start) &&
 					!isNaN(day1End) &&
@@ -164,16 +175,27 @@ export const parseEventDateRange = (
 		}
 	}
 
-	// A range inside one year has the year on its end only ("January 5, at 10:00 am to January 11, 2027, at 8:00 pm"): the start is of
-	// that year too, not of the year the page is read in. If that puts it after the end, the range crosses New Year.
+	// A range inside one year has the year on its end only ("January 5, at 10:00 am to January 11, 2027, at 8:00 pm"): the start is the
+	// last such day before the end, whatever year the page is read in. That is the year before when the range crosses New Year. In the same
+	// way, an end without a year is the first such day after the start.
 	const endText = parsedDate[1] ? parsedDate[1] : parsedDate[0];
-	const end = parseDateFromString(endText);
-	const endYear = yearIn(endText);
-	let start = parseDateFromString(parsedDate[0], endYear);
-	if (endYear !== undefined && start > end) {
-		start = parseDateFromString(parsedDate[0], endYear - 1);
+	let start: number, end: number;
+	if (yearIn(endText) !== undefined) {
+		end = parseDateFromString(endText);
+		start = parseDateFromString(parsedDate[0], end);
+		if (yearIn(parsedDate[0]) === undefined && start > end) {
+			start = addYears(start, -1);
+		}
+	} else {
+		start = parseDateFromString(parsedDate[0]);
+		end = parseDateFromString(endText, start);
+		if (end < start) end = addYears(end, 1);
 	}
 	if (isNaN(start) || isNaN(end)) return [];
+	// "Saturday, December 19, 2026, all day": without hours, it lasts until the last minute of its last day
+	if (!/\d{1,2}:\d{2} [ap]m/i.test(endText)) {
+		end += (23 * 60 + 59) * 60 * 1000;
+	}
 	return [{ start, end }];
 };
 
@@ -183,16 +205,21 @@ const yearIn = (side: string): number | undefined => {
 	return match ? Number(match[1]) : undefined;
 };
 
-/** `defaultYear` is for a date with no year written in it. */
-export const parseDateFromString = (
-	side: string,
-	defaultYear = new Date().getFullYear()
-) => {
+/** The same day and time, so many years later (or earlier). */
+const addYears = (moment: number, years: number): number => {
+	const date = new Date(moment);
+	return date.setUTCFullYear(date.getUTCFullYear() + years);
+};
+
+/**
+ * A date with no year written in it is of the year that brings it the closest to `near`: in late December, "January 5" is of the year
+ * that is about to begin, and in early January, "December 29" is of the one that has just ended.
+ */
+export const parseDateFromString = (side: string, near = Date.now()) => {
 	if (!side || typeof side !== 'string') return NaN;
 	side = fixDateString(stripLeadingFrom(side));
 	side = side.replace(/^[A-Za-z]+day,\s*/, '');
 	const writtenYear = yearIn(side);
-	const year = writtenYear ?? defaultYear;
 	if (writtenYear !== undefined) {
 		side = side.replace(', ' + writtenYear, '');
 	}
@@ -220,7 +247,13 @@ export const parseDateFromString = (
 	const day = datePart.trim().split(' ')[1]?.replace(',', '');
 	const monthIdx = toMonthIndex(month);
 	if (monthIdx === -1 || !day) return NaN;
-	return new Date(
-		Date.UTC(year, monthIdx, Number(day), hour, minute)
-	).valueOf();
+	const inYear = (year: number) =>
+		Date.UTC(year, monthIdx, Number(day), hour, minute);
+	if (writtenYear !== undefined) return inYear(writtenYear);
+	const year = new Date(near).getUTCFullYear();
+	return [year - 1, year, year + 1]
+		.map(inYear)
+		.reduce((best, moment) =>
+			Math.abs(moment - near) < Math.abs(best - near) ? moment : best
+		);
 };

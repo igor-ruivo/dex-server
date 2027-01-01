@@ -24,13 +24,6 @@ const dynamicLeagueIds = [
 	['holiday', 1500],
 	['ligaultra', 2500],
 	['little', 500],
-	// PvPoke's yearly Latin America International Championship cup — the id
-	// carries the year (`laic2027` right now), so this specific entry goes
-	// stale once that rotates; update the year here when it does. Previously
-	// blacklisted (see BLACKLISTED_PVP_FORMAT's own history) as a guess that
-	// it was some kind of internal/test format — confirmed legitimate.
-	['laic2027', 1500],
-	['laic2027gbl', 1500],
 	['mega', 1500],
 	['mega', 2500],
 	['mega', 10000],
@@ -45,6 +38,12 @@ const dynamicLeagueIds = [
 	['willpower', 1500],
 	['mountain', 1500],
 ] as const;
+
+/** Cups that come back every year with the year in their name (`laic2027gbl`, the GBL version of the Latin America International
+ *  Championship's), whichever year it is, and their CP cap. */
+const YEARLY_CUPS: ReadonlyArray<readonly [RegExp, number]> = [
+	[/^laic\d{4}gbl$/, 1500],
+];
 
 /** CP caps beyond Great / Ultra / Master whose best IV spreads always ship, with or without a current cup at that cap: a Little Cup's 500 is a
  *  cap players keep Pokémon for whether or not one is running. */
@@ -89,41 +88,50 @@ const titleCase = (value: string) =>
 		.map((part) => part[0] + part.slice(1).toLocaleLowerCase())
 		.join(' ');
 
+const leagueDefinition = (id: string, url: string): PvPLeagueDefinition => {
+	const permanentCpCaps: Record<string, number> = {
+		great: 1500,
+		ultra: 2500,
+		master: 10000,
+	};
+	const [format, cp] = id.split(/-(?=\d+$)/);
+	const cpCap = permanentCpCaps[id] ?? Number(cp);
+	const formatTitle = titleCase(format);
+	return {
+		id,
+		title:
+			id === 'great'
+				? 'Great League'
+				: id === 'ultra'
+					? 'Ultra League'
+					: id === 'master'
+						? 'Master League'
+						: `${formatTitle} (${cpCap} CP)`,
+		cpCap,
+		icon: `${id}-league.svg`,
+		format:
+			id === 'great' || id === 'ultra' || id === 'master' ? 'all' : format,
+		url,
+		rankingFile: `${id}-league-pvp.json`,
+	};
+};
+
 export const LeagueDefinitions: Record<LeagueKey, PvPLeagueDefinition> =
-	Object.keys(Leagues).reduce(
-		(definitions, id) => {
-			const permanentCpCaps: Record<string, number> = {
-				great: 1500,
-				ultra: 2500,
-				master: 10000,
-			};
-			const [format, cp] = id.split(/-(?=\d+$)/);
-			const cpCap = permanentCpCaps[id] ?? Number(cp);
-			const formatTitle = titleCase(format);
-			definitions[id] = {
-				id,
-				title:
-					id === 'great'
-						? 'Great League'
-						: id === 'ultra'
-							? 'Ultra League'
-							: id === 'master'
-								? 'Master League'
-								: `${formatTitle} (${cpCap} CP)`,
-				cpCap,
-				icon: `${id}-league.svg`,
-				format:
-					id === 'great' || id === 'ultra' || id === 'master' ? 'all' : format,
-				url: Leagues[id],
-				rankingFile: `${id}-league-pvp.json`,
-			};
-			return definitions;
-		},
-		{} as Record<LeagueKey, PvPLeagueDefinition>
+	Object.fromEntries(
+		Object.entries(Leagues).map(([id, url]) => [id, leagueDefinition(id, url)])
 	);
 
+/** The definition of a yearly cup, for the year its name carries. */
+const yearlyCupDefinition = ({
+	cup,
+	cp,
+}: PVPokeFormat): PvPLeagueDefinition | undefined =>
+	YEARLY_CUPS.some(([name, cap]) => cap === cp && name.test(cup))
+		? leagueDefinition(`${cup}-${cp}`, rankingUrl(cup, cp))
+		: undefined;
+
 export const BLACKLISTED_PVP_FORMAT =
-	/battle[\s_-]*frontier|gymbreakers|devon[\s_-]*(trail|fable)|laic2027(?!gbl)|euic2027|paw/i;
+	/battle[\s_-]*frontier|gymbreakers|devon[\s_-]*(trail|fable)|laic\d{4}(?!gbl)|euic\d{4}|paw/i;
 
 export const getActiveLeagueDefinitions = (
 	formats: ReadonlyArray<PVPokeFormat>,
@@ -145,7 +153,7 @@ export const getActiveLeagueDefinitions = (
 		}
 
 		const id = `${format.cup}-${format.cp}`;
-		const definition = definitions[id];
+		const definition = definitions[id] ?? yearlyCupDefinition(format);
 		if (!definition) {
 			throw new Error(
 				`PvPoke has unconfigured ranking format: ${format.cup} (${format.cp} CP)`
